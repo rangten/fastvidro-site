@@ -26,22 +26,22 @@ const GALERIA = [
 const H1_VARIACOES = [
   (b: string) => `Espelhos sob Medida em ${b} | Instalação Premium`,
   (b: string) => `Fábrica de Espelhos em ${b}: Orgânicos, Bisotês e Painéis`,
-  (b: string) => `Onde Comprar Espelho sob Medida no ${b}? Fast Vidro`,
+  (b: string) => `Onde Comprar Espelho sob Medida no ${b}? Full Vidros`,
   (b: string) => `Espelhos Decorativos e Lapidados com Fixação Segura em ${b}`,
   (b: string) => `Espelho para Banheiro, Sala e Closet sob Medida no ${b}`,
 ];
 
 const INTRO_VARIACOES = [
   (b: string) =>
-    `Um espelho planejado de alto padrão tem o poder de transformar completamente a percepção de espaço do seu ambiente. Na Fast Vidro, nós cortamos, lapidamos e instalamos espelhos sob medida no ${b}. Utilizamos chapas premium de alta refletividade com dupla camada de prata, o que elimina qualquer distorção na imagem. Toda a instalação é feita com fixação invisível de alta performance e segurança.`,
+    `Um espelho planejado de alto padrão tem o poder de transformar completamente a percepção de espaço do seu ambiente. Na Full Vidros, nós cortamos, lapidamos e instalamos espelhos sob medida no ${b}. Utilizamos chapas premium de alta refletividade com dupla camada de prata, o que elimina qualquer distorção na imagem. Toda a instalação é feita com fixação invisível de alta performance e segurança.`,
   (b: string) =>
     `Procurando por espelhos decorativos ou painéis amplos no ${b}? Nós desenvolvemos projetos sob medida que integram perfeitamente a arquitetura do seu espaço. Seja para um espelho orgânico no lavabo ou paredes inteiras espelhadas para closets e academias, nossa equipe técnica executa o serviço de forma limpa, rápida e seguindo as normas rígidas de segurança para vidros.`,
   (b: string) =>
-    `Leve muito mais sofisticação, brilho e sensação de amplitude para a sua casa ou comércio no ${b}. A Fast Vidro é especialista em lapidação e acabamento bisotê para espelhos sob medida. Trabalhamos com matéria-prima de excelente qualidade que previne manchas e oxidação precoce, garantindo uma durabilidade muito superior e uma instalação impecável e segura.`,
+    `Leve muito mais sofisticação, brilho e sensação de amplitude para a sua casa ou comércio no ${b}. A Full Vidros é especialista em lapidação e acabamento bisotê para espelhos sob medida. Trabalhamos com matéria-prima de excelente qualidade que previne manchas e oxidação precoce, garantindo uma durabilidade muito superior e uma instalação impecável e segura.`,
   (b: string) =>
     `Se você valoriza acabamento impecável e design de interiores moderno, nossa linha de espelhos no ${b} vai superar suas expectativas. Desenvolvemos desde espelhos com LED integrado até painéis inteiros sob medida para halls de entrada, quartos e salas de jantar. Nosso processo de corte e lapidação computadorizado garante bordas perfeitas e segurança total na colagem estrutural.`,
   (b: string) =>
-    `Transforme a iluminação natural e a estética do seu imóvel no ${b} com os espelhos decorativos da Fast Vidro. Realizamos projetos personalizados de espelhos bisotados e lapidados, utilizando técnicas avançadas de fixação com fitas de alta aderência e silicones neutros específicos para espelhos, evitando manchas escuras ao longo dos anos e garantindo total estabilidade.`,
+    `Transforme a iluminação natural e a estética do seu imóvel no ${b} com os espelhos decorativos da Full Vidros. Realizamos projetos personalizados de espelhos bisotados e lapidados, utilizando técnicas avançadas de fixação com fitas de alta aderência e silicones neutros específicos para espelhos, evitando manchas escuras ao longo dos anos e garantindo total estabilidade.`,
 ];
 
 const MODELOS_DESTAQUE = [
@@ -101,22 +101,22 @@ export const Route = createFileRoute("/espelhos/$modelo")({
     throw notFound();
   },
   head: ({ loaderData, params }) => {
-    if (!loaderData) return { meta: [{ title: "Espelhos — Fast Vidro" }] };
+    if (!loaderData) return { meta: [{ title: "Espelhos — Full Vidros" }] };
     if (loaderData.kind === "model") {
       const { model } = loaderData.data;
       return {
         meta: [
-          { title: `Espelho ${model.name} — Fast Vidro` },
+          { title: `Espelho ${model.name} — Full Vidros` },
           { name: "description", content: model.description },
-          { property: "og:title", content: `Espelho ${model.name} — Fast Vidro` },
+          { property: "og:title", content: `Espelho ${model.name} — Full Vidros` },
           { property: "og:description", content: model.description },
         ],
       };
     }
     const { nome } = loaderData;
     const seed = hashSlug(params.modelo);
-    const title = H1_VARIACOES[seed % H1_VARIACOES.length](nome) + " — Fast Vidro";
-    const desc = `Espelhos orgânicos, lapidados, bisotados e painéis sob medida com fixação invisível de alta segurança no ${nome}. Peça seu orçamento com a Fast Vidro.`;
+    const title = H1_VARIACOES[seed % H1_VARIACOES.length](nome) + " — Full Vidros";
+    const desc = `Espelhos orgânicos, lapidados, bisotados e painéis sob medida com fixação invisível de alta segurança no ${nome}. Peça seu orçamento com a Full Vidros.`;
     return {
       meta: [
         { title },
@@ -151,7 +151,7 @@ function EspelhoBairroPage({ nome, zona }: { nome: string; zona: ZonaInfo }) {
   const intro = INTRO_VARIACOES[seed % INTRO_VARIACOES.length](nome);
   const galeria = pickGallery(seed, 4);
 
-  const waMsg = `Olá! Gostaria de um orçamento de espelhos sob medida da Fast Vidro para meu imóvel em ${nome}.`;
+  const waMsg = `Olá! Gostaria de um orçamento de espelhos sob medida da Full Vidros para meu imóvel em ${nome}.`;
   const waUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(waMsg)}`;
 
   return (
@@ -198,7 +198,7 @@ function EspelhoBairroPage({ nome, zona }: { nome: string; zona: ZonaInfo }) {
           Projetos de Espelhos Instalados em {nome}
         </h2>
         <p className="mt-2 text-sm text-muted-foreground max-w-2xl">
-          Uma seleção de projetos reais entregues pela equipe Fast Vidro na {zona.label}.
+          Uma seleção de projetos reais entregues pela equipe Full Vidros na {zona.label}.
         </p>
         <ul className="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
           {galeria.map((g, i) => (
@@ -206,7 +206,7 @@ function EspelhoBairroPage({ nome, zona }: { nome: string; zona: ZonaInfo }) {
               <div className="aspect-[4/5] overflow-hidden bg-black/5">
                 <img width={1200} height={800}
                   src={g.src}
-                  alt={`${g.modelo} instalado em ${nome} — Fast Vidro`}
+                  alt={`${g.modelo} instalado em ${nome} — Full Vidros`}
                   loading="lazy"
                   decoding="async"
                   className="h-full w-full object-cover group-hover:scale-[1.03] transition"
@@ -214,7 +214,7 @@ function EspelhoBairroPage({ nome, zona }: { nome: string; zona: ZonaInfo }) {
               </div>
               <div className="p-4">
                 <p className="text-[10px] font-bold uppercase tracking-[0.2em] text-primary">
-                  Projeto Fast Vidro
+                  Projeto Full Vidros
                 </p>
                 <p className="mt-1 text-sm font-black leading-tight">
                   {g.modelo} • {nome}

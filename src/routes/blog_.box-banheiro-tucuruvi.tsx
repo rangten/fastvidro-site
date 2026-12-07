@@ -47,7 +47,7 @@ export const Route = createFileRoute("/blog_/box-banheiro-tucuruvi")({
 
 function Post() {
   const message =
-    "Olá! Li o post sobre Box de Banheiro no Tucuruvi e quero um orçamento com a Fast Vidro.";
+    "Olá! Li o post sobre Box de Banheiro no Tucuruvi e quero um orçamento com a Full Vidros.";
 
   return (
     <SiteLayout>

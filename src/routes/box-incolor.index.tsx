@@ -19,7 +19,7 @@ export const Route = createFileRoute("/box-incolor/")({
   }),
   component: () => {
     const waUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(
-      "Olá! Quero um orçamento de Box de Vidro Incolor com a Fast Vidro.",
+      "Olá! Quero um orçamento de Box de Vidro Incolor com a Full Vidros.",
     )}`;
     const foto = FOTOS_INCOLOR[0];
     return (

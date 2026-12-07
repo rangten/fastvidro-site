@@ -98,7 +98,7 @@ const products = [
 
 const diffs = [
   { icon: Shield, title: "Segurança", desc: "Tecnologia anti-estilhaço em todos os vidros temperados." },
-  { icon: Zap, title: "Agilidade", desc: "Visita técnica, instalação e entrega no menor prazo do mercado." },
+  { icon: Zap, title: "Prazo combinado", desc: "Visita técnica, instalação e entrega no menor prazo do mercado." },
   { icon: Award, title: "Qualidade", desc: "Vidros certificados e acabamento premium em cada peça." },
   { icon: Hammer, title: "Tradição", desc: "Anos de experiência transformando ambientes com vidro." },
 ];

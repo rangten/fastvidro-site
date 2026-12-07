@@ -10,7 +10,7 @@ const META_TITLE = "Secure Box em SP | Box com Película Antiestilhaço - Fast V
 const META_DESC =
   "Conheça o Secure Box na Zona Norte de SP. O box de banheiro com película de segurança que retém os estilhaços em caso de quebra. Proteja sua família e peça orçamento!";
 
-const WA_MSG = "Olá! Quero um orçamento do Secure Box com película antiestilhaço com a Fast Vidro.";
+const WA_MSG = "Olá! Quero um orçamento do Secure Box com película antiestilhaço com a Full Vidros.";
 const WA_URL = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(WA_MSG)}`;
 
 const beneficios = [

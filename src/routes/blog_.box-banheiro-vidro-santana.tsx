@@ -53,7 +53,7 @@ export const Route = createFileRoute("/blog_/box-banheiro-vidro-santana")({
 
 function Post() {
   const message =
-    "Olá! Li o post sobre Box de Banheiro em Santana e quero um orçamento com a Fast Vidro.";
+    "Olá! Li o post sobre Box de Banheiro em Santana e quero um orçamento com a Full Vidros.";
 
   return (
     <SiteLayout>

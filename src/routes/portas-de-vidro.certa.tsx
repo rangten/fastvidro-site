@@ -26,7 +26,7 @@ export const Route = createFileRoute("/portas-de-vidro/certa")({
       heroLead="Sistema de porta de giro com dobradiça oculta e abertura para os dois lados — design inovador para passagens compactas."
       heroImage={img}
       heroImageAlt="Porta Certa com abertura 180 graus - Full Vidros"
-      waMessage="Olá! Quero um orçamento para a Porta Certa com a Fast Vidro."
+      waMessage="Olá! Quero um orçamento para a Porta Certa com a Full Vidros."
       benefits={[
         "Design inovador e sofisticado",
         "Dobradiça oculta (pivotante) para visual limpo",

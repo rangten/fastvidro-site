@@ -21,13 +21,13 @@ export const SITE = {
 
 // Mensagens dinâmicas por página/produto — usadas nos botões do WhatsApp.
 export const WA_MESSAGES = {
-  default: "Olá! Gostaria de um orçamento com a Fast Vidro.",
-  box: "Olá! Gostaria de um orçamento para Box de Banheiro com a equipe da Fast Vidro.",
-  portas: "Olá! Preciso de um orçamento para Portas de Vidro com a Fast Vidro.",
-  espelhos: "Olá! Gostaria de um orçamento para Espelhos Lapidados/Bisotê com a Fast Vidro.",
+  default: "Olá! Gostaria de um orçamento com a Full Vidros.",
+  box: "Olá! Gostaria de um orçamento para Box de Banheiro com a equipe da Full Vidros.",
+  portas: "Olá! Preciso de um orçamento para Portas de Vidro com a Full Vidros.",
+  espelhos: "Olá! Gostaria de um orçamento para Espelhos Lapidados/Bisotê com a Full Vidros.",
   espelhosLed: "Olá! Vi os Espelhos com LED no site e quero um orçamento sob medida.",
-  projetos: "Olá! Quero solicitar um projeto personalizado em vidro com a Fast Vidro.",
-  blog: "Olá! Vim pelo blog da Fast Vidro e gostaria de um orçamento.",
+  projetos: "Olá! Quero solicitar um projeto personalizado em vidro com a Full Vidros.",
+  blog: "Olá! Vim pelo blog da Full Vidros e gostaria de um orçamento.",
 } as const;
 
 export const waLink = (msg: string = WA_MESSAGES.default) =>

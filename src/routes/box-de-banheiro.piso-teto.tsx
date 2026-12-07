@@ -11,7 +11,7 @@ const META_TITLE = "Box Piso ao Teto em SP | Box Até o Teto Efeito Sauna - Full
 const META_DESC =
   "Quer um Box Piso Teto com efeito sauna para seu banheiro? Especialistas em box de banheiro sob medida em toda a cidade de São Paulo. Conforto térmico e design. Peça orçamento!";
 
-const WA_MSG = "Olá! Quero um orçamento do Box Piso Teto (efeito sauna) com a Fast Vidro.";
+const WA_MSG = "Olá! Quero um orçamento do Box Piso Teto (efeito sauna) com a Full Vidros.";
 const WA_URL = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(WA_MSG)}`;
 
 const gallery = [img2, img3, img4];

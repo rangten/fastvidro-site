@@ -12,7 +12,7 @@ const META_TITLE = "Box Elegance Roldanas Aparentes em SP | Box de Inox - Full V
 const META_DESC =
   "Procurando o legítimo Box Elegance com roldanas aparentes na Zona Norte de SP? Conheça o modelo com design moderno e deslizar suave em inox. Peça seu orçamento!";
 
-const WA_MSG = "Olá! Quero um orçamento do Box Elegance com Roldanas Aparentes com a Fast Vidro.";
+const WA_MSG = "Olá! Quero um orçamento do Box Elegance com Roldanas Aparentes com a Full Vidros.";
 const WA_URL = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(WA_MSG)}`;
 
 const gallery = [img1, img2, img3, img4];

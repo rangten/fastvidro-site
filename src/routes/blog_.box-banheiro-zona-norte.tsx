@@ -50,7 +50,7 @@ export const Route = createFileRoute("/blog_/box-banheiro-zona-norte")({
 
 function Post() {
   const message =
-    "Olá! Li o guia de Box de Banheiro na Zona Norte e quero um orçamento com a Fast Vidro.";
+    "Olá! Li o guia de Box de Banheiro na Zona Norte e quero um orçamento com a Full Vidros.";
 
   return (
     <SiteLayout>

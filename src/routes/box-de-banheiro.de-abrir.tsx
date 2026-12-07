@@ -12,7 +12,7 @@ const META_TITLE = "Box de Abrir em SP | Porta de Giro em Vidro Temperado - Full
 const META_DESC =
   "Box de Abrir (porta de giro) em vidro temperado 8mm na Zona Norte e toda São Paulo. Ideal para vãos pequenos. Medição técnica gratuita e instalação rápida. Peça orçamento!";
 
-const WA_MSG = "Olá! Quero um orçamento do Box de Abrir (porta de giro) com a Fast Vidro.";
+const WA_MSG = "Olá! Quero um orçamento do Box de Abrir (porta de giro) com a Full Vidros.";
 const WA_URL = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(WA_MSG)}`;
 
 const gallery = [imgAbrir, imgCorrer, imgCanto];

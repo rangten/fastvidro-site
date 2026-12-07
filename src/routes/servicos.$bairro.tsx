@@ -70,7 +70,7 @@ const MODELOS = [
 
 function BairroPage() {
   const { nome, zona } = Route.useLoaderData();
-  const waMsg = `Olá! Gostaria de um orçamento de box de vidro da Fast Vidro para o meu imóvel aqui em ${nome}.`;
+  const waMsg = `Olá! Gostaria de um orçamento de box de vidro da Full Vidros para o meu imóvel aqui em ${nome}.`;
   const waUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(waMsg)}`;
   const projeto = PROJETOS_HERO[hashSlug(nome) % PROJETOS_HERO.length];
   const projetoAlt = `Instalação de box de vidro sob medida em ${nome} - Full Vidros`;

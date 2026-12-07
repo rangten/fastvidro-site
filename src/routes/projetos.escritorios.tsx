@@ -36,7 +36,7 @@ export const Route = createFileRoute("/projetos/escritorios")({
         <>As nossas divisórias são projetadas para criar salas de reunião executivas, escritórios de diretoria e estações de trabalho dinâmicas. Elas oferecem excelente isolamento acústico sem bloquear a passagem de luz natural, mantendo a sensação de amplitude e a sinergia entre as equipes. Podem ser instaladas com sistemas de portas de correr (como o sistema Versatik) ou portas de giro tradicionais, utilizando vidros temperados, laminados, jateados ou com películas decorativas para total privacidade.</>,
         <>Nossa instalação é limpa, rápida e realizada por equipe própria em bairros como Santana, Parada Inglesa, Casa Verde, Mandaqui e zonas empresariais de SP.</>,
       ]}
-      waMessage="Olá! Quero um orçamento de divisórias de vidro para escritório com a Fast Vidro."
+      waMessage="Olá! Quero um orçamento de divisórias de vidro para escritório com a Full Vidros."
     />
   ),
 });

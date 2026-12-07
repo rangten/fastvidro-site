@@ -36,7 +36,7 @@ export const Route = createFileRoute("/projetos/coberturas")({
         <>Seguindo rigorosamente as normas de segurança para envidraçamento sobre cabeças, todas as nossas coberturas são fabricadas obrigatoriamente com <strong>vidro laminado</strong>. Essa tecnologia de engenharia garante que, em caso de impacto por queda de objetos, o vidro trinque mas permaneça totalmente preso à película interna, evitando acidentes na área abaixo. É a escolha ideal para coberturas de garagens, corredores laterais, jardins de inverno, pergolados e áreas gourmet residenciais ou comerciais.</>,
         <>Trabalhamos com estruturas de alumínio com pintura eletrostática ou aço tratado, além de opções de vidros com controle solar (refletivos) para reduzir o calor. Solicite a visita técnica da nossa equipe no Tucuruvi, Santana, Casa Verde, Mandaqui ou qualquer bairro de SP.</>,
       ]}
-      waMessage="Olá! Quero um orçamento de cobertura de vidro com a Fast Vidro."
+      waMessage="Olá! Quero um orçamento de cobertura de vidro com a Full Vidros."
     />
   ),
 });

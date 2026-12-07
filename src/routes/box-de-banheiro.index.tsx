@@ -135,7 +135,7 @@ export const Route = createFileRoute("/box-de-banheiro/")({
   component: () => (
     <SiteLayout>
       <ProductPage
-        whatsappMessage="Olá! Gostaria de um orçamento para Box de Banheiro com a equipe da Fast Vidro."
+        whatsappMessage="Olá! Gostaria de um orçamento para Box de Banheiro com a equipe da Full Vidros."
         eyebrow="Box de Banheiro"
         title={H1_TITLE}
         subtitle="Vidro temperado com tecnologia anti-estilhaço, ferragens premium e instalação rápida."

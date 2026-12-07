@@ -124,7 +124,7 @@ function SecureBoxBairroPage() {
   const intro = INTRO_VARIACOES[seed % INTRO_VARIACOES.length](nome);
   const galeria = pickGallery(seed, 4);
 
-  const waMsg = `Olá! Gostaria de um orçamento do Secure Box (película de segurança antiestilhaço) da Fast Vidros para meu imóvel em ${nome}.`;
+  const waMsg = `Olá! Gostaria de um orçamento do Secure Box (película de segurança antiestilhaço) da Full Vidros para meu imóvel em ${nome}.`;
   const waUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(waMsg)}`;
 
   return (

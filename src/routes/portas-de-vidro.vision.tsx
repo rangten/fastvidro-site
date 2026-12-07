@@ -26,7 +26,7 @@ export const Route = createFileRoute("/portas-de-vidro/vision")({
       heroLead="Sistema deslizante com roldanas aparentes de alto desempenho, vidro temperado e design minimalista para integrar ambientes com sofisticação."
       heroImage={img}
       heroImageAlt="Porta Vision com roldanas aparentes - Full Vidros"
-      waMessage="Olá! Quero um orçamento para a Porta Vision com a Fast Vidro."
+      waMessage="Olá! Quero um orçamento para a Porta Vision com a Full Vidros."
       benefits={[
         "Design moderno e exclusivo com roldanas aparentes",
         "Roldanas aparentes de alto desempenho",

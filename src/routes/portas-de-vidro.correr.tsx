@@ -26,7 +26,7 @@ export const Route = createFileRoute("/portas-de-vidro/correr")({
       heroLead="Porta tradicional de correr com deslizamento suave e silencioso, perfeita para integrar ambientes residenciais e comerciais."
       heroImage={img}
       heroImageAlt="Porta tradicional de correr em vidro - Full Vidros"
-      waMessage="Olá! Quero um orçamento para a Porta de Correr com a Fast Vidro."
+      waMessage="Olá! Quero um orçamento para a Porta de Correr com a Full Vidros."
       benefits={[
         "Deslizamento suave e silencioso",
         "Vidro temperado de alta resistência",

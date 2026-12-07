@@ -26,7 +26,7 @@ export const Route = createFileRoute("/portas-de-vidro/abrir")({
       heroLead="Porta de giro tradicional e segura, com dobradiças de alta resistência e vedação superior para salas, escritórios e entradas."
       heroImage={img}
       heroImageAlt="Porta de Abrir / de Giro tradicional - Full Vidros"
-      waMessage="Olá! Quero um orçamento para a Porta de Abrir com a Fast Vidro."
+      waMessage="Olá! Quero um orçamento para a Porta de Abrir com a Full Vidros."
       benefits={[
         "Abertura tradicional e prática",
         "Compatível com ferragens padrão",

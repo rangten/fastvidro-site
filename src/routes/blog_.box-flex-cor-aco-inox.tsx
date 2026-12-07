@@ -67,7 +67,7 @@ export const Route = createFileRoute("/blog_/box-flex-cor-aco-inox")({
 
 function Post() {
   const message =
-    "Olá! Li o post sobre o Box Flex Cor Aço Inox Ideia Glass e quero um orçamento com a Fast Vidro.";
+    "Olá! Li o post sobre o Box Flex Cor Aço Inox Ideia Glass e quero um orçamento com a Full Vidros.";
 
   return (
     <SiteLayout>

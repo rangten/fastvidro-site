@@ -12,7 +12,7 @@ const META_TITLE = "Box Nobre com Amortecedor em SP | Vidro de Alto Padrão - Fu
 const META_DESC =
   "Conheça o legítimo Box Nobre com sistema de amortecimento duplo e alumínio reforçado na Zona Norte de SP. Segurança e acabamento premium sob medida. Peça orçamento!";
 
-const WA_MSG = "Olá! Quero um orçamento do Box Nobre (Ideia Glass) com a Fast Vidro.";
+const WA_MSG = "Olá! Quero um orçamento do Box Nobre (Ideia Glass) com a Full Vidros.";
 const WA_URL = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(WA_MSG)}`;
 
 const gallery = [img1, img2, img3, img4];

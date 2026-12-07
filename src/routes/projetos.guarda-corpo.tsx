@@ -36,7 +36,7 @@ export const Route = createFileRoute("/projetos/guarda-corpo")({
         <>Para garantir total estabilidade estrutural e proteção contra quedas, nossos projetos utilizam exclusivamente <strong>vidro laminado ou vidro temperado laminado</strong>, que mantêm os fragmentos presos em caso de quebra extrema. A fixação é feita com sistemas nobres de alta resistência mecânica, utilizando <strong>torres ou bottons de aço inox</strong>, que não enferrujam e conferem um visual clean e sofisticado, sem a necessidade de perfis pesados de alumínio travando a vista.</>,
         <>Conte com nossa medição técnica digital a laser para um prumo impecável. Atendemos condomínios e residências em Santana, Tucuruvi, Tremembé, Mandaqui e toda a capital paulista.</>,
       ]}
-      waMessage="Olá! Quero um orçamento de guarda-corpo de vidro com a Fast Vidro."
+      waMessage="Olá! Quero um orçamento de guarda-corpo de vidro com a Full Vidros."
     />
   ),
 });

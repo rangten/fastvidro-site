@@ -29,7 +29,7 @@ const H1_VARIACOES = [
   (b: string) => `Vidraçaria de Projetos Especiais em ${b}`,
   (b: string) => `Guarda-Corpo, Sacadas e Coberturas de Vidro em ${b}`,
   (b: string) => `Projetos sob Medida em Vidro Temperado e Laminado no ${b}`,
-  (b: string) => `Engenharia em Vidro e Soluções Especiais no ${b} | Fast Vidro`,
+  (b: string) => `Engenharia em Vidro e Soluções Especiais no ${b} | Full Vidros`,
   (b: string) => `Instalação de Fachadas, Coberturas e Guarda-Corpo de Vidro em ${b}`,
 ];
 
@@ -37,13 +37,13 @@ const INTRO_VARIACOES = [
   (b: string) =>
     `Executamos projetos de engenharia em vidro que exigem máxima precisão técnica, segurança e acabamento premium no ${b}. Desde guarda-corpos imponentes para escadas e mezaninos até coberturas de vidro laminado de segurança. Contamos com tecnologia de medição digital a laser e instaladores próprios treinados para garantir uma execução sem dores de cabeça.`,
   (b: string) =>
-    `A Fast Vidro é a sua parceira ideal para tirar do papel projetos arquitetônicos complexos em vidro no ${b}. Desenvolvemos soluções personalizadas para fechamentos de sacada (cortina de vidro), fachadas comerciais e vitrines que valorizam o seu imóvel. Aliamos vidros certificados das melhores marcas a uma instalação rápida que respeita o seu cronograma.`,
+    `A Full Vidros é a sua parceira ideal para tirar do papel projetos arquitetônicos complexos em vidro no ${b}. Desenvolvemos soluções personalizadas para fechamentos de sacada (cortina de vidro), fachadas comerciais e vitrines que valorizam o seu imóvel. Aliamos vidros certificados das melhores marcas a uma instalação rápida que respeita o seu cronograma.`,
   (b: string) =>
     `Traga segurança, modernidade e valorização patrimonial para sua obra no ${b}. Nós nos especializamos em estruturas de vidro sob medida, calculadas rigorosamente sob as normas técnicas NBR 7199 e NBR 14718. Oferecemos suporte técnico completo do início ao fim do projeto para garantir uma estrutura perfeitamente alinhada, robusta e esteticamente deslumbrante.`,
   (b: string) =>
-    `Se você busca uma vidraçaria parceira para executar coberturas de vidro, fechamentos residenciais ou estruturas comerciais no ${b}, a Fast Vidro entrega a melhor solução. Desenvolvemos projetos inteligentes em vidro laminado ou temperado, utilizando ferragens estruturais de altíssima performance que resistem bravamente a intempéries e cargas de vento.`,
+    `Se você busca uma vidraçaria parceira para executar coberturas de vidro, fechamentos residenciais ou estruturas comerciais no ${b}, a Full Vidros entrega a melhor solução. Desenvolvemos projetos inteligentes em vidro laminado ou temperado, utilizando ferragens estruturais de altíssima performance que resistem bravamente a intempéries e cargas de vento.`,
   (b: string) =>
-    `Eleve o design e a proteção do seu imóvel com as soluções de guarda-corpo de vidro e cortinas de vidro para sacada da Fast Vidro no ${b}. Atuamos com foco em engenharia aplicada, realizando testes de prumo e nível a laser e garantindo fixações robustas com acabamentos em inox ou alumínio anodizado que combinam proteção absoluta e sofisticação.`,
+    `Eleve o design e a proteção do seu imóvel com as soluções de guarda-corpo de vidro e cortinas de vidro para sacada da Full Vidros no ${b}. Atuamos com foco em engenharia aplicada, realizando testes de prumo e nível a laser e garantindo fixações robustas com acabamentos em inox ou alumínio anodizado que combinam proteção absoluta e sofisticação.`,
 ];
 
 const MODELOS_DESTAQUE = [
@@ -108,21 +108,21 @@ export const Route = createFileRoute("/projetos/$modelo")({
     throw notFound();
   },
   head: ({ loaderData, params }) => {
-    if (!loaderData) return { meta: [{ title: "Projetos — Fast Vidro" }] };
+    if (!loaderData) return { meta: [{ title: "Projetos — Full Vidros" }] };
     if (loaderData.kind === "model") {
       const { model } = loaderData.data;
       return {
         meta: [
-          { title: `Projeto ${model.name} — Fast Vidro` },
+          { title: `Projeto ${model.name} — Full Vidros` },
           { name: "description", content: model.description },
-          { property: "og:title", content: `Projeto ${model.name} — Fast Vidro` },
+          { property: "og:title", content: `Projeto ${model.name} — Full Vidros` },
           { property: "og:description", content: model.description },
         ],
       };
     }
     const { nome } = loaderData;
     const seed = hashSlug(params.modelo);
-    const title = H1_VARIACOES[seed % H1_VARIACOES.length](nome) + " — Fast Vidro";
+    const title = H1_VARIACOES[seed % H1_VARIACOES.length](nome) + " — Full Vidros";
     const desc = `Guarda-corpos, fechamentos de sacada, coberturas e estruturas de vidro sob medida no ${nome}. Engenharia com normas NBR 7199 e NBR 14718.`;
     return {
       meta: [
@@ -158,7 +158,7 @@ function ProjetoBairroPage({ nome, zona }: { nome: string; zona: ZonaInfo }) {
   const intro = INTRO_VARIACOES[seed % INTRO_VARIACOES.length](nome);
   const galeria = pickGallery(seed, 4);
 
-  const waMsg = `Olá! Gostaria de um orçamento de projeto especial em vidro (guarda-corpo, sacada, cobertura ou fachada) da Fast Vidro para meu imóvel em ${nome}.`;
+  const waMsg = `Olá! Gostaria de um orçamento de projeto especial em vidro (guarda-corpo, sacada, cobertura ou fachada) da Full Vidros para meu imóvel em ${nome}.`;
   const waUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(waMsg)}`;
 
   return (
@@ -205,7 +205,7 @@ function ProjetoBairroPage({ nome, zona }: { nome: string; zona: ZonaInfo }) {
           Projetos Especiais Executados em {nome}
         </h2>
         <p className="mt-2 text-sm text-muted-foreground max-w-2xl">
-          Uma seleção de obras reais entregues pela equipe Fast Vidro na {zona.label}.
+          Uma seleção de obras reais entregues pela equipe Full Vidros na {zona.label}.
         </p>
         <ul className="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
           {galeria.map((g, i) => (
@@ -213,7 +213,7 @@ function ProjetoBairroPage({ nome, zona }: { nome: string; zona: ZonaInfo }) {
               <div className="aspect-[4/5] overflow-hidden bg-black/5">
                 <img width={1200} height={800}
                   src={g.src}
-                  alt={`${g.modelo} executado em ${nome} — Fast Vidro`}
+                  alt={`${g.modelo} executado em ${nome} — Full Vidros`}
                   loading="lazy"
                   decoding="async"
                   className="h-full w-full object-cover group-hover:scale-[1.03] transition"
@@ -221,7 +221,7 @@ function ProjetoBairroPage({ nome, zona }: { nome: string; zona: ZonaInfo }) {
               </div>
               <div className="p-4">
                 <p className="text-[10px] font-bold uppercase tracking-[0.2em] text-primary">
-                  Projeto Fast Vidro
+                  Projeto Full Vidros
                 </p>
                 <p className="mt-1 text-sm font-black leading-tight">
                   {g.modelo} • {nome}

@@ -19,7 +19,7 @@ export const Route = createFileRoute("/projetos/")({
   component: () => (
     <SiteLayout>
       <ProductPage
-        whatsappMessage="Olá! Quero solicitar um projeto personalizado em vidro com a Fast Vidro."
+        whatsappMessage="Olá! Quero solicitar um projeto personalizado em vidro com a Full Vidros."
         eyebrow="Projetos"
         title="Vidro sob medida. Sem limites."
         subtitle="Soluções personalizadas em vidro para residências, escritórios, lojas e obras de grande porte."

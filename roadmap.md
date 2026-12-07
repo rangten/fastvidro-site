@@ -23,5 +23,5 @@
 ## Fase 2 — troca de marca em todas as páginas (em lotes, aguardando aprovação)
 - [x] Lote 1: logo oficial e @full.vidros no cabeçalho/rodapé de todas as páginas; páginas /servicos/<bairro>; 2 bairros novos; limpeza do sitemap com lastmod; URLs com "$" sem redirecionamento.
 - [x] Lote 2: Box de Banheiro, zonas, Portas, Espelhos, Projetos + meta tags globais Full Vidros (sem "agilidade" como slogan).
-- [ ] Lote 3: bairros de Espelhos, Portas e Projetos (aguarda aprovação do Lote 2).
-- [ ] Lote 4: bairros Secure Box (só marca, sem mexer na linha Secure Box) e blog.
+- [x] Lote 3: bairros de Espelhos, Portas e Projetos + mensagens de WhatsApp Full Vidros + card "Prazo combinado".
+- [ ] Lote 4: bairros Secure Box (só marca, sem mexer na linha Secure Box) e blog. (aguarda aprovação do Lote 3).

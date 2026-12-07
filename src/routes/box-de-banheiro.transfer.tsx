@@ -12,7 +12,7 @@ const META_TITLE = "Box Transfer 3 Portas em SP | Box para Vãos Pequenos - Full
 const META_DESC =
   "Procurando Box Transfer de 3 portas para vãos pequenos na Zona Norte de SP? Ganhe muito mais abertura e passagem livre no seu banheiro compacto. Peça seu orçamento!";
 
-const WA_MSG = "Olá! Quero um orçamento do Box Transfer de 3 Portas (3 Folhas de Correr) com a Fast Vidro.";
+const WA_MSG = "Olá! Quero um orçamento do Box Transfer de 3 Portas (3 Folhas de Correr) com a Full Vidros.";
 const WA_URL = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(WA_MSG)}`;
 
 const gallery = [img1, img2, img3, img4];

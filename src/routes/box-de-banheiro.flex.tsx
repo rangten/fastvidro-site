@@ -14,7 +14,7 @@ const META_DESC =
   "Procurando o legítimo Box Flex na Zona Norte de São Paulo? Ganhe até 90% de vão livre no banheiro pequeno. Atendemos Santana, Tucuruvi e toda a ZN. Peça orçamento!";
 
 const WA_MSG =
-  "Olá! Quero um orçamento do Box Flex (Zona Norte de SP) com a Fast Vidro.";
+  "Olá! Quero um orçamento do Box Flex (Zona Norte de SP) com a Full Vidros.";
 const WA_URL = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(WA_MSG)}`;
 
 const gallery = [flex1, flex2, flex3, flex4, flex5];

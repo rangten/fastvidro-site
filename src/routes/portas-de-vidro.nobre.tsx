@@ -26,7 +26,7 @@ export const Route = createFileRoute("/portas-de-vidro/nobre")({
       heroLead="Sistema de porta deslizante com amortecedores duplos e segurança reforçada — alumínio robusto para divisórias e fechamentos amplos."
       heroImage={img}
       heroImageAlt="Porta Nobre com amortecedor e alumínio reforçado - Full Vidros"
-      waMessage="Olá! Quero um orçamento para a Porta Nobre com a Fast Vidro."
+      waMessage="Olá! Quero um orçamento para a Porta Nobre com a Full Vidros."
       benefits={[
         "Design nobre e exclusivo",
         "Amortecedores na abertura e fechamento (evita batidas)",

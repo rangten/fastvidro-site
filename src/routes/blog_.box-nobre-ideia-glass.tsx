@@ -64,7 +64,7 @@ export const Route = createFileRoute("/blog_/box-nobre-ideia-glass")({
 
 function Post() {
   const message =
-    "Olá! Li o post sobre o Box Nobre Ideia Glass e quero um orçamento com a Fast Vidro.";
+    "Olá! Li o post sobre o Box Nobre Ideia Glass e quero um orçamento com a Full Vidros.";
 
   return (
     <SiteLayout>

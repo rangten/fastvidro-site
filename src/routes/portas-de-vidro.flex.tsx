@@ -26,7 +26,7 @@ export const Route = createFileRoute("/portas-de-vidro/flex")({
       heroLead="Sistema de porta articulada inteligente, tipo camarão, sem trilho inferior — perfeita para vãos estreitos."
       heroImage={img}
       heroImageAlt="Porta Flex articulada camarão - Full Vidros"
-      waMessage="Olá! Quero um orçamento para a Porta Flex (camarão) com a Fast Vidro."
+      waMessage="Olá! Quero um orçamento para a Porta Flex (camarão) com a Full Vidros."
       benefits={[
         "90% de abertura: máxima otimização e ganho de espaço",
         "Sem trilho inferior: passagem totalmente livre e limpa",

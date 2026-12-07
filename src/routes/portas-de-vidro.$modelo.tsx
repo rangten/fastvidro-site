@@ -28,7 +28,7 @@ const GALERIA = [
 const H1_VARIACOES = [
   (b: string) => `Portas de Vidro sob Medida em ${b} | Pronta Entrega e Instalação`,
   (b: string) => `Divisórias e Portas de Vidro Temperado no ${b}`,
-  (b: string) => `Portas de Correr e Sistema Versatik em ${b} | Fast Vidro`,
+  (b: string) => `Portas de Correr e Sistema Versatik em ${b} | Full Vidros`,
   (b: string) => `Instalação de Portas de Vidro de Alto Padrão no ${b}`,
   (b: string) => `Portas de Vidro Temperado para Cozinha, Sala e Entrada em ${b}`,
 ];
@@ -37,13 +37,13 @@ const INTRO_VARIACOES = [
   (b: string) =>
     `Integre seus ambientes com elegância, aproveitando o máximo da luz natural na sua casa ou escritório no ${b}. Nossas portas de vidro sob medida são produzidas com vidros temperados certificados de alta resistência. Equipadas com sistemas de roldanas aparentes ou trilhos embutidos de alumínio, elas proporcionam um deslizamento extremamente suave, silencioso e duradouro.`,
   (b: string) =>
-    `Se você precisa de otimização de espaço e um design moderno no ${b}, as portas de correr e divisórias de vidro da Fast Vidro são a escolha ideal. Atendemos projetos residenciais e comerciais instalando sistemas de alta performance, como a linha Versatik para grandes vãos. Garantimos segurança absoluta com vidros temperados de espessura certificada.`,
+    `Se você precisa de otimização de espaço e um design moderno no ${b}, as portas de correr e divisórias de vidro da Full Vidros são a escolha ideal. Atendemos projetos residenciais e comerciais instalando sistemas de alta performance, como a linha Versatik para grandes vãos. Garantimos segurança absoluta com vidros temperados de espessura certificada.`,
   (b: string) =>
-    `Divida seus ambientes sem perder a sensação de amplitude. A Fast Vidro projeta e instala portas de giro, portas de correr e painéis divisórios de vidro no ${b}. Trabalhamos apenas com ferragens premium com amortecedores contra impactos e vidros de segurança de alta resistência mecânica, oferecendo soluções com estética impecável e funcionamento perfeito.`,
+    `Divida seus ambientes sem perder a sensação de amplitude. A Full Vidros projeta e instala portas de giro, portas de correr e painéis divisórios de vidro no ${b}. Trabalhamos apenas com ferragens premium com amortecedores contra impactos e vidros de segurança de alta resistência mecânica, oferecendo soluções com estética impecável e funcionamento perfeito.`,
   (b: string) =>
     `Traga mais funcionalidade e sofisticação para os acessos da sua residência ou estabelecimento comercial no ${b}. Nossa equipe é especialista no desenvolvimento e instalação de portas de vidro temperado de correr ou de abrir (giro). Unimos a leveza do vidro à robustez de perfis de alumínio modernos e puxadores de inox que garantem alta durabilidade às peças.`,
   (b: string) =>
-    `Renove a transição entre sua cozinha, lavanderia, sala ou área externa com as portas de vidro personalizadas da Fast Vidro no ${b}. Projetamos portas sob medida com folhas de vidro lapidadas, oferecendo opções de vidros transparentes, serigrafados, jateados ou com películas especiais de controle de privacidade, sempre focando em segurança e isolamento acústico eficiente.`,
+    `Renove a transição entre sua cozinha, lavanderia, sala ou área externa com as portas de vidro personalizadas da Full Vidros no ${b}. Projetamos portas sob medida com folhas de vidro lapidadas, oferecendo opções de vidros transparentes, serigrafados, jateados ou com películas especiais de controle de privacidade, sempre focando em segurança e isolamento acústico eficiente.`,
 ];
 
 const MODELOS_DESTAQUE = [
@@ -108,22 +108,22 @@ export const Route = createFileRoute("/portas-de-vidro/$modelo")({
     throw notFound();
   },
   head: ({ loaderData, params }) => {
-    if (!loaderData) return { meta: [{ title: "Portas de Vidro — Fast Vidro" }] };
+    if (!loaderData) return { meta: [{ title: "Portas de Vidro — Full Vidros" }] };
     if (loaderData.kind === "model") {
       const { model } = loaderData.data;
       return {
         meta: [
-          { title: `Porta ${model.name} — Fast Vidro` },
+          { title: `Porta ${model.name} — Full Vidros` },
           { name: "description", content: model.description },
-          { property: "og:title", content: `Porta ${model.name} — Fast Vidro` },
+          { property: "og:title", content: `Porta ${model.name} — Full Vidros` },
           { property: "og:description", content: model.description },
         ],
       };
     }
     const { nome } = loaderData;
     const seed = hashSlug(params.modelo);
-    const title = H1_VARIACOES[seed % H1_VARIACOES.length](nome) + " — Fast Vidro";
-    const desc = `Portas de correr, sistema Versatik, portas de abrir e divisórias de vidro temperado sob medida no ${nome}. Peça seu orçamento com a Fast Vidro.`;
+    const title = H1_VARIACOES[seed % H1_VARIACOES.length](nome) + " — Full Vidros";
+    const desc = `Portas de correr, sistema Versatik, portas de abrir e divisórias de vidro temperado sob medida no ${nome}. Peça seu orçamento com a Full Vidros.`;
     return {
       meta: [
         { title },
@@ -158,7 +158,7 @@ function PortaBairroPage({ nome, zona }: { nome: string; zona: ZonaInfo }) {
   const intro = INTRO_VARIACOES[seed % INTRO_VARIACOES.length](nome);
   const galeria = pickGallery(seed, 4);
 
-  const waMsg = `Olá! Gostaria de um orçamento de portas de vidro sob medida da Fast Vidro para meu imóvel em ${nome}.`;
+  const waMsg = `Olá! Gostaria de um orçamento de portas de vidro sob medida da Full Vidros para meu imóvel em ${nome}.`;
   const waUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(waMsg)}`;
 
   return (
@@ -205,7 +205,7 @@ function PortaBairroPage({ nome, zona }: { nome: string; zona: ZonaInfo }) {
           Projetos de Portas de Vidro Instalados em {nome}
         </h2>
         <p className="mt-2 text-sm text-muted-foreground max-w-2xl">
-          Uma seleção de projetos reais entregues pela equipe Fast Vidro na {zona.label}.
+          Uma seleção de projetos reais entregues pela equipe Full Vidros na {zona.label}.
         </p>
         <ul className="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
           {galeria.map((g, i) => (
@@ -213,7 +213,7 @@ function PortaBairroPage({ nome, zona }: { nome: string; zona: ZonaInfo }) {
               <div className="aspect-[4/5] overflow-hidden bg-black/5">
                 <img width={1200} height={800}
                   src={g.src}
-                  alt={`${g.modelo} instalada em ${nome} — Fast Vidro`}
+                  alt={`${g.modelo} instalada em ${nome} — Full Vidros`}
                   loading="lazy"
                   decoding="async"
                   className="h-full w-full object-cover group-hover:scale-[1.03] transition"
@@ -221,7 +221,7 @@ function PortaBairroPage({ nome, zona }: { nome: string; zona: ZonaInfo }) {
               </div>
               <div className="p-4">
                 <p className="text-[10px] font-bold uppercase tracking-[0.2em] text-primary">
-                  Projeto Fast Vidro
+                  Projeto Full Vidros
                 </p>
                 <p className="mt-1 text-sm font-black leading-tight">
                   {g.modelo} • {nome}
@@ -271,7 +271,7 @@ function PortaBairroPage({ nome, zona }: { nome: string; zona: ZonaInfo }) {
               conformidade com as normas <strong>NBR 14698</strong> e <strong>NBR 7199</strong>,
               garantindo resistência até 5x superior a impactos. Ferragens com amortecimento
               de fechamento, trilhos de alumínio anodizado e instalação limpa por equipe
-              própria Fast Vidro.
+              própria Full Vidros.
             </p>
           </div>
 

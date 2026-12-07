@@ -19,7 +19,7 @@ export const Route = createFileRoute("/box-fume/")({
   }),
   component: () => {
     const waUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(
-      "Olá! Quero um orçamento de Box de Vidro Fumê com a Fast Vidro.",
+      "Olá! Quero um orçamento de Box de Vidro Fumê com a Full Vidros.",
     )}`;
     const foto = FOTOS_FUME[0];
     return (

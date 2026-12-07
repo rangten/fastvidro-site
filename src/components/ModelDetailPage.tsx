@@ -9,7 +9,7 @@ export function ModelDetailPage({
   category: Category;
   model: Model;
 }) {
-  const waMsg = `Olá! Quero um orçamento do modelo ${model.name} (${category.eyebrow}) com a Fast Vidro.`;
+  const waMsg = `Olá! Quero um orçamento do modelo ${model.name} (${category.eyebrow}) com a Full Vidros.`;
 
   return (
     <>

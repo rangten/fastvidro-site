@@ -47,7 +47,7 @@ export const Route = createFileRoute("/blog_/box-banheiro-jardim-sao-paulo")({
 
 function Post() {
   const message =
-    "Olá! Li o post sobre Box de Banheiro no Jardim São Paulo e quero um orçamento com a Fast Vidro.";
+    "Olá! Li o post sobre Box de Banheiro no Jardim São Paulo e quero um orçamento com a Full Vidros.";
 
   return (
     <SiteLayout>

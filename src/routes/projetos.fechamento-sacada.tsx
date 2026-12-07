@@ -36,7 +36,7 @@ export const Route = createFileRoute("/projetos/fechamento-sacada")({
         <>Nosso sistema de fechamento permite a abertura total ou parcial das folhas de vidro, que deslizam suavemente e se articulam em um canto da parede (sistema de folha giratória). Esse projeto garante <strong>vedação total contra ventos fortes, chuvas pesadas, poluição e poeira</strong>, além de proporcionar uma excelente redução do ruído externo da cidade. Utilizamos vidros laminados ou temperados de alta espessura com roldanas blindadas de rolamento suave e travas de segurança robustas.</>,
         <>Atendemos com agilidade e projetos sob medida aprovados pelas normas dos condomínios em Santana, Tucuruvi, Jardim São Paulo, Vila Maria e demais regiões paulistas.</>,
       ]}
-      waMessage="Olá! Quero um orçamento de fechamento de sacada com a Fast Vidro."
+      waMessage="Olá! Quero um orçamento de fechamento de sacada com a Full Vidros."
     />
   ),
 });

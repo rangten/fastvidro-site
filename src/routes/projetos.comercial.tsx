@@ -36,7 +36,7 @@ export const Route = createFileRoute("/projetos/comercial")({
         <>Somos especialistas na fabricação e montagem de <strong>vitrines de vidro</strong> de grande porte com máxima transparência e segurança, além de <strong>portas de vidro</strong> com molas hidráulicas de piso (ideais para alto fluxo de passagem) e <strong>janelas</strong> estruturais em alumínio reforçado. Trabalhamos com vidros temperados e laminados de espessuras robustas, garantindo isolamento térmico, proteção acústica e alta resistência contra impactos e tentativas de arrombamento.</>,
         <>Atendemos com total pontualidade e cumprimento rigoroso de prazos em bairros como Santana, Vila Maria, Vila Guilherme, Tucuruvi e polos comerciais de toda a grande São Paulo.</>,
       ]}
-      waMessage="Olá! Quero um orçamento para projeto comercial em vidro com a Fast Vidro."
+      waMessage="Olá! Quero um orçamento para projeto comercial em vidro com a Full Vidros."
     />
   ),
 });

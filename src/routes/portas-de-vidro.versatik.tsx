@@ -28,7 +28,7 @@ export const Route = createFileRoute("/portas-de-vidro/versatik")({
       heroLead="Duas folhas móveis e uma fixa em vidro temperado, com passagem ampliada e deslizamento suave para integrar seus ambientes."
       heroImage={img}
       heroImageAlt="Porta 3 Folhas em vidro transparente entre cozinha e lavanderia — Full Vidros"
-      waMessage="Olá! Quero um orçamento para a Porta 3 Folhas com a Fast Vidro."
+      waMessage="Olá! Quero um orçamento para a Porta 3 Folhas com a Full Vidros."
       gallery={[
         { src: img, alt: "Porta 3 Folhas transparente entre cozinha e lavanderia", width: 899, height: 1200 },
         { src: gallery2, alt: "Porta 3 Folhas em vidro transparente integrando sala e área externa", width: 901, height: 1200 },

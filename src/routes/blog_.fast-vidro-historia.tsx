@@ -33,7 +33,7 @@ export const Route = createFileRoute("/blog_/fast-vidro-historia")({
 
 function Post() {
   const message =
-    "Olá! Li o post sobre a história da Fast Vidro e gostaria de um orçamento personalizado.";
+    "Olá! Li o post sobre a história da Full Vidros e gostaria de um orçamento personalizado.";
 
   return (
     <SiteLayout>
