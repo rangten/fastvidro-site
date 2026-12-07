@@ -2,10 +2,10 @@ import { Link, useLocation } from "@tanstack/react-router";
 import { useState } from "react";
 import { Menu, X, MessageCircle, ChevronDown, Lightbulb } from "lucide-react";
 import logoAsset from "@/assets/fast-vidro-logo.webp";
+import fullVidrosLogo from "@/assets/full-vidros-logo.webp";
 import secureBoxLogo from "@/assets/secure-box-logo.webp";
 import { waLink } from "@/lib/site";
 import { showNewBrand } from "@/lib/brand";
-import { BrandMark } from "./BrandMark";
 
 type NavItem = {
   to: string;
@@ -31,14 +31,27 @@ export function Header() {
       <div className="mx-auto flex max-w-7xl items-center justify-between px-4 py-5 lg:px-8 lg:py-6">
         <Link to="/" className="flex items-center gap-2 py-1 pr-2" onClick={() => setOpen(false)}>
           {newBrand ? (
-            <BrandMark className="h-20 sm:h-24 lg:h-28" />
+            <img
+              width={750}
+              height={250}
+              src={fullVidrosLogo}
+              alt="Full Vidros — Soluções em Vidros e Espelhos"
+              className="h-14 w-auto object-contain sm:h-20 lg:h-24"
+              loading="eager"
+              fetchPriority="high"
+              decoding="async"
+            />
           ) : (
-          <img width={1200} height={492}
-            src={logoAsset}
-            alt="Fast Vidro"
-            className="h-20 sm:h-24 lg:h-28 w-auto object-contain drop-shadow-[0_2px_8px_rgba(250,204,21,0.15)]"
-loading="eager" fetchPriority="high" decoding="async"
-/>
+            <img
+              width={1200}
+              height={492}
+              src={logoAsset}
+              alt="Fast Vidro"
+              className="h-20 w-auto object-contain drop-shadow-[0_2px_8px_rgba(250,204,21,0.15)] sm:h-24 lg:h-28"
+              loading="eager"
+              fetchPriority="high"
+              decoding="async"
+            />
           )}
         </Link>
 

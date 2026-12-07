@@ -12,7 +12,7 @@
 
 ## Fase 1 — troca de marca Fast Vidro → Full Vidros (prévia, sem publicar)
 - [x] Trocar a marca em título, meta, H1/texto, alt, JSON-LD e mensagens de WhatsApp das 5 páginas.
-- [x] Trocar o logo no cabeçalho e o nome no rodapé só nas 5 páginas (marca em texto "Full Vidros", isolada por página).
+- [x] Aplicar a logo oficial Full Vidros no cabeçalho e remover as linhas da marca em texto no rodapé, só nas 5 páginas.
 - [x] Preparar a regra de redirecionamento 301 sem ativar (redirects/fullvidros-301.md).
-- [ ] Conferir as 5 páginas no computador e no celular e devolver a tabela de conferência.
+- [x] Conferir as 5 páginas no computador e no celular e devolver a tabela de conferência atualizada.
 - [x] Banner de preço: mantido sem alteração, conforme confirmado pelo cliente.
