@@ -6,6 +6,9 @@ interface Props {
   /** Base path para os links dos bairros. Default: "/servicos". */
   basePath?: "/servicos" | "/espelhos" | "/portas-de-vidro" | "/projetos" | "/secure-box";
   title?: string;
+  /** Nome da empresa nesta frase. Cada página decide o seu; o padrão
+   *  mantém a marca antiga nas páginas fora da Fase 1. */
+  brandName?: string;
 }
 
 /**
@@ -15,6 +18,7 @@ interface Props {
 export function RegioesPremiumFooter({
   basePath = "/servicos",
   title = "Regiões de Atendimento Premium",
+  brandName = "Fast Vidro",
 }: Props = {}) {
   return (
     <section
@@ -35,7 +39,7 @@ export function RegioesPremiumFooter({
             </h2>
           </div>
           <p className="max-w-md text-sm text-muted-foreground">
-            Equipe própria Fast Vidro atendendo a capital e a Grande São Paulo.
+            Equipe própria {brandName} atendendo a capital e a Grande São Paulo.
           </p>
         </div>
 

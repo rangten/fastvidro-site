@@ -8,8 +8,8 @@ import retangular from "@/assets/espelhos-led-retangular.webp";
 import organicoBanheiro from "@/assets/espelhos-led-organico-banheiro.webp";
 import organicoSala from "@/assets/espelhos-led-organico-sala.webp";
 
-const title = "Espelho LED Sob Medida em São Paulo — Fast Vidro";
-const description = "Espelhos LED sob medida com formatos orgânicos e retangulares, iluminação traseira e acabamento premium. Medição e instalação em São Paulo com a Fast Vidro.";
+const title = "Espelho LED Sob Medida em São Paulo — Full Vidros";
+const description = "Espelhos LED sob medida com formatos orgânicos e retangulares, iluminação traseira e acabamento premium. Medição e instalação em São Paulo com a Full Vidros.";
 const whatsapp = waLink("Olá! Gostaria de solicitar um orçamento para Espelho LED Sob Medida.");
 const environments = [{ icon: House, name: "Lavabos" }, { icon: BedDouble, name: "Quartos" }, { icon: Sofa, name: "Sala" }, { icon: Bath, name: "Banheiros" }];
 const benefits = [
@@ -44,7 +44,7 @@ function EspelhosLedPage() {
     <SiteLayout>
       <div className="bg-ink text-ink-foreground">
         <section aria-labelledby="led-title" className="border-b border-primary/25">
-          <img src={banner} width={1024} height={372} alt="Fast Vidro — Espelho LED sob medida, completo e colocado, com acabamento premium" loading="eager" fetchPriority="high" decoding="async" className="block h-auto w-full" />
+          <img src={banner} width={1024} height={372} alt="Full Vidros — Espelho LED sob medida, completo e colocado, com acabamento premium" loading="eager" fetchPriority="high" decoding="async" className="block h-auto w-full" />
           <div className="mx-auto max-w-7xl px-4 py-8 lg:px-8 lg:py-12">
             <h1 id="led-title" className="text-3xl font-black leading-tight tracking-normal sm:text-4xl lg:text-5xl">ESPELHO LED SOB MEDIDA</h1>
             <p className="mt-3 max-w-2xl text-base text-ink-foreground/80 lg:text-lg">Sofisticação, Iluminação e Modernidade para o Seu Ambiente.</p>

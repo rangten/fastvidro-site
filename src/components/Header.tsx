@@ -1,9 +1,11 @@
-import { Link } from "@tanstack/react-router";
+import { Link, useLocation } from "@tanstack/react-router";
 import { useState } from "react";
 import { Menu, X, MessageCircle, ChevronDown, Lightbulb } from "lucide-react";
 import logoAsset from "@/assets/fast-vidro-logo.webp";
 import secureBoxLogo from "@/assets/secure-box-logo.webp";
 import { waLink } from "@/lib/site";
+import { showNewBrand } from "@/lib/brand";
+import { BrandMark } from "./BrandMark";
 
 type NavItem = {
   to: string;
@@ -22,16 +24,22 @@ const nav: NavItem[] = [
 
 export function Header() {
   const [open, setOpen] = useState(false);
+  const { pathname } = useLocation();
+  const newBrand = showNewBrand(pathname);
   return (
     <header className="sticky top-0 z-50 bg-ink text-ink-foreground border-b-2 border-primary/30">
       <div className="mx-auto flex max-w-7xl items-center justify-between px-4 py-5 lg:px-8 lg:py-6">
         <Link to="/" className="flex items-center gap-2 py-1 pr-2" onClick={() => setOpen(false)}>
+          {newBrand ? (
+            <BrandMark className="h-20 sm:h-24 lg:h-28" />
+          ) : (
           <img width={1200} height={492}
             src={logoAsset}
             alt="Fast Vidro"
             className="h-20 sm:h-24 lg:h-28 w-auto object-contain drop-shadow-[0_2px_8px_rgba(250,204,21,0.15)]"
 loading="eager" fetchPriority="high" decoding="async"
 />
+          )}
         </Link>
 
 

@@ -44,7 +44,7 @@ const slides: Slide[] = [
     mobileImage: articuladoMobile,
     page: "/box-de-banheiro/articulado",
     linkLabel: "Ver Box Articulado",
-    alt: "Lançamento Box Articulado Fast Vidro sob medida, a partir de 12 vezes de R$ 150",
+    alt: "Lançamento Box Articulado Full Vidros sob medida, a partir de 12 vezes de R$ 150",
     whatsappHref: waLink("Olá! Vim pelo site e gostaria de um orçamento do Box Articulado."),
     whatsappLabel: "Solicitar orçamento no WhatsApp",
     desktopSize: { width: 1024, height: 373 },
@@ -56,7 +56,7 @@ const slides: Slide[] = [
     mobileImage: versatikMobile,
     page: "/portas-de-vidro/versatik",
     linkLabel: "Ver Porta de Vidro 3 Folhas Versatik",
-    alt: "Porta de vidro temperado 3 folhas Linha Versatik FastVidro a partir de 12x de R$ 140,00 medida 0,80 x 2,10",
+    alt: "Porta de vidro temperado 3 folhas Linha Versatik Full Vidros a partir de 12x de R$ 140,00 medida 0,80 x 2,10",
     whatsappHref: waLink(
       "Olá! Gostaria de solicitar um orçamento para a Porta de Vidro 3 Folhas (Medida 0,80 x 2,10).",
     ),
@@ -69,7 +69,7 @@ const slides: Slide[] = [
     mobileImage: ledMobile,
     page: "/espelhos-led",
     linkLabel: "Ver Espelho LED Sob Medida",
-    alt: "Espelho LED sob medida Fast Vidro: sofisticação, iluminação e modernidade para lavabos, quartos, salas e banheiros",
+    alt: "Espelho LED sob medida Full Vidros: sofisticação, iluminação e modernidade para lavabos, quartos, salas e banheiros",
     desktopSize: { width: 1920, height: 698 },
     mobileSize: { width: 940, height: 1672 },
   },
@@ -87,11 +87,11 @@ const slides: Slide[] = [
     kind: "image",
     desktopImage: flexDesktop,
     mobileImage: flexMobile,
-    href: waLink("Olá! Quero orçamento do Box Flex Premium da Fast Vidro."),
+    href: waLink("Olá! Quero orçamento do Box Flex Premium da Full Vidros."),
   },
   {
     kind: "text",
-    eyebrow: "Fast Vidros",
+    eyebrow: "Full Vidros",
     title: (
       <>
         Box de Banheiro na Zona Norte e Toda SP com{" "}
@@ -162,7 +162,7 @@ export function HeroCarousel() {
   const next = useCallback(() => emblaApi?.scrollNext(), [emblaApi]);
 
   return (
-    <section id="hero-carrossel" aria-label="Lançamentos FastVidro" className="relative bg-ink text-ink-foreground">
+    <section id="hero-carrossel" aria-label="Lançamentos Full Vidros" className="relative bg-ink text-ink-foreground">
       <div className="overflow-hidden md:aspect-[1024/373]" ref={ready ? emblaRef : undefined}>
         <div className="flex md:h-full">
           {slides.map((s, i) => (
@@ -181,7 +181,7 @@ export function HeroCarousel() {
                     />
                     <img
                       src={s.mobileImage}
-                      alt={s.alt ?? "Banner promocional Fast Vidro"}
+                      alt={s.alt ?? "Banner promocional Full Vidros"}
                       width={s.mobileSize?.width ?? 960}
                       height={s.mobileSize?.height ?? 1200}
                       className="block h-auto w-full object-contain md:h-full"
@@ -297,7 +297,7 @@ export function HeroCarousel() {
       </div>
 
       <p className="sr-only">
-        Box Articulado Fast Vidro sob medida, com abertura articulada, vidro temperado 8mm ou 10mm e instalação
+        Box Articulado Full Vidros sob medida, com abertura articulada, vidro temperado 8mm ou 10mm e instalação
         em São Paulo. Porta de Vidro 3 Folhas da Linha Versatik, produzida em vidro temperado e feita sob medida.
       </p>
 

@@ -1,4 +1,4 @@
-import { Link } from "@tanstack/react-router";
+import { Link, useLocation } from "@tanstack/react-router";
 import { MapPin, Phone } from "lucide-react";
 
 function InstagramColorIcon({ className }: { className?: string }) {
@@ -22,15 +22,24 @@ function InstagramColorIcon({ className }: { className?: string }) {
 }
 import logoAsset from "@/assets/fast-vidro-logo.webp";
 import { SITE, waLink } from "@/lib/site";
+import { brandNameFor, showNewBrand } from "@/lib/brand";
+import { BrandMark } from "./BrandMark";
 
 export function Footer() {
+  const { pathname } = useLocation();
+  const newBrand = showNewBrand(pathname);
+  const brandName = brandNameFor(pathname);
   return (
     <footer className="bg-ink text-ink-foreground">
       <div className="mx-auto max-w-7xl px-4 py-16 lg:px-8 grid gap-12 md:grid-cols-4">
         <div className="md:col-span-2">
+          {newBrand ? (
+            <BrandMark className="h-16" />
+          ) : (
           <img width={1200} height={492} src={logoAsset} alt="Fast Vidro" className="h-16 w-auto"
 loading="lazy" decoding="async"
 />
+          )}
           <p className="mt-4 max-w-sm text-sm text-ink-foreground/70">
             Soluções em vidro com velocidade, segurança e acabamento premium para sua casa ou obra.
           </p>
@@ -145,7 +154,7 @@ loading="lazy" decoding="async"
       </div>
 
       <div className="border-t border-white/10 py-5 text-center text-xs text-ink-foreground/50">
-        © {new Date().getFullYear()} {SITE.name}. Todos os direitos reservados.
+        © {new Date().getFullYear()} {brandName}. Todos os direitos reservados.
       </div>
     </footer>
   );

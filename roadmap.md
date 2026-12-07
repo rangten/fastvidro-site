@@ -9,3 +9,10 @@
 - [x] Renomear a Porta Versatik para Porta 3 Folhas, substituir a capa e incluir as quatro fotos enviadas na página existente.
 - [x] Renovar a página Espelhos LED com banner, ambientes, benefícios e três fotos enviadas.
 - [x] Adicionar Espelhos LED ao menu Espelhos e conferir página, WhatsApp e navegação.
+
+## Fase 1 — troca de marca Fast Vidro → Full Vidros (prévia, sem publicar)
+- [x] Trocar a marca em título, meta, H1/texto, alt, JSON-LD e mensagens de WhatsApp das 5 páginas.
+- [x] Trocar o logo no cabeçalho e o nome no rodapé só nas 5 páginas (marca em texto "Full Vidros", isolada por página).
+- [x] Preparar a regra de redirecionamento 301 sem ativar (redirects/fullvidros-301.md).
+- [ ] Conferir as 5 páginas no computador e no celular e devolver a tabela de conferência.
+- [x] Banner de preço: mantido sem alteração, conforme confirmado pelo cliente.

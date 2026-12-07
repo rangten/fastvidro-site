@@ -31,7 +31,7 @@ export function RegioesAtendidasCard() {
         >
           <img width={1200} height={800}
             src={heroImg}
-            alt="Skyline de São Paulo — atendimento Fast Vidro"
+            alt="Skyline de São Paulo — atendimento Full Vidros"
             className="absolute inset-0 h-full w-full object-cover transition duration-700 group-hover:scale-105"
             loading="lazy"
           />
@@ -55,7 +55,7 @@ export function RegioesAtendidasCard() {
               </h3>
               <p className="mt-4 max-w-md text-sm text-ink-foreground/80">
                 Mais de <span className="font-bold text-primary">70 bairros</span> em 5 zonas com
-                medição técnica e instalação no mesmo padrão Fast Vidro.
+                medição técnica e instalação no mesmo padrão Full Vidros.
               </p>
               <span className="mt-6 inline-flex items-center gap-3 rounded-md bg-primary px-7 py-3.5 text-sm font-black uppercase tracking-wide text-primary-foreground shadow-yellow group-hover:translate-x-1 transition">
                 Veja os bairros <ArrowRight className="h-4 w-4" />
@@ -100,7 +100,7 @@ export function RegioesAtendidasCard() {
             <div className="sticky top-0 z-10 flex items-center justify-between border-b border-border bg-background px-6 py-4">
               <div>
                 <span className="text-[10px] font-bold uppercase tracking-[0.3em] text-primary">
-                  Cobertura Fast Vidro
+                  Cobertura Full Vidros
                 </span>
                 <h3 className="text-xl font-black">Bairros atendidos em São Paulo</h3>
               </div>

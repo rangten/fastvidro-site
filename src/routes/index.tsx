@@ -22,9 +22,9 @@ import heroArticuladoDesktop from "@/assets/hero-box-articulado-desktop.webp";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Box de Banheiro na Zona Norte e SP com Instalação Rápida | Fast Vidros" },
+      { title: "Box de Banheiro na Zona Norte e SP com Instalação Rápida | Full Vidros" },
       { name: "description", content: "Vidraçaria na Zona Norte e São Paulo. Box de banheiro sob medida, Secure Box com película de proteção, espelhos e portas. Medição e orçamento no mesmo dia!" },
-      { property: "og:title", content: "Box de Banheiro na Zona Norte e SP com Instalação Rápida | Fast Vidros" },
+      { property: "og:title", content: "Box de Banheiro na Zona Norte e SP com Instalação Rápida | Full Vidros" },
       { property: "og:description", content: "Vidraçaria na Zona Norte e São Paulo. Box de banheiro sob medida, Secure Box com película de proteção, espelhos e portas. Medição e orçamento no mesmo dia!" },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
@@ -43,7 +43,7 @@ export const Route = createFileRoute("/")({
           "@context": "https://schema.org",
           "@type": "LocalBusiness",
           "@id": "https://www.fastvidro.com.br/#business",
-          name: "Fast Vidros",
+          name: "Full Vidros",
           description: "Box de banheiro, portas de vidro, espelhos e espelhos LED. Projetos sob medida com tecnologia anti-estilhaço em São Paulo.",
           url: "https://www.fastvidro.com.br/",
           telephone: "+5511990238648",
@@ -69,7 +69,7 @@ export const Route = createFileRoute("/")({
           "@context": "https://schema.org",
           "@type": "Product",
           name: "Porta de Vidro 3 Folhas (Linha Versatik Premium)",
-          brand: { "@type": "Brand", name: "FastVidro" },
+          brand: { "@type": "Brand", name: "Full Vidros" },
           description:
             "Porta de Vidro 3 Folhas Linha Versatik em vidro temperado 8mm ou 10mm, sob medida, com instalação na região metropolitana de São Paulo.",
           offers: {
@@ -144,7 +144,7 @@ function Home() {
             </Link>
           </div>
           <div className="relative">
-            <img src={secureBoxHeroAsset} width={1200} height={800} decoding="async" alt="Secure Box com película anti-estilhaço em vidro temperado instalado em São Paulo - Fast Vidros" className="rounded-xl shadow-ink w-full max-h-[520px] object-cover" loading="lazy" />
+            <img src={secureBoxHeroAsset} width={1200} height={800} decoding="async" alt="Secure Box com película anti-estilhaço em vidro temperado instalado em São Paulo - Full Vidros" className="rounded-xl shadow-ink w-full max-h-[520px] object-cover" loading="lazy" />
           </div>
         </div>
       </section>
@@ -174,7 +174,7 @@ function Home() {
                   <div className="absolute inset-0 flex items-center justify-center bg-white p-6">
                     <img
                       src={p.img}
-                      alt={`${p.title} — película anti-estilhaço Fast Vidros`}
+                      alt={`${p.title} — película anti-estilhaço Full Vidros`}
                       width={600}
                       height={750}
                       decoding="async"
@@ -185,7 +185,7 @@ function Home() {
                 ) : (
                   <img
                     src={p.img}
-                    alt={`${p.title} em vidro temperado instalado em São Paulo - Fast Vidros`}
+                    alt={`${p.title} em vidro temperado instalado em São Paulo - Full Vidros`}
                     width={600}
                     height={750}
                     decoding="async"
@@ -211,7 +211,7 @@ function Home() {
         <div className="mx-auto max-w-7xl px-4 lg:px-8">
           <div className="text-center max-w-2xl mx-auto">
             <span className="speed-line text-xs font-bold uppercase tracking-[0.3em] text-foreground/60">
-              Por que Fast Vidro
+              Por que Full Vidros
             </span>
             <h2 className="mt-3 text-5xl font-black">Quatro pilares. Zero atrito.</h2>
           </div>
@@ -261,11 +261,11 @@ function Home() {
         <div className="mx-auto max-w-7xl px-4 lg:px-8 grid lg:grid-cols-2 gap-12 items-center">
           <div>
             <span className="speed-line text-xs font-bold uppercase tracking-[0.3em] text-primary">
-              Sobre a Fast Vidro
+              Sobre a Full Vidros
             </span>
             <h2 className="mt-3 text-5xl font-black">Velocidade que não compromete o cuidado.</h2>
             <p className="mt-5 text-base text-ink-foreground/80">
-              Nascemos para encurtar prazos sem abrir mão da qualidade. Cada projeto da Fast Vidro
+              Nascemos para encurtar prazos sem abrir mão da qualidade. Cada projeto da Full Vidros
               passa por medição precisa, fabricação em vidro temperado certificado e instalação
               feita por equipe própria.
             </p>
@@ -281,7 +281,7 @@ function Home() {
           <div className="w-full">
             <img
               src={sobreFastVidroAsset}
-              alt="Box de vidro temperado instalado em São Paulo - Fast Vidros"
+              alt="Box de vidro temperado instalado em São Paulo - Full Vidros"
               width={1200}
               height={800}
               decoding="async"
@@ -300,7 +300,7 @@ function Home() {
               Instalação Rápida de Box de Banheiro em São Paulo
             </h2>
             <p className="mt-5 text-base leading-relaxed text-ink-foreground/80">
-              A Fast Vidros é especializada no fornecimento e instalação ágil de box para banheiro
+              A Full Vidros é especializada no fornecimento e instalação ágil de box para banheiro
               em São Paulo. Trabalhamos com vidro temperado de alta resistência, acabamentos
               impecáveis em alumínio e opções modernas para transformar o seu banheiro com agilidade,
               segurança e transparência.
@@ -314,7 +314,7 @@ function Home() {
               Mandaqui, Vila Guilherme, Vila Maria, Casa Verde, Jaçanã, Tremembé, Limão e Imirim),
               Zona Leste (Tatuapé, Mooca, Vila Carrão, Anália Franco e Belém), Zona Oeste (Lapa,
               Vila Leopoldina, Perdizes e Pinheiros) e Zona Sul (Itaim Bibi, Moema, Vila Mariana e
-              Morumbi). Se você busca praticidade e cumprimento rigoroso de prazos, a Fast Vidros é
+              Morumbi). Se você busca praticidade e cumprimento rigoroso de prazos, a Full Vidros é
               a sua melhor escolha.
             </p>
 

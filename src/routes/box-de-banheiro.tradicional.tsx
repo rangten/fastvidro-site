@@ -7,11 +7,11 @@ import imgCanto from "@/assets/tradicional-canto.webp";
 import imgAbrir from "@/assets/tradicional-abrir.webp";
 import imgCorrer from "@/assets/tradicional-correr.webp";
 
-const META_TITLE = "Box Tradicional de Vidro em SP | Modelos de Correr e Abrir - Fast Vidro";
+const META_TITLE = "Box Tradicional de Vidro em SP | Modelos de Correr e Abrir - Full Vidros";
 const META_DESC =
   "Procurando Box Tradicional de Vidro na Zona Norte de SP? Confira nossos modelos Frontal, de Canto e de Abrir sob medida com vidro temperado 8mm. Peça seu orçamento!";
 
-const WA_MSG = "Olá! Quero um orçamento do Box Tradicional (Frontal, Canto ou de Abrir) com a Fast Vidro.";
+const WA_MSG = "Olá! Quero um orçamento do Box Tradicional (Frontal, Canto ou de Abrir) com a Full Vidros.";
 const WA_URL = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(WA_MSG)}`;
 
 const variantes = [
@@ -92,7 +92,7 @@ function BoxTradicionalPage() {
         <article className="prose-fast">
           <p className="text-base leading-relaxed text-foreground/90">
             Se você busca uma solução prática, altamente durável e com excelente custo-benefício
-            para a sua casa ou apartamento, a <strong>Fast Vidro</strong> é a sua grande
+            para a sua casa ou apartamento, a <strong>Full Vidros</strong> é a sua grande
             referência em <strong>box de vidro</strong> e especialista em projetos de{" "}
             <strong>box de banheiro na Zona Norte de São Paulo</strong> e demais regiões da
             capital. O <strong>Box Tradicional</strong> (também conhecido amplamente como box
@@ -132,7 +132,7 @@ function BoxTradicionalPage() {
             Segurança Máxima com Vidro Temperado de 8mm e Ferragens Robustas
           </h2>
           <p className="mt-4 text-base leading-relaxed text-foreground/90">
-            Na Fast Vidro, a segurança da sua família vem sempre em primeiro lugar. Todos os
+            Na Full Vidros, a segurança da sua família vem sempre em primeiro lugar. Todos os
             nossos modelos de Box Tradicional são produzidos rigorosamente sob medida utilizando
             painéis de vidro temperado de <strong>8mm de espessura</strong>, que oferecem
             altíssima resistência mecânica contra impactos e variações de temperatura. Toda a
@@ -160,7 +160,7 @@ function BoxTradicionalPage() {
               Santana, Tucuruvi, Parada Inglesa, Jardim São Paulo, Vila Maria, Vila Guilherme,
               Casa Verde, Mandaqui e Tremembé
             </strong>{" "}
-            — a Fast Vidro orgulha-se de levar esse mesmo padrão de excelência para todas as
+            — a Full Vidros orgulha-se de levar esse mesmo padrão de excelência para todas as
             regiões de SP.
           </p>
           <p className="mt-5 text-base leading-relaxed text-foreground/90">

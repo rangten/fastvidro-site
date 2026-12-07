@@ -21,6 +21,9 @@ export interface ZonaBoxPageProps {
   ctaLabel: string;
   waMessage: string;
   faq: { q: string; a: string }[];
+  // Nome da empresa exibido nos títulos desta página. Cada página regional
+  // decide o seu; o padrão mantém a marca antiga nas páginas fora da Fase 1.
+  brandName?: string;
 }
 
 export function ZonaBoxPage(props: ZonaBoxPageProps) {
@@ -36,6 +39,7 @@ export function ZonaBoxPage(props: ZonaBoxPageProps) {
     ctaLabel,
     waMessage,
     faq,
+    brandName = "Fast Vidro",
   } = props;
 
   const icons = [ShieldCheck, Ruler, Truck];
@@ -119,7 +123,7 @@ export function ZonaBoxPage(props: ZonaBoxPageProps) {
       {/* GALERIA */}
       <section className="border-t border-border bg-muted/30">
         <div className="mx-auto max-w-7xl px-4 lg:px-8 py-14">
-          <h2 className="text-2xl lg:text-3xl font-black">Projetos executados pela Fast Vidro</h2>
+          <h2 className="text-2xl lg:text-3xl font-black">Projetos executados pela {brandName}</h2>
           <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
             {gallery.map((g) => (
               <img width={1200} height={800}
@@ -136,7 +140,7 @@ export function ZonaBoxPage(props: ZonaBoxPageProps) {
 
       {/* DIFERENCIAIS */}
       <section className="mx-auto max-w-7xl px-4 lg:px-8 py-14">
-        <h2 className="text-2xl lg:text-3xl font-black">Por que escolher a Fast Vidro aqui</h2>
+        <h2 className="text-2xl lg:text-3xl font-black">Por que escolher a {brandName} aqui</h2>
         <div className="mt-8 grid gap-6 md:grid-cols-3">
           {differentials.map((d, i) => {
             const Icon = icons[i % icons.length];
@@ -174,7 +178,7 @@ export function ZonaBoxPage(props: ZonaBoxPageProps) {
           <div>
             <h2 className="text-2xl lg:text-3xl font-black">Medição gratuita e orçamento na hora</h2>
             <p className="mt-2 text-sm text-ink-foreground/75">
-              Fale agora com um consultor Fast Vidro pelo WhatsApp.
+              Fale agora com um consultor {brandName} pelo WhatsApp.
             </p>
           </div>
           <a

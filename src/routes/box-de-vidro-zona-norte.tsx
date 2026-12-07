@@ -18,9 +18,9 @@ const FAQ = [
 export const Route = createFileRoute("/box-de-vidro-zona-norte")({
   head: () => ({
     meta: [
-      { title: "Box de Vidro para Banheiro na Zona Norte SP | Fast Vidro" },
+      { title: "Box de Vidro para Banheiro na Zona Norte SP | Full Vidros" },
       { name: "description", content: "Fabricação e instalação rápida de box de banheiro na Zona Norte de SP. Vidro temperado 8mm com medição grátis e entrega agilizada." },
-      { property: "og:title", content: "Box de Vidro para Banheiro na Zona Norte SP | Fast Vidro" },
+      { property: "og:title", content: "Box de Vidro para Banheiro na Zona Norte SP | Full Vidros" },
       { property: "og:description", content: "Box de banheiro em vidro temperado 8mm na Zona Norte de SP. Medição grátis e instalação rápida." },
       { property: "og:type", content: "website" },
       { property: "og:url", content: "https://www.fastvidro.com.br/box-de-vidro-zona-norte" },
@@ -37,7 +37,7 @@ export const Route = createFileRoute("/box-de-vidro-zona-norte")({
         subtitle="Atendimento expresso, medição rápida e instalação de box de vidro temperado na Zona Norte."
         heroImage={hero}
         bairros={["Santana", "Tucuruvi", "Mandaqui", "Tremembé", "Jaçanã", "Vila Maria", "Vila Guilherme", "Imirim", "Casa Verde", "Vila Nova Cachoeirinha", "Parada Inglesa", "Freguesia do Ó"]}
-        intro="A Fast Vidro é especialista em box de banheiro sob medida na Zona Norte de São Paulo. Com equipe técnica dedicada à região, fazemos medição digital precisa, fabricação em vidro temperado de 8mm certificado e instalação limpa e rápida — ideal para apartamentos e casas dos bairros da ZN."
+        intro="A Full Vidros é especialista em box de banheiro sob medida na Zona Norte de São Paulo. Com equipe técnica dedicada à região, fazemos medição digital precisa, fabricação em vidro temperado de 8mm certificado e instalação limpa e rápida — ideal para apartamentos e casas dos bairros da ZN."
         differentials={[
           { title: "Equipe técnica dedicada à ZN", text: "Instaladores que atendem exclusivamente a Zona Norte, com agenda rápida e deslocamento curto." },
           { title: "Medição sem custo", text: "Visita técnica gratuita para conferir prumo, nível e vão real antes de fabricar." },
@@ -51,6 +51,7 @@ export const Route = createFileRoute("/box-de-vidro-zona-norte")({
         ]}
         ctaLabel="Orçamento Rápido para a Zona Norte"
         waMessage="Olá! Gostaria de um orçamento de box de vidro para a Zona Norte."
+        brandName="Full Vidros"
         faq={FAQ}
       />
     </SiteLayout>
