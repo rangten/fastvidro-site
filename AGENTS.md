@@ -3,4 +3,5 @@
 - Reuse `BoxModelShowcasePage` for bespoke box-model pages so their product layout, local-service content, gallery, and WhatsApp actions remain consistent.
 - Use typed TanStack Links for internal carousel destinations and anchors only for external destinations, keeping product navigation separate from WhatsApp actions.
 - Keep the existing door model URL when renaming its display name, and supply optional photo galleries through PortaSeoPage to preserve shared page layouts.
-- Maintain the dedicated LED mirror experience at the existing /espelhos-led URL and expose it through the Espelhos menu with hover, keyboard focus, and mobile access to preserve public navigation.
+- Maintain the dedicated LED mirror experience at the existing /espelhos-led URL and expose it through the Espelhos menu with hover, keyboard focus, and mobile access to preserve public navigation.- Keep sitemap lastmod dates in `src/lib/sitemap-lastmod.json`, regenerated with `bun scripts/gen-sitemap-lastmod.ts` after route changes, because git history is not available at runtime.
+- Bairros that should only have a /servicos page go in `SERVICOS_EXTRA` (bairros.ts) so they don't spawn category bairro pages.

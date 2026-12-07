@@ -19,3 +19,9 @@
 - [x] Rodapé das 5 páginas com o arquivo da logo oficial, igual ao cabeçalho, sem a marca em texto.
 - [x] Instagram do rodapé @full.vidros nas 5 páginas; @fast.vidro preservado nas demais.
 - [x] Título "Cuidado em cada detalhe." na Home e rodapé sem "com velocidade".
+
+## Fase 2 — troca de marca em todas as páginas (em lotes, aguardando aprovação)
+- [x] Lote 1: logo oficial e @full.vidros no cabeçalho/rodapé de todas as páginas; páginas /servicos/<bairro>; 2 bairros novos; limpeza do sitemap com lastmod; URLs com "$" sem redirecionamento.
+- [ ] Lote 2: Box de Banheiro, zonas, Portas, Espelhos, Projetos (aguarda aprovação do Lote 1).
+- [ ] Lote 3: bairros de Espelhos, Portas e Projetos.
+- [ ] Lote 4: bairros Secure Box (só marca, sem mexer na linha Secure Box) e blog.

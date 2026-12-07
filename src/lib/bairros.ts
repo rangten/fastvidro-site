@@ -1,4 +1,4 @@
-// Mestre SEO Local — Fast Vidro
+// Mestre SEO Local — Full Vidros
 // Bairros agrupados por zona; cada zona tem um bloco de texto único
 // para evitar duplicidade de conteúdo entre as páginas /servicos/:bairro.
 
@@ -22,7 +22,7 @@ export const ZONAS: ZonaInfo[] = [
       "Vila Guilherme", "Jaçanã", "Pirituba", "Cachoeirinha", "Guarulhos",
     ],
     texto:
-      "Se você está construindo ou reformando na Zona Norte de São Paulo, sabe que a região exige soluções práticas e sob medida para imóveis de alta densidade vertical e condomínios tradicionais. A Fast Vidro atende diariamente a Zona Norte com uma equipe técnica dedicada a realizar medições digitais precisas e instalações limpas. Nossos projetos de box de banheiro e vidros são desenhados para valorizar a arquitetura local, unindo durabilidade e o melhor aproveitamento de espaço para o seu ambiente.",
+      "Se você está construindo ou reformando na Zona Norte de São Paulo, sabe que a região exige soluções práticas e sob medida para imóveis de alta densidade vertical e condomínios tradicionais. A Full Vidros atende diariamente a Zona Norte com uma equipe técnica dedicada a realizar medições digitais precisas e instalações limpas. Nossos projetos de box de banheiro e vidros são desenhados para valorizar a arquitetura local, unindo durabilidade e o melhor aproveitamento de espaço para o seu ambiente.",
   },
   {
     id: "sul",
@@ -34,7 +34,7 @@ export const ZONAS: ZonaInfo[] = [
       "Jardim Europa", "Vila Sônia",
     ],
     texto:
-      "A Zona Sul de São Paulo é referência em lançamentos imobiliários de alto padrão, estúdios modernos e coberturas exclusivas. Atender o público exigente da ZS requer materiais de engenharia impecável e acabamentos minimalistas. A Fast Vidro executa projetos de vidraçaria na Zona Sul focando em designs contemporâneos, kits de linhas retas e roldanas de alta tecnologia, proporcionando salas de banho sofisticadas que combinam elegância e funcionalidade.",
+      "A Zona Sul de São Paulo é referência em lançamentos imobiliários de alto padrão, estúdios modernos e coberturas exclusivas. Atender o público exigente da ZS requer materiais de engenharia impecável e acabamentos minimalistas. A Full Vidros executa projetos de vidraçaria na Zona Sul focando em designs contemporâneos, kits de linhas retas e roldanas de alta tecnologia, proporcionando salas de banho sofisticadas que combinam elegância e funcionalidade.",
   },
   {
     id: "oeste",
@@ -45,7 +45,7 @@ export const ZONAS: ZonaInfo[] = [
       "Vila Madalena", "Parque São Domingos", "Vila Olímpia", "Santana de Parnaíba",
     ],
     texto:
-      "O vetor da Zona Oeste e suas regiões metropolitanas integradas destacam-se por condomínios fechados horizontais de alto padrão e apartamentos que valorizam a iluminação natural e o design aberto. A Fast Vidro desenvolve projetos personalizados na ZO com foco em máxima segurança e amplitude. Nossos vidros temperados e espelhos são lapidados com tecnologia de ponta para integrar e enriquecer o visual de ambientes exigentes.",
+      "O vetor da Zona Oeste e suas regiões metropolitanas integradas destacam-se por condomínios fechados horizontais de alto padrão e apartamentos que valorizam a iluminação natural e o design aberto. A Full Vidros desenvolve projetos personalizados na ZO com foco em máxima segurança e amplitude. Nossos vidros temperados e espelhos são lapidados com tecnologia de ponta para integrar e enriquecer o visual de ambientes exigentes.",
   },
   {
     id: "leste",
@@ -55,7 +55,7 @@ export const ZONAS: ZonaInfo[] = [
       "Belém", "Vila Carrão", "Ipiranga", "Anália Franco",
     ],
     texto:
-      "A Zona Leste se consolidou como uma das regiões com maior crescimento vertical e modernização residencial de São Paulo. Com rotinas dinâmicas, os novos apartamentos na ZL exigem inteligência na hora de otimizar espaço nos banheiros e salas. A Fast Vidro leva para a Zona Leste sistemas articulados (retráteis) e soluções sob medida que resolvem vãos estreitos, trazendo facilidade de limpeza e um acabamento industrial impecável.",
+      "A Zona Leste se consolidou como uma das regiões com maior crescimento vertical e modernização residencial de São Paulo. Com rotinas dinâmicas, os novos apartamentos na ZL exigem inteligência na hora de otimizar espaço nos banheiros e salas. A Full Vidros leva para a Zona Leste sistemas articulados (retráteis) e soluções sob medida que resolvem vãos estreitos, trazendo facilidade de limpeza e um acabamento industrial impecável.",
   },
   {
     id: "centro",
@@ -66,7 +66,7 @@ export const ZONAS: ZonaInfo[] = [
       "Pacaembu", "Higienópolis", "Jardins", "Frei Caneca",
     ],
     texto:
-      "Reformar no Centro de São Paulo e em seus bairros históricos exige muita experiência técnica devido às estruturas e prumos específicos de edifícios tradicionais ou novos microapartamentos. A Fast Vidro oferece atendimento especializado para a região central, dispondo de caixilharia robusta para grandes vãos e engenharia compacta de alta performance, garantindo vedação total, isolamento e segurança para sua obra.",
+      "Reformar no Centro de São Paulo e em seus bairros históricos exige muita experiência técnica devido às estruturas e prumos específicos de edifícios tradicionais ou novos microapartamentos. A Full Vidros oferece atendimento especializado para a região central, dispondo de caixilharia robusta para grandes vãos e engenharia compacta de alta performance, garantindo vedação total, isolamento e segurança para sua obra.",
   },
 ];
 
@@ -101,4 +101,23 @@ export function bairroFromSlug(slug: string): { nome: string; zona: ZonaInfo } |
 
 export function allBairroSlugs(): string[] {
   return Array.from(SLUG_TO_NAME.keys());
+}
+
+// Bairros com página somente em /servicos/<bairro> (não geram páginas
+// de espelhos, portas, projetos ou Secure Box).
+const SERVICOS_EXTRA: { nome: string; zona: Zona }[] = [
+  { nome: "Jardim São Paulo", zona: "norte" },
+  { nome: "Belenzinho", zona: "leste" },
+];
+
+export function servicosBairroFromSlug(slug: string): { nome: string; zona: ZonaInfo } | null {
+  const found = bairroFromSlug(slug);
+  if (found) return found;
+  const extra = SERVICOS_EXTRA.find((b) => toSlug(b.nome) === slug.toLowerCase());
+  const zona = extra && ZONAS.find((z) => z.id === extra.zona);
+  return extra && zona ? { nome: extra.nome, zona } : null;
+}
+
+export function allServicosSlugs(): string[] {
+  return [...allBairroSlugs(), ...SERVICOS_EXTRA.map((b) => toSlug(b.nome))];
 }

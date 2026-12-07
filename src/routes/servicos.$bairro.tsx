@@ -1,7 +1,7 @@
 import { createFileRoute, notFound, Link } from "@tanstack/react-router";
 import { Shield, Check, MapPin, MessageCircle, ArrowRight } from "lucide-react";
 import { SiteLayout } from "@/components/SiteLayout";
-import { bairroFromSlug } from "@/lib/bairros";
+import { servicosBairroFromSlug } from "@/lib/bairros";
 import { WHATSAPP_NUMBER } from "@/lib/site";
 import { BoxVariationTabs } from "@/components/BoxVariationTabs";
 import { RegioesPremiumFooter } from "@/components/RegioesPremiumFooter";
@@ -28,15 +28,15 @@ function hashSlug(s: string): number {
 
 export const Route = createFileRoute("/servicos/$bairro")({
   loader: ({ params }) => {
-    const data = bairroFromSlug(params.bairro);
+    const data = servicosBairroFromSlug(params.bairro);
     if (!data) throw notFound();
     return data;
   },
   head: ({ loaderData }) => {
-    if (!loaderData) return { meta: [{ title: "Vidraçaria — Fast Vidro" }] };
+    if (!loaderData) return { meta: [{ title: "Vidraçaria — Full Vidros" }] };
     const { nome } = loaderData;
-    const title = `Vidraçaria em ${nome}: Fast Vidro | Box e Cristais Sob Medida`;
-    const desc = `Procurando Vidraçaria em ${nome}? A Fast Vidro oferece instalação rápida de box de banheiro em ${nome}, espelhos e fechamentos com acabamento premium. Peça seu orçamento!`;
+    const title = `Vidraçaria em ${nome}: Full Vidros | Box e Cristais Sob Medida`;
+    const desc = `Procurando Vidraçaria em ${nome}? A Full Vidros oferece instalação rápida de box de banheiro em ${nome}, espelhos e fechamentos com acabamento premium. Peça seu orçamento!`;
     return {
       meta: [
         { title },
@@ -73,7 +73,7 @@ function BairroPage() {
   const waMsg = `Olá! Gostaria de um orçamento de box de vidro da Fast Vidro para o meu imóvel aqui em ${nome}.`;
   const waUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(waMsg)}`;
   const projeto = PROJETOS_HERO[hashSlug(nome) % PROJETOS_HERO.length];
-  const projetoAlt = `Instalação de box de vidro sob medida em ${nome} - Fast Vidro`;
+  const projetoAlt = `Instalação de box de vidro sob medida em ${nome} - Full Vidros`;
 
   return (
     <SiteLayout>
@@ -89,11 +89,11 @@ function BairroPage() {
             <MapPin className="h-3 w-3 text-primary" /> {zona.label} • São Paulo
           </div>
           <h1 className="mt-5 text-4xl sm:text-5xl lg:text-6xl font-black leading-[0.95] max-w-4xl">
-            Vidraçaria em {nome}: Fast Vidro | Box e Cristais Sob Medida
+            Vidraçaria em {nome}: Full Vidros | Box e Cristais Sob Medida
           </h1>
           <p className="mt-5 max-w-2xl text-base text-ink-foreground/80">
             Atendimento técnico em {nome} com medição precisa, vidros temperados certificados e
-            instalação no mesmo padrão Fast Vidro em toda a {zona.label}.
+            instalação no mesmo padrão Full Vidros em toda a {zona.label}.
           </p>
           <a
             href={waUrl}
@@ -122,7 +122,7 @@ function BairroPage() {
             style={{ backgroundColor: "transparent" }}
           >
             <div className="absolute top-4 left-4 z-10 inline-flex items-center gap-2 rounded-full bg-primary px-4 py-2 text-[11px] font-black uppercase tracking-wide text-primary-foreground shadow-md whitespace-nowrap">
-              <MapPin className="h-3.5 w-3.5" /> Projeto Fast Vidro • {nome}
+              <MapPin className="h-3.5 w-3.5" /> Projeto Full Vidros • {nome}
             </div>
             <div
               aria-hidden
@@ -150,7 +150,7 @@ function BairroPage() {
               {projeto.modelo}
             </p>
             <p className="text-sm lg:text-base text-white/75 leading-relaxed">
-              Projeto real Fast Vidro entregue em {nome} — vidro temperado 8mm
+              Projeto real Full Vidros entregue em {nome} — vidro temperado 8mm
               Cebrace/Guardian com película de segurança SECURE BOX.
             </p>
             <div className="mt-2 flex items-center gap-2 text-[11px] font-bold uppercase tracking-wider text-white/60">
@@ -181,7 +181,7 @@ function BairroPage() {
           <div className="mt-6 rounded-2xl bg-background p-7 border border-border">
             <h3 className="text-lg font-black">Compromisso com a Segurança da Sua Família</h3>
             <p className="mt-3 text-sm leading-relaxed text-foreground/85">
-              Na Fast Vidro, segurança não é um opcional. Todos os nossos projetos de box de vidro
+              Na Full Vidros, segurança não é um opcional. Todos os nossos projetos de box de vidro
               contam com vidros temperados normatizados e a opção de aplicação da película de
               segurança de alta resistência. Caso ocorra qualquer quebra por forte impacto, a
               película retém 100% dos fragmentos fixados na estrutura, impedindo acidentes graves.
@@ -202,7 +202,7 @@ function BairroPage() {
           Soluções em Vidros e Box Mais Procurados em {nome}
         </h3>
         <p className="mt-3 text-sm text-muted-foreground max-w-2xl">
-          Os modelos mais instalados em imóveis da {zona.label} pela equipe Fast Vidro.
+          Os modelos mais instalados em imóveis da {zona.label} pela equipe Full Vidros.
         </p>
 
         <ul className="mt-8 grid gap-5 md:grid-cols-3">

@@ -1,6 +1,14 @@
 import { createFileRoute } from "@tanstack/react-router";
 import type {} from "@tanstack/react-start";
-import { allBairroSlugs } from "@/lib/bairros";
+import { allBairroSlugs, allServicosSlugs } from "@/lib/bairros";
+import LASTMOD from "@/lib/sitemap-lastmod.json";
+
+// Data real da última alteração: a mais recente entre os arquivos que geram a página.
+const lastmodOf = (...files: string[]) =>
+  files.map((f) => (LASTMOD as Record<string, string>)[f]).filter(Boolean).sort().pop();
+
+const routeFile = (path: string) =>
+  path === "/" ? "routes/index.tsx" : `routes/${path.slice(1).replace(/\//g, ".")}.tsx`;
 
 const BASE_URL = "https://www.fastvidro.com.br";
 
@@ -76,6 +84,7 @@ interface SitemapEntry {
   path: string;
   changefreq?: "weekly" | "monthly";
   priority?: string;
+  sources?: string[];
 }
 
 export const Route = createFileRoute("/sitemap.xml")({
@@ -110,28 +119,33 @@ export const Route = createFileRoute("/sitemap.xml")({
           ),
 
           // ---- Páginas de bairro por categoria (URLs reais e finais) ----
-          ...bairros.map((slug) => ({
+          ...allServicosSlugs().map((slug) => ({
             path: `/servicos/${slug}`,
+            sources: ["routes/servicos.$bairro.tsx", "lib/bairros.ts"],
             changefreq: "monthly" as const,
             priority: "0.7",
           })),
           ...bairros.map((slug) => ({
             path: `/espelhos/${slug}`,
+            sources: ["routes/espelhos.$modelo.tsx", "lib/bairros.ts"],
             changefreq: "monthly" as const,
             priority: "0.7",
           })),
           ...bairros.map((slug) => ({
             path: `/portas-de-vidro/${slug}`,
+            sources: ["routes/portas-de-vidro.$modelo.tsx", "lib/bairros.ts"],
             changefreq: "monthly" as const,
             priority: "0.7",
           })),
           ...bairros.map((slug) => ({
             path: `/projetos/${slug}`,
+            sources: ["routes/projetos.$modelo.tsx", "lib/bairros.ts"],
             changefreq: "monthly" as const,
             priority: "0.7",
           })),
           ...bairros.map((slug) => ({
             path: `/secure-box/${slug}`,
+            sources: ["routes/secure-box.$bairro.tsx", "lib/bairros.ts"],
             changefreq: "monthly" as const,
             priority: "0.7",
           })),
@@ -146,12 +160,19 @@ export const Route = createFileRoute("/sitemap.xml")({
 
         // Segurança: remove qualquer URL que ainda contenha variáveis
         // de rota ($bairro, $modelo, etc.) — só URLs reais e finais.
-        const safe = entries.filter((e) => !e.path.includes("$"));
+        // Também ficam de fora as URLs de redirecionamento (/box-fume/<bairro>, /box-incolor/<bairro>).
+        const safe = entries.filter(
+          (e) => !e.path.includes("$") && !/^\/box-(fume|incolor)\/./.test(e.path),
+        );
 
         const urls = safe.map((e) =>
           [
             `  <url>`,
             `    <loc>${BASE_URL}${e.path}</loc>`,
+            (() => {
+              const d = lastmodOf(...(e.sources ?? [e.path.startsWith("/blog/") ? `routes/blog_.${e.path.slice(6)}.tsx` : routeFile(e.path), routeFile(e.path).replace(".tsx", ".index.tsx")]));
+              return d ? `    <lastmod>${d}</lastmod>` : null;
+            })(),
             e.changefreq ? `    <changefreq>${e.changefreq}</changefreq>` : null,
             e.priority ? `    <priority>${e.priority}</priority>` : null,
             `  </url>`,

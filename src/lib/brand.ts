@@ -15,7 +15,12 @@ const PHASE1_PATHS = [
 
 // "/espelhos/" e "/espelhos/" + barras extras contam como "/espelhos";
 // "/espelhos/banheiro" e outras páginas filhas NÃO contam.
-export function showNewBrand(pathname: string): boolean {
+export function showNewBrand(_pathname: string): boolean {
+  // Fase 2: logo, rodapé e Instagram da nova marca valem em todas as páginas.
+  return true;
+}
+
+export function isPhase1Page(pathname: string): boolean {
   const path = pathname.replace(/\/+$/, "");
   return PHASE1_PATHS.includes(path === "" ? "/" : path);
 }

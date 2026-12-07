@@ -116,7 +116,7 @@ export function BoxVariationTabs({ bairro }: Props) {
         </h2>
         <p className="mt-3 text-sm text-muted-foreground">
           Cada modelo abaixo está disponível nas cores Incolor e Fumê, instalado
-          sob medida pela equipe Fast Vidro em {bairro}.
+          sob medida pela equipe Full Vidros em {bairro}.
         </p>
       </div>
 
@@ -188,7 +188,7 @@ export function BoxVariationTabs({ bairro }: Props) {
                     >
                       <img width={1200} height={800}
                         src={src}
-                        alt={`${t.label} Incolor instalado em ${bairro} — projeto Fast Vidro ${i + 1}`}
+                        alt={`${t.label} Incolor instalado em ${bairro} — projeto Full Vidros ${i + 1}`}
                         loading="lazy"
                         className="h-full w-full object-contain"
                       />
@@ -218,7 +218,7 @@ export function BoxVariationTabs({ bairro }: Props) {
                     >
                       <img width={1200} height={800}
                         src={src}
-                        alt={`${t.label} Fumê instalado em ${bairro} — projeto Fast Vidro ${i + 1}`}
+                        alt={`${t.label} Fumê instalado em ${bairro} — projeto Full Vidros ${i + 1}`}
                         loading="lazy"
                         className="h-full w-full object-contain"
                       />

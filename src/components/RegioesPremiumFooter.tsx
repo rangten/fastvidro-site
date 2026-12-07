@@ -18,7 +18,7 @@ interface Props {
 export function RegioesPremiumFooter({
   basePath = "/servicos",
   title = "Regiões de Atendimento Premium",
-  brandName = "Fast Vidro",
+  brandName = "Full Vidros",
 }: Props = {}) {
   return (
     <section
