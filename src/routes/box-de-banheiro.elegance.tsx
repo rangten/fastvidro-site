@@ -8,7 +8,7 @@ import img2 from "@/assets/elegance-2.webp";
 import img3 from "@/assets/elegance-3.webp";
 import img4 from "@/assets/elegance-4.webp";
 
-const META_TITLE = "Box Elegance Roldanas Aparentes em SP | Box de Inox - Fast Vidro";
+const META_TITLE = "Box Elegance Roldanas Aparentes em SP | Box de Inox - Full Vidros";
 const META_DESC =
   "Procurando o legítimo Box Elegance com roldanas aparentes na Zona Norte de SP? Conheça o modelo com design moderno e deslizar suave em inox. Peça seu orçamento!";
 
@@ -96,7 +96,7 @@ function BoxElegancePage() {
         <article className="prose-fast">
           <p className="text-base leading-relaxed text-foreground/90">
             Se você deseja transformar o seu banheiro com um design contemporâneo e de alto
-            padrão, a <strong>Fast Vidro</strong> traz o modelo ideal. Somos a sua grande
+            padrão, a <strong>Full Vidros</strong> traz o modelo ideal. Somos a sua grande
             referência em <strong>box de vidro</strong> e especialista em projetos de{" "}
             <strong>box de banheiro na Zona Norte de São Paulo</strong> e demais regiões da
             capital. O <strong>Box Elegance com Roldanas Aparentes</strong> é a escolha
@@ -145,7 +145,7 @@ function BoxElegancePage() {
               Santana, Tucuruvi, Parada Inglesa, Jardim São Paulo, Vila Maria, Vila Guilherme,
               Casa Verde, Mandaqui e Tremembé
             </strong>{" "}
-            — a Fast Vidro orgulha-se de levar esse mesmo padrão de excelência para todas as
+            — a Full Vidros orgulha-se de levar esse mesmo padrão de excelência para todas as
             regiões de SP.
           </p>
           <p className="mt-5 text-base leading-relaxed text-foreground/90">

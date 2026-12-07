@@ -8,7 +8,7 @@ import img2 from "@/assets/transfer-2.webp";
 import img3 from "@/assets/transfer-3.webp";
 import img4 from "@/assets/transfer-4.webp";
 
-const META_TITLE = "Box Transfer 3 Portas em SP | Box para Vãos Pequenos - Fast Vidro";
+const META_TITLE = "Box Transfer 3 Portas em SP | Box para Vãos Pequenos - Full Vidros";
 const META_DESC =
   "Procurando Box Transfer de 3 portas para vãos pequenos na Zona Norte de SP? Ganhe muito mais abertura e passagem livre no seu banheiro compacto. Peça seu orçamento!";
 
@@ -96,7 +96,7 @@ function BoxTransferPage() {
         <article className="prose-fast">
           <p className="text-base leading-relaxed text-foreground/90">
             Se você tem um banheiro com o espaço do chuveiro muito estreito e acha que nenhum
-            box vai funcionar bem, a <strong>Fast Vidro</strong> traz a engenharia perfeita
+            box vai funcionar bem, a <strong>Full Vidros</strong> traz a engenharia perfeita
             para o seu lar. Somos a sua grande referência em <strong>box de vidro</strong> e
             especialista em projetos de{" "}
             <strong>box de banheiro na Zona Norte de São Paulo</strong> e demais regiões da
@@ -127,7 +127,7 @@ function BoxTransferPage() {
             excelente vedação contra a água do chuveiro.
           </p>
           <p className="mt-5 text-base leading-relaxed text-foreground/90">
-            Na Fast Vidro, priorizamos a máxima durabilidade. Nossos modelos são produzidos
+            Na Full Vidros, priorizamos a máxima durabilidade. Nossos modelos são produzidos
             rigorosamente sob medida com painéis de vidro temperado de 8mm de alta
             resistência e roldanas blindadas de alta performance, o que proporciona um
             deslizar leve, macio e muito silencioso no dia a dia. Para combinar com o seu
@@ -148,7 +148,7 @@ function BoxTransferPage() {
               Santana, Tucuruvi, Parada Inglesa, Jardim São Paulo, Vila Maria, Vila Guilherme,
               Casa Verde, Mandaqui e Tremembé
             </strong>{" "}
-            — a Fast Vidro orgulha-se de levar esse mesmo padrão de excelência para todas as
+            — a Full Vidros orgulha-se de levar esse mesmo padrão de excelência para todas as
             regiões de SP.
           </p>
           <p className="mt-5 text-base leading-relaxed text-foreground/90">

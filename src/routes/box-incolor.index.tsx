@@ -9,7 +9,7 @@ import { FOTOS_INCOLOR } from "@/lib/fotos";
 export const Route = createFileRoute("/box-incolor/")({
   head: () => ({
     meta: [
-      { title: "Box de Banheiro e Box de Vidro Incolor Sob Medida | Fast Vidro" },
+      { title: "Box de Banheiro e Box de Vidro Incolor Sob Medida | Full Vidros" },
       {
         name: "description",
         content:
@@ -65,7 +65,7 @@ export const Route = createFileRoute("/box-incolor/")({
             >
               <img width={1200} height={800}
                 src={foto}
-                alt="Box de Vidro Incolor sob medida - Fast Vidro"
+                alt="Box de Vidro Incolor sob medida - Full Vidros"
                 loading="lazy"
                 decoding="async"
                 className="max-h-[360px] sm:max-h-[420px] lg:max-h-[480px] w-auto max-w-full object-contain drop-shadow-2xl"
@@ -78,7 +78,7 @@ export const Route = createFileRoute("/box-incolor/")({
                 Onde Encontrar Box de Banheiro com Acabamento Premium?
               </h3>
               <p className="mt-5 text-base lg:text-lg leading-relaxed text-foreground/85">
-                Se você está redecorando ou construindo e quer saber onde encontrar box de banheiro com a máxima qualidade, a Fast Vidro oferece uma linha completa de box de vidro temperado 8mm. Desenvolvemos projetos personalizados para todos os estilos de ambientes, incluindo o moderno box frontal, o tradicional box de correr, o sofisticado box até o teto (totalmente vedado), além de soluções inteligentes como o box de canto (em L), o clássico box de abrir, o versátil box flex articulado (tipo camarão para espaços compactos) e o elegante box elegance com roldanas de inox aparentes.
+                Se você está redecorando ou construindo e quer saber onde encontrar box de banheiro com a máxima qualidade, a Full Vidros oferece uma linha completa de box de vidro temperado 8mm. Desenvolvemos projetos personalizados para todos os estilos de ambientes, incluindo o moderno box frontal, o tradicional box de correr, o sofisticado box até o teto (totalmente vedado), além de soluções inteligentes como o box de canto (em L), o clássico box de abrir, o versátil box flex articulado (tipo camarão para espaços compactos) e o elegante box elegance com roldanas de inox aparentes.
               </p>
             </div>
           </div>

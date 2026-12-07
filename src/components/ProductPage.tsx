@@ -127,7 +127,7 @@ export function ProductPage({
                         <div className="flex items-start justify-between gap-3">
                           <img
                             src={fastVidroLogo}
-                            alt="Fast Vidro"
+                            alt="Full Vidros"
                             width={150}
                             height={60}
                             loading="lazy"

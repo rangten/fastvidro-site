@@ -11,16 +11,16 @@ const FAQ = [
   { q: "Qual o preço de um box de vidro na Zona Leste?", a: "O valor depende do vão, do modelo e da cor do vidro. Enviamos o orçamento pelo WhatsApp em poucos minutos após as medidas iniciais." },
   { q: "Quais bairros da Zona Leste são atendidos?", a: "Tatuapé, Anália Franco, Mooca, Vila Formosa, Belém, Penha, Vila Prudente, Carrão, Itaquera, Aricanduva e região." },
   { q: "O vidro é certificado?", a: "Sim. Usamos vidro temperado de 8mm certificado, que ao quebrar se fragmenta em pedaços pequenos, reduzindo o risco de corte." },
-  { q: "Qual a garantia do box?", a: "Garantia de fabricação e instalação, com assistência técnica direta da Fast Vidro." },
+  { q: "Qual a garantia do box?", a: "Garantia de fabricação e instalação, com assistência técnica direta da Full Vidros." },
   { q: "Vocês parcelam o pagamento?", a: "Sim, trabalhamos com condições facilitadas de pagamento — consulte pelo WhatsApp." },
 ];
 
 export const Route = createFileRoute("/box-de-vidro-zona-leste")({
   head: () => ({
     meta: [
-      { title: "Box de Vidro para Banheiro na Zona Leste SP | Fast Vidro" },
+      { title: "Box de Vidro para Banheiro na Zona Leste SP | Full Vidros" },
       { name: "description", content: "Preço justo e instalação rápida de box de vidro para banheiro na Zona Leste SP. Vidro temperado certificado e garantia." },
-      { property: "og:title", content: "Box de Vidro para Banheiro na Zona Leste SP | Fast Vidro" },
+      { property: "og:title", content: "Box de Vidro para Banheiro na Zona Leste SP | Full Vidros" },
       { property: "og:description", content: "Box de vidro temperado certificado na Zona Leste de SP, com preço justo, agilidade e garantia." },
       { property: "og:type", content: "website" },
       { property: "og:url", content: "https://www.fastvidro.com.br/box-de-vidro-zona-leste" },
@@ -37,7 +37,7 @@ export const Route = createFileRoute("/box-de-vidro-zona-leste")({
         subtitle="Qualidade, segurança e preço direto da fábrica para instalação de box de vidro na Zona Leste."
         heroImage={hero}
         bairros={["Tatuapé", "Mooca", "Vila Formosa", "Belém", "Penha", "Vila Prudente", "Vila Carrão", "Ipiranga"]}
-        intro="A Fast Vidro atende a Zona Leste de São Paulo com o melhor custo-benefício em box de banheiro: fabricação própria, vidro temperado de 8mm certificado e agilidade de entrega. Do Tatuapé a Itaquera, nossa equipe faz a medição gratuita e instala com garantia total."
+        intro="A Full Vidros atende a Zona Leste de São Paulo com o melhor custo-benefício em box de banheiro: fabricação própria, vidro temperado de 8mm certificado e agilidade de entrega. Do Tatuapé a Itaquera, nossa equipe faz a medição gratuita e instala com garantia total."
         differentials={[
           { title: "Melhor custo-benefício", text: "Preço direto da fábrica, sem intermediários, com condições facilitadas de pagamento." },
           { title: "Agilidade de entrega", text: "Prazos curtos entre medição, fabricação e instalação em toda a Zona Leste." },

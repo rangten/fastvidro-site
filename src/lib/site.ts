@@ -8,7 +8,7 @@ export const WHATSAPP_NUMBER = "5511990238648";
 
 export const SITE = {
   name: "Fast Vidro",
-  tagline: "Agilidade e segurança em vidros",
+  tagline: "Soluções em vidros e espelhos",
   phone: "(11) 99023-8648",
   whatsapp: WHATSAPP_NUMBER,
   email: "contato@fastvidro.com.br",

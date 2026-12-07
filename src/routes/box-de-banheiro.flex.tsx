@@ -9,7 +9,7 @@ import flex3 from "@/assets/flex-3.webp";
 import flex4 from "@/assets/flex-4.webp";
 import flex5 from "@/assets/flex-5.webp";
 
-const META_TITLE = "Box Flex na Zona Norte de SP | Box Articulado - Fast Vidro";
+const META_TITLE = "Box Flex na Zona Norte de SP | Box Articulado - Full Vidros";
 const META_DESC =
   "Procurando o legítimo Box Flex na Zona Norte de São Paulo? Ganhe até 90% de vão livre no banheiro pequeno. Atendemos Santana, Tucuruvi e toda a ZN. Peça orçamento!";
 
@@ -80,7 +80,7 @@ function BoxFlexPage() {
         <article className="prose-fast">
           <p className="text-base leading-relaxed text-foreground/90">
             Se você procura otimizar o espaço do seu ambiente com elegância e alta qualidade, a{" "}
-            <strong>Fast Vidro</strong> é a sua grande referência em <strong>box de vidro</strong> e
+            <strong>Full Vidros</strong> é a sua grande referência em <strong>box de vidro</strong> e
             especialista em <strong>box de banheiro na Zona Norte de São Paulo</strong>. Sabendo
             que os novos apartamentos e residências da nossa região contam com banheiros cada vez
             mais compactos, trazemos a engenharia perfeita para o seu lar: o legítimo{" "}
@@ -116,7 +116,7 @@ function BoxFlexPage() {
           </h2>
           <p className="mt-4 text-base leading-relaxed text-foreground/90">
             Consolidada como a principal referência quando o assunto é instalação de{" "}
-            <strong>box de banheiro na Zona Norte de São Paulo</strong>, a Fast Vidro orgulha-se
+            <strong>box de banheiro na Zona Norte de São Paulo</strong>, a Full Vidros orgulha-se
             de entregar um atendimento rápido, medição precisa com técnicos experientes e uma
             instalação impecável. Atendemos com agilidade e máxima eficiência os principais
             bairros da Zona Norte de SP, incluindo:

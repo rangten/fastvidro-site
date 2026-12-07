@@ -92,7 +92,7 @@ export function ModelDetailPage({
               </span>
               <h2 className="mt-3 text-4xl font-black">Projetos instalados</h2>
               <p className="mt-3 text-sm text-ink-foreground/60 max-w-xl">
-                Fotos reais do modelo {model.name} instalado em obras Fast Vidro.
+                Fotos reais do modelo {model.name} instalado em obras Full Vidros.
               </p>
             </div>
           </div>

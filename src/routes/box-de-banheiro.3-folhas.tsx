@@ -6,7 +6,7 @@ import gallery3 from "@/assets/box-3-folhas-galeria-3.webp";
 import gallery4 from "@/assets/box-3-folhas-galeria-4.webp";
 
 const CANONICAL = "https://www.fastvidro.com.br/box-de-banheiro/3-folhas";
-const META_TITLE = "Box 3 Folhas em SP | Duas Folhas Móveis e Vão Ampliado - Fast Vidro";
+const META_TITLE = "Box 3 Folhas em SP | Duas Folhas Móveis e Vão Ampliado - Full Vidros";
 const META_DESC = "Box 3 Folhas sob medida em São Paulo, com duas folhas móveis e uma fixa. Mais abertura, deslize suave e vidro temperado. Solicite um orçamento.";
 
 const gallery = [
@@ -36,7 +36,7 @@ export const Route = createFileRoute("/box-de-banheiro/3-folhas")({
         name: "Box 3 Folhas",
         alternateName: "Box 3 Portas",
         description: META_DESC,
-        brand: { "@type": "Brand", name: "Fast Vidro" },
+        brand: { "@type": "Brand", name: "Full Vidros" },
         url: CANONICAL,
         areaServed: { "@type": "City", name: "São Paulo" },
         offers: { "@type": "Offer", availability: "https://schema.org/InStock", priceCurrency: "BRL", url: CANONICAL },
@@ -54,7 +54,7 @@ function BoxTresFolhasPage() {
       introduction="Com duas folhas móveis e uma fixa, o Box 3 Folhas aumenta a área de abertura e combina praticidade, deslize suave e acabamento moderno em banheiros com espaço intermediário."
       paragraphs={[
         "Também conhecido como Box 3 Portas, este modelo distribui o fechamento em três painéis. As duas folhas móveis correm de forma coordenada e se recolhem junto à folha fixa, criando uma passagem maior que a de um box de correr tradicional.",
-        "A Fast Vidro fabrica cada conjunto conforme o vão do banheiro, utilizando vidro temperado de alta resistência, roldanas de movimento suave e perfis com acabamento preciso. O resultado é um box funcional, elegante e adequado ao uso diário.",
+        "A Full Vidros fabrica cada conjunto conforme o vão do banheiro, utilizando vidro temperado de alta resistência, roldanas de movimento suave e perfis com acabamento preciso. O resultado é um box funcional, elegante e adequado ao uso diário.",
       ]}
       benefitsTitle="Diferenciais do Box 3 Folhas"
       benefits={[

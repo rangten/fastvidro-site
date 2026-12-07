@@ -8,7 +8,7 @@ import imgCorrer from "@/assets/tradicional-correr.webp";
 import imgCanto from "@/assets/tradicional-canto.webp";
 
 const CANONICAL = "https://www.fastvidro.com.br/box-de-banheiro/de-abrir";
-const META_TITLE = "Box de Abrir em SP | Porta de Giro em Vidro Temperado - Fast Vidro";
+const META_TITLE = "Box de Abrir em SP | Porta de Giro em Vidro Temperado - Full Vidros";
 const META_DESC =
   "Box de Abrir (porta de giro) em vidro temperado 8mm na Zona Norte e toda São Paulo. Ideal para vãos pequenos. Medição técnica gratuita e instalação rápida. Peça orçamento!";
 
@@ -78,7 +78,7 @@ function BoxDeAbrirPage() {
         <article className="prose-fast">
           <p className="text-base leading-relaxed text-foreground/90">
             Se o seu banheiro é compacto e não dispõe de espaço livre nas laterais para o
-            deslizamento de folhas de correr, a <strong>Fast Vidro</strong> tem a solução ideal.
+            deslizamento de folhas de correr, a <strong>Full Vidros</strong> tem a solução ideal.
             Somos a sua grande referência em <strong>box de vidro</strong> e especialista em{" "}
             <strong>box de banheiro na Zona Norte de São Paulo</strong> e demais regiões da
             capital. O <strong>Box de Abrir</strong> (também conhecido como box com porta de giro)
@@ -98,7 +98,7 @@ function BoxDeAbrirPage() {
             Vidro Temperado de 8mm e Ferragens de Alta Resistência
           </h2>
           <p className="mt-4 text-base leading-relaxed text-foreground/90">
-            O Box de Abrir da Fast Vidro é produzido rigorosamente sob medida com painéis de{" "}
+            O Box de Abrir da Full Vidros é produzido rigorosamente sob medida com painéis de{" "}
             <strong>vidro temperado de 8mm de espessura</strong>, certificado e com resistência
             mecânica até cinco vezes superior à do vidro comum. As dobradiças são fabricadas em
             latão maciço cromado, com regulagem de alinhamento e fechamento suave, garantindo
@@ -124,7 +124,7 @@ function BoxDeAbrirPage() {
               Santana, Tucuruvi, Parada Inglesa, Jardim São Paulo, Vila Maria, Vila Guilherme,
               Casa Verde, Mandaqui e Tremembé
             </strong>{" "}
-            — a Fast Vidro orgulha-se de levar esse mesmo padrão de excelência para todas as
+            — a Full Vidros orgulha-se de levar esse mesmo padrão de excelência para todas as
             regiões de SP.
           </p>
           <p className="mt-5 text-base leading-relaxed text-foreground/90">

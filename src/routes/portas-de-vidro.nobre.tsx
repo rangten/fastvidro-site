@@ -2,7 +2,7 @@ import { createFileRoute } from "@tanstack/react-router";
 import { PortaSeoPage } from "@/components/PortaSeoPage";
 import img from "@/assets/porta-nobre.webp";
 
-const TITLE = "Porta Nobre com Amortecedor em SP | Alumínio Reforçado - Fast Vidro";
+const TITLE = "Porta Nobre com Amortecedor em SP | Alumínio Reforçado - Full Vidros";
 const DESC = "Procurando Porta Nobre com sistema de amortecimento duplo na Zona Norte de SP? Conheça o modelo premium com perfis robustos para fechamentos e divisórias. Peça seu orçamento!";
 
 export const Route = createFileRoute("/portas-de-vidro/nobre")({
@@ -25,7 +25,7 @@ export const Route = createFileRoute("/portas-de-vidro/nobre")({
       h1="Porta Nobre em São Paulo: Robustez e Sistema Antimpacto Premium"
       heroLead="Sistema de porta deslizante com amortecedores duplos e segurança reforçada — alumínio robusto para divisórias e fechamentos amplos."
       heroImage={img}
-      heroImageAlt="Porta Nobre com amortecedor e alumínio reforçado - Fast Vidro"
+      heroImageAlt="Porta Nobre com amortecedor e alumínio reforçado - Full Vidros"
       waMessage="Olá! Quero um orçamento para a Porta Nobre com a Fast Vidro."
       benefits={[
         "Design nobre e exclusivo",
@@ -35,7 +35,7 @@ export const Route = createFileRoute("/portas-de-vidro/nobre")({
         "Disponível em Preto, Branco e Cromado",
       ]}
       paragraphs={[
-        <>Para quem exige o máximo de estabilidade estrutural e proteção em vãos amplos, a Fast Vidro traz a legítima <strong>Porta Nobre</strong>. Desenvolvida com a tecnologia de ponta da Ideia Glass, somos especialistas em aplicar essa solução de alto padrão na <strong>Zona Norte de São Paulo</strong> e em toda a região metropolitana.</>,
+        <>Para quem exige o máximo de estabilidade estrutural e proteção em vãos amplos, a Full Vidros traz a legítima <strong>Porta Nobre</strong>. Desenvolvida com a tecnologia de ponta da Ideia Glass, somos especialistas em aplicar essa solução de alto padrão na <strong>Zona Norte de São Paulo</strong> e em toda a região metropolitana.</>,
         <>O maior diferencial da Porta Nobre é o seu <strong>sistema de amortecimento duplo</strong> (na abertura e no fechamento). Esse mecanismo impede batidas bruscas, garantindo que o vidro deslize de forma controlada e segura, ideal para casas com crianças. Suas paredes de alumínio são significativamente mais espessas que o padrão de mercado, conferindo uma resistência mecânica sem igual para fechamentos de áreas externas, divisórias de salas e vãos de grande porte.</>,
         <>Disponível em acabamentos incríveis como Preto, Branco e Cromado. Conte com nossa equipe técnica qualificada para uma instalação perfeita em Santana, Vila Maria, Tremembé e demais zonas de SP.</>,
       ]}

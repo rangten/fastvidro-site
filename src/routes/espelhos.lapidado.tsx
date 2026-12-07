@@ -5,9 +5,9 @@ import espelhoLapidado from "@/assets/espelho-lapidado.webp";
 export const Route = createFileRoute("/espelhos/lapidado")({
   head: () => ({
     meta: [
-      { title: "Espelho Lapidado sob Medida em SP | Acabamento Clean - Fast Vidro" },
+      { title: "Espelho Lapidado sob Medida em SP | Acabamento Clean - Full Vidros" },
       { name: "description", content: "Procurando Espelho Lapidado com bordas polidas na Zona Norte de SP? O modelo ideal para um visual minimalista e seguro em mesas, paredes e armários. Faça seu orçamento!" },
-      { property: "og:title", content: "Espelho Lapidado sob Medida em SP | Acabamento Clean - Fast Vidro" },
+      { property: "og:title", content: "Espelho Lapidado sob Medida em SP | Acabamento Clean - Full Vidros" },
       { property: "og:description", content: "Procurando Espelho Lapidado com bordas polidas na Zona Norte de SP? O modelo ideal para um visual minimalista e seguro em mesas, paredes e armários. Faça seu orçamento!" },
       { property: "og:url", content: "/espelhos/lapidado" },
     ],
@@ -19,7 +19,7 @@ export const Route = createFileRoute("/espelhos/lapidado")({
     <MirrorSeoPage
       eyebrow="Espelho Lapidado"
       h1="Espelho Lapidado em São Paulo: Estilo Minimalista com Bordas Polidas de Alta Segurança"
-      heroLead="O clássico do minimalismo. A Fast Vidro oferece o melhor serviço de corte e tratamento de bordas da cidade, com forte atuação na Zona Norte de São Paulo."
+      heroLead="O clássico do minimalismo. A Full Vidros oferece o melhor serviço de corte e tratamento de bordas da cidade, com forte atuação na Zona Norte de São Paulo."
       heroImage={espelhoLapidado}
       heroImageAlt="Espelho lapidado com bordas polidas instalado em parede de sala em São Paulo"
       benefits={[
@@ -30,7 +30,7 @@ export const Route = createFileRoute("/espelhos/lapidado")({
         "Preço de fábrica com entrega rápida na Zona Norte de SP",
       ]}
       paragraphs={[
-        <>O <strong>Espelho Lapidado</strong> é o verdadeiro clássico do minimalismo. Se você busca uma peça clean, onde o destaque total seja o reflexo e a integração com o ambiente, a Fast Vidro oferece o melhor serviço de corte e tratamento de bordas da cidade, com forte atuação na <strong>Zona Norte de São Paulo</strong> e entrega rápida em toda a capital.</>,
+        <>O <strong>Espelho Lapidado</strong> é o verdadeiro clássico do minimalismo. Se você busca uma peça clean, onde o destaque total seja o reflexo e a integração com o ambiente, a Full Vidros oferece o melhor serviço de corte e tratamento de bordas da cidade, com forte atuação na <strong>Zona Norte de São Paulo</strong> e entrega rápida em toda a capital.</>,
         <>O processo de lapidação consiste em lixar e polir as bordas brutas do espelho recém-cortado. Esse tratamento elimina totalmente as partes cortantes do vidro, tornando o manuseio e a limpeza 100% seguros para a sua família. Visualmente, as bordas ganham um acabamento liso, arredondado ou reto com um leve brilho translúcido. É o modelo mais indicado para colagem direta em paredes, revestimento de portas de guarda-roupas, tampos de mesa e nichos decorativos.</>,
         <>Garantimos um corte milimétrico e o uso de matéria-prima de espessura robusta (4mm a 6mm) das marcas Guardian e Cebrace. Peça sua cotação para Santana, Casa Verde, Mandaqui e garanta preço de fábrica.</>,
       ]}

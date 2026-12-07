@@ -39,7 +39,7 @@ export function ZonaBoxPage(props: ZonaBoxPageProps) {
     ctaLabel,
     waMessage,
     faq,
-    brandName = "Fast Vidro",
+    brandName = "Full Vidros",
   } = props;
 
   const icons = [ShieldCheck, Ruler, Truck];

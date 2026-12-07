@@ -9,11 +9,11 @@ import { FOTOS_FUME } from "@/lib/fotos";
 export const Route = createFileRoute("/box-fume/")({
   head: () => ({
     meta: [
-      { title: "Box de Banheiro e Box de Vidro Fumê Sob Medida | Fast Vidro" },
+      { title: "Box de Banheiro e Box de Vidro Fumê Sob Medida | Full Vidros" },
       {
         name: "description",
         content:
-          "Box de Vidro Fumê sob medida em São Paulo. Privacidade, sofisticação e instalação rápida pela Fast Vidro. Modelos Flex, Elegance, Piso Teto, Tradicional e mais.",
+          "Box de Vidro Fumê sob medida em São Paulo. Privacidade, sofisticação e instalação rápida pela Full Vidros. Modelos Flex, Elegance, Piso Teto, Tradicional e mais.",
       },
     ],
   }),
@@ -64,7 +64,7 @@ export const Route = createFileRoute("/box-fume/")({
             >
               <img width={1200} height={800}
                 src={foto}
-                alt="Box de Vidro Fumê sob medida - Fast Vidro"
+                alt="Box de Vidro Fumê sob medida - Full Vidros"
                 loading="lazy"
                 decoding="async"
                 className="max-h-[350px] lg:max-h-[450px] w-auto max-w-full object-contain mx-auto drop-shadow-2xl"
@@ -76,7 +76,7 @@ export const Route = createFileRoute("/box-fume/")({
                 Onde Encontrar Box de Banheiro Fumê com Acabamento de Alta Engenharia?
               </h3>
               <p className="mt-5 text-base lg:text-lg leading-relaxed text-foreground/85">
-                Para quem busca aliar privacidade, sofisticação e um toque de modernidade no projeto do banheiro, a Fast Vidro oferece a linha premium de box de vidro fumê temperado 8mm (trabalhamos com marcas líderes como Cebrace e Guardian). Desenvolvemos soluções personalizadas para atender perfeitamente ao seu espaço, incluindo o imponente box frontal fumê, o prático box de correr, o sofisticado box até o teto (ideal para projetos modernos), além do funcional box de canto (em L), do clássico box de abrir, do exclusivo box elegance com roldanas de inox aparentes e do versátil box flex articulado (sistema camarão que otimiza vãos compactos).
+                Para quem busca aliar privacidade, sofisticação e um toque de modernidade no projeto do banheiro, a Full Vidros oferece a linha premium de box de vidro fumê temperado 8mm (trabalhamos com marcas líderes como Cebrace e Guardian). Desenvolvemos soluções personalizadas para atender perfeitamente ao seu espaço, incluindo o imponente box frontal fumê, o prático box de correr, o sofisticado box até o teto (ideal para projetos modernos), além do funcional box de canto (em L), do clássico box de abrir, do exclusivo box elegance com roldanas de inox aparentes e do versátil box flex articulado (sistema camarão que otimiza vãos compactos).
               </p>
             </div>
           </div>

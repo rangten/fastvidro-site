@@ -10,9 +10,9 @@ const category = CATEGORIES["portas-de-vidro"];
 export const Route = createFileRoute("/portas-de-vidro/")({
   head: () => ({
     meta: [
-      { title: "Portas de Vidro — Fast Vidro" },
+      { title: "Portas de Vidro — Full Vidros" },
       { name: "description", content: "Portas de vidro temperado: Vision, Nobre, Flex, de Correr e Porta 3 Folhas. Integração de ambientes com luz e elegância." },
-      { property: "og:title", content: "Portas de Vidro — Fast Vidro" },
+      { property: "og:title", content: "Portas de Vidro — Full Vidros" },
       { property: "og:description", content: "Portas de vidro sob medida com acabamentos premium." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
@@ -26,7 +26,7 @@ export const Route = createFileRoute("/portas-de-vidro/")({
         title="Portas de vidro que integram e iluminam"
         subtitle="Soluções para residências, escritórios e comércio com vidros incolor, jateado, fumê ou bronze."
         heroImage={img}
-        intro="Portas de vidro ampliam visualmente o ambiente, levam luz natural para áreas internas e dão um ar contemporâneo a qualquer projeto. A Fast Vidro produz portas sob medida com vidro temperado de alta segurança e ferragens de longa durabilidade."
+        intro="Portas de vidro ampliam visualmente o ambiente, levam luz natural para áreas internas e dão um ar contemporâneo a qualquer projeto. A Full Vidros produz portas sob medida com vidro temperado de alta segurança e ferragens de longa durabilidade."
         features={[
           "Vidro temperado 8mm ou 10mm certificado",
           "Opções incolor, jateado, fumê e bronze",

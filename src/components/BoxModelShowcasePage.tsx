@@ -95,7 +95,7 @@ export function BoxModelShowcasePage({
           </ul>
           <h2 className="mt-12 text-3xl font-black">Atendimento especializado em São Paulo</h2>
           <p className="mt-4 text-base leading-relaxed text-foreground/90">
-            A Fast Vidro realiza medição e instalação na Zona Norte — incluindo Santana, Tucuruvi,
+            A Full Vidros realiza medição e instalação na Zona Norte — incluindo Santana, Tucuruvi,
             Parada Inglesa, Jardim São Paulo, Vila Maria, Vila Guilherme, Casa Verde, Mandaqui e
             Tremembé — e também atende as zonas Sul, Leste e Oeste de São Paulo.
           </p>

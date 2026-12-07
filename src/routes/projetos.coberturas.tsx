@@ -2,7 +2,7 @@ import { createFileRoute } from "@tanstack/react-router";
 import { ProjectSeoPage } from "@/components/ProjectSeoPage";
 import hero from "@/assets/projeto-coberturas.webp";
 
-const TITLE = "Cobertura de Vidro em SP | Vidro Laminado Estrutural - Fast Vidro";
+const TITLE = "Cobertura de Vidro em SP | Vidro Laminado Estrutural - Full Vidros";
 const DESC = "Projetos de coberturas de vidro laminado na Zona Norte de SP. Iluminação natural com segurança e proteção térmica para garagens, corredores e áreas gourmet. Peça orçamento!";
 
 export const Route = createFileRoute("/projetos/coberturas")({
@@ -24,7 +24,7 @@ export const Route = createFileRoute("/projetos/coberturas")({
       h1="Coberturas de Vidro em São Paulo: Iluminação Natural com Engenharia de Alta Resistência"
       heroLead="Estruturas envidraçadas em vidro laminado para garagens, jardins, pergolados e áreas gourmet, com total segurança."
       heroImage={hero}
-      heroImageAlt="Cobertura de vidro laminado Fast Vidro"
+      heroImageAlt="Cobertura de vidro laminado Full Vidros"
       benefits={[
         "Vidro laminado obrigatório para sobre cabeças",
         "Estruturas em alumínio ou aço tratado",
@@ -32,7 +32,7 @@ export const Route = createFileRoute("/projetos/coberturas")({
         "Ideal para garagens, pergolados e áreas gourmet",
       ]}
       paragraphs={[
-        <>Para cobrir áreas externas sem perder a luminosidade natural do dia e a beleza do céu, a <strong>cobertura de vidro</strong> é a solução arquitetônica mais elegante do mercado. A Fast Vidro projeta e instala estruturas metálicas e envidraçadas com foco em segurança total na <strong>Zona Norte de São Paulo</strong> e em todas as zonas da cidade.</>,
+        <>Para cobrir áreas externas sem perder a luminosidade natural do dia e a beleza do céu, a <strong>cobertura de vidro</strong> é a solução arquitetônica mais elegante do mercado. A Full Vidros projeta e instala estruturas metálicas e envidraçadas com foco em segurança total na <strong>Zona Norte de São Paulo</strong> e em todas as zonas da cidade.</>,
         <>Seguindo rigorosamente as normas de segurança para envidraçamento sobre cabeças, todas as nossas coberturas são fabricadas obrigatoriamente com <strong>vidro laminado</strong>. Essa tecnologia de engenharia garante que, em caso de impacto por queda de objetos, o vidro trinque mas permaneça totalmente preso à película interna, evitando acidentes na área abaixo. É a escolha ideal para coberturas de garagens, corredores laterais, jardins de inverno, pergolados e áreas gourmet residenciais ou comerciais.</>,
         <>Trabalhamos com estruturas de alumínio com pintura eletrostática ou aço tratado, além de opções de vidros com controle solar (refletivos) para reduzir o calor. Solicite a visita técnica da nossa equipe no Tucuruvi, Santana, Casa Verde, Mandaqui ou qualquer bairro de SP.</>,
       ]}

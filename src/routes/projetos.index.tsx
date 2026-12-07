@@ -10,9 +10,9 @@ const category = CATEGORIES["projetos"];
 export const Route = createFileRoute("/projetos/")({
   head: () => ({
     meta: [
-      { title: "Projetos personalizados — Fast Vidro" },
+      { title: "Projetos personalizados — Full Vidros" },
       { name: "description", content: "Projetos personalizados em vidro para residências, comércio e escritórios." },
-      { property: "og:title", content: "Projetos personalizados — Fast Vidro" },
+      { property: "og:title", content: "Projetos personalizados — Full Vidros" },
       { property: "og:description", content: "Soluções sob medida em vidro para qualquer ambiente." },
     ],
   }),
@@ -24,7 +24,7 @@ export const Route = createFileRoute("/projetos/")({
         title="Vidro sob medida. Sem limites."
         subtitle="Soluções personalizadas em vidro para residências, escritórios, lojas e obras de grande porte."
         heroImage={img}
-        intro="A Fast Vidro desenvolve projetos personalizados em vidro temperado e laminado, do residencial ao corporativo. Cada projeto é único: da concepção até a instalação, garantimos acabamento impecável e prazo cumprido."
+        intro="A Full Vidros desenvolve projetos personalizados em vidro temperado e laminado, do residencial ao corporativo. Cada projeto é único: da concepção até a instalação, garantimos acabamento impecável e prazo cumprido."
         features={[
           "Atendimento técnico e visita gratuita",
           "Vidros temperados e laminados certificados",

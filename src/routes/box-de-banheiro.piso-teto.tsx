@@ -7,7 +7,7 @@ import img2 from "@/assets/piso-teto-2.webp";
 import img3 from "@/assets/piso-teto-3.webp";
 import img4 from "@/assets/piso-teto-4.webp";
 
-const META_TITLE = "Box Piso ao Teto em SP | Box Até o Teto Efeito Sauna - Fast Vidro";
+const META_TITLE = "Box Piso ao Teto em SP | Box Até o Teto Efeito Sauna - Full Vidros";
 const META_DESC =
   "Quer um Box Piso Teto com efeito sauna para seu banheiro? Especialistas em box de banheiro sob medida em toda a cidade de São Paulo. Conforto térmico e design. Peça orçamento!";
 
@@ -76,7 +76,7 @@ function BoxPisoTetoPage() {
         <article className="prose-fast">
           <p className="text-base leading-relaxed text-foreground/90">
             Se você deseja transformar o seu banheiro em um verdadeiro spa residencial, a{" "}
-            <strong>Fast Vidro</strong> é a sua grande referência em <strong>box de vidro</strong>{" "}
+            <strong>Full Vidros</strong> é a sua grande referência em <strong>box de vidro</strong>{" "}
             e especialista em projetos de{" "}
             <strong>box de banheiro na Zona Norte de São Paulo</strong> e demais regiões da
             capital. O <strong>Box Piso ao Teto</strong> é a escolha perfeita para quem não abre
@@ -124,7 +124,7 @@ function BoxPisoTetoPage() {
               Santana, Tucuruvi, Parada Inglesa, Jardim São Paulo, Vila Maria, Vila Guilherme,
               Casa Verde, Mandaqui e Tremembé
             </strong>{" "}
-            — a Fast Vidro expandiu sua estrutura para levar essa mesma qualidade a toda a
+            — a Full Vidros expandiu sua estrutura para levar essa mesma qualidade a toda a
             capital paulista.
           </p>
           <p className="mt-5 text-base leading-relaxed text-foreground/90">

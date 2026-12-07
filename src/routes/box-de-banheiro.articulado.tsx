@@ -5,7 +5,7 @@ import gallery2 from "@/assets/box-articulado-galeria-2.webp";
 import gallery3 from "@/assets/box-articulado-galeria-3.webp";
 
 const CANONICAL = "https://www.fastvidro.com.br/box-de-banheiro/articulado";
-const META_TITLE = "Box Articulado em SP | Mais Abertura para Banheiro Pequeno - Fast Vidro";
+const META_TITLE = "Box Articulado em SP | Mais Abertura para Banheiro Pequeno - Full Vidros";
 const META_DESC = "Box Articulado sob medida em vidro temperado para banheiros pequenos em São Paulo. Amplie a passagem com instalação especializada. Peça seu orçamento.";
 
 const gallery = [
@@ -33,7 +33,7 @@ export const Route = createFileRoute("/box-de-banheiro/articulado")({
         "@type": "Product",
         name: "Box Articulado",
         description: META_DESC,
-        brand: { "@type": "Brand", name: "Fast Vidro" },
+        brand: { "@type": "Brand", name: "Full Vidros" },
         url: CANONICAL,
         areaServed: { "@type": "City", name: "São Paulo" },
         offers: { "@type": "Offer", availability: "https://schema.org/InStock", priceCurrency: "BRL", url: CANONICAL },
@@ -51,7 +51,7 @@ function BoxArticuladoPage() {
       introduction="O sistema articulado recolhe as folhas de vidro para ampliar o vão de passagem e aproveitar melhor cada centímetro do banheiro. É fabricado sob medida e instalado por uma equipe especializada."
       paragraphs={[
         "O Box Articulado é indicado para banheiros compactos, suítes e lavabos nos quais uma porta convencional limitaria a circulação. Suas folhas trabalham de forma coordenada e ocupam menos espaço durante a abertura, entregando conforto sem comprometer o acabamento do ambiente.",
-        "Cada projeto da Fast Vidro considera as medidas reais do vão, o prumo das paredes e a posição das louças. O vidro temperado de alta resistência e os perfis de qualidade formam um conjunto seguro, durável e fácil de usar no dia a dia.",
+        "Cada projeto da Full Vidros considera as medidas reais do vão, o prumo das paredes e a posição das louças. O vidro temperado de alta resistência e os perfis de qualidade formam um conjunto seguro, durável e fácil de usar no dia a dia.",
       ]}
       benefitsTitle="Por que escolher o Box Articulado?"
       benefits={[

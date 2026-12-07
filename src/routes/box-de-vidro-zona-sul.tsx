@@ -18,9 +18,9 @@ const FAQ = [
 export const Route = createFileRoute("/box-de-vidro-zona-sul")({
   head: () => ({
     meta: [
-      { title: "Box de Vidro para Banheiro na Zona Sul SP | Fast Vidro" },
+      { title: "Box de Vidro para Banheiro na Zona Sul SP | Full Vidros" },
       { name: "description", content: "Vidraçaria especialista em box de banheiro na Zona Sul de SP. Modelos elegantes sob medida, alta vedação e instalação rápida." },
-      { property: "og:title", content: "Box de Vidro para Banheiro na Zona Sul SP | Fast Vidro" },
+      { property: "og:title", content: "Box de Vidro para Banheiro na Zona Sul SP | Full Vidros" },
       { property: "og:description", content: "Box de banheiro sob medida na Zona Sul de SP: modelos elegantes, alta vedação e instalação rápida." },
       { property: "og:type", content: "website" },
       { property: "og:url", content: "https://www.fastvidro.com.br/box-de-vidro-zona-sul" },
@@ -37,7 +37,7 @@ export const Route = createFileRoute("/box-de-vidro-zona-sul")({
         subtitle="Soluções modernas de box de vidro para residências e apartamentos na Zona Sul com acabamento impecável."
         heroImage={hero}
         bairros={["Moema", "Vila Mariana", "Campo Belo", "Brooklin", "Santo Amaro", "Morumbi", "Ipiranga", "Jabaquara", "Saúde", "Itaim Bibi", "Paraíso", "Vila Clementino"]}
-        intro="Na Zona Sul de São Paulo, a Fast Vidro executa projetos de box de banheiro voltados a apartamentos e residências de alto padrão: fechamento de vãos sob medida, roldanas aparentes em inox, perfis de linhas retas e vedação de alta performance. Cada projeto é medido em obra e fabricado em vidro temperado de 8mm."
+        intro="Na Zona Sul de São Paulo, a Full Vidros executa projetos de box de banheiro voltados a apartamentos e residências de alto padrão: fechamento de vãos sob medida, roldanas aparentes em inox, perfis de linhas retas e vedação de alta performance. Cada projeto é medido em obra e fabricado em vidro temperado de 8mm."
         differentials={[
           { title: "Projetos para apartamentos", text: "Aproveitamento máximo de banheiros compactos e vãos irregulares típicos de prédios da ZS." },
           { title: "Fechamento de vãos sob medida", text: "Cada peça é cortada conforme a medição real, garantindo alinhamento perfeito e vedação total." },

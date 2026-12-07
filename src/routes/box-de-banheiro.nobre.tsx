@@ -8,7 +8,7 @@ import img2 from "@/assets/nobre-2.webp";
 import img3 from "@/assets/nobre-3.webp";
 import img4 from "@/assets/nobre-4.webp";
 
-const META_TITLE = "Box Nobre com Amortecedor em SP | Vidro de Alto Padrão - Fast Vidro";
+const META_TITLE = "Box Nobre com Amortecedor em SP | Vidro de Alto Padrão - Full Vidros";
 const META_DESC =
   "Conheça o legítimo Box Nobre com sistema de amortecimento duplo e alumínio reforçado na Zona Norte de SP. Segurança e acabamento premium sob medida. Peça orçamento!";
 
@@ -96,7 +96,7 @@ function BoxNobrePage() {
         <article className="prose-fast">
           <p className="text-base leading-relaxed text-foreground/90">
             Se você busca o mais alto padrão de sofisticação combinado com uma engenharia
-            focada na segurança total da sua família, a <strong>Fast Vidro</strong> traz a
+            focada na segurança total da sua família, a <strong>Full Vidros</strong> traz a
             solução definitiva. Somos a sua grande referência em <strong>box de vidro</strong>{" "}
             e especialista em projetos de{" "}
             <strong>box de banheiro na Zona Norte de São Paulo</strong> e demais regiões da
@@ -150,7 +150,7 @@ function BoxNobrePage() {
               Santana, Tucuruvi, Parada Inglesa, Jardim São Paulo, Vila Maria, Vila Guilherme,
               Casa Verde, Mandaqui e Tremembé
             </strong>{" "}
-            — a Fast Vidro orgulha-se de levar esse mesmo padrão de excelência para todas as
+            — a Full Vidros orgulha-se de levar esse mesmo padrão de excelência para todas as
             regiões de SP.
           </p>
           <p className="mt-5 text-base leading-relaxed text-foreground/90">

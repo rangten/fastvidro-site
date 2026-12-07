@@ -14,7 +14,7 @@ import boxArticuladoCard from "@/assets/box-articulado-card.webp";
 import box3PortasCard from "@/assets/box-3-portas-card.webp";
 
 const CANONICAL = "https://www.fastvidro.com.br/box-de-banheiro";
-const META_TITLE = "Box de Banheiro em SP: Elegance, Flex e Secure Box | Fast Vidros";
+const META_TITLE = "Box de Banheiro em SP: Elegance, Flex e Secure Box | Full Vidros";
 const META_DESC =
   "Instalação ágil de box de banheiro em vidro temperado na Zona Norte e SP. Conheça o Secure Box e modelos Elegance e Flex. Solicite orçamento via WhatsApp!";
 
@@ -27,7 +27,7 @@ const MODELOS = [
     name: "ARTICULADO",
     description: "Ideal para vãos pequenos, oferece o maior ganho de passagem e aproveitamento de espaço no seu banheiro.",
     image: boxArticuladoCard,
-    imageAlt: "Box Articulado Sanfonado/Camarão da Fast Vidros, ideal para banheiros e vãos compactos de até 1,20 metro em São Paulo",
+    imageAlt: "Box Articulado Sanfonado/Camarão da Full Vidros, ideal para banheiros e vãos compactos de até 1,20 metro em São Paulo",
   },
   {
     slug: "3-folhas",
@@ -35,7 +35,7 @@ const MODELOS = [
     description: "Maior abertura de passagem para banheiros com espaço intermediário, combinando praticidade e elegância.",
     image: box3PortasCard,
     imageAlt:
-      "Box de Vidro 3 Portas Fast Vidros com duas folhas móveis e uma fixa, ideal para banheiros e vãos compactos de até 1,20 metro em São Paulo",
+      "Box de Vidro 3 Portas Full Vidros com duas folhas móveis e uma fixa, ideal para banheiros e vãos compactos de até 1,20 metro em São Paulo",
   },
   {
     slug: "flex",
@@ -104,7 +104,7 @@ export const Route = createFileRoute("/box-de-banheiro/")({
             "Box de banheiro sob medida em vidro temperado com tecnologia anti-estilhaço, medição técnica gratuita e instalação rápida em toda a cidade de São Paulo.",
           provider: {
             "@type": "LocalBusiness",
-            name: "Fast Vidro",
+            name: "Full Vidros",
             telephone: "+55 11 99023-8648",
             url: "https://www.fastvidro.com.br",
           },
@@ -123,7 +123,7 @@ export const Route = createFileRoute("/box-de-banheiro/")({
                 "@type": "Product",
                 name: `Box ${modelo.name}`,
                 description: modelo.description,
-                brand: { "@type": "Brand", name: "Fast Vidro" },
+                brand: { "@type": "Brand", name: "Full Vidros" },
               },
               areaServed: "São Paulo, SP",
             })),
@@ -141,7 +141,7 @@ export const Route = createFileRoute("/box-de-banheiro/")({
         subtitle="Vidro temperado com tecnologia anti-estilhaço, ferragens premium e instalação rápida."
         heroImage={img}
         heroImageAlt="Instalação de box de banheiro em vidro temperado na Zona Norte SP"
-        intro="O box de banheiro é peça-chave para conforto, segurança e estética. Na Fast Vidro, cada box é medido in loco, fabricado em vidro temperado certificado e finalizado com ferragens cromadas de alta durabilidade — garantindo um banheiro mais bonito, seguro e fácil de limpar."
+        intro="O box de banheiro é peça-chave para conforto, segurança e estética. Na Full Vidros, cada box é medido in loco, fabricado em vidro temperado certificado e finalizado com ferragens cromadas de alta durabilidade — garantindo um banheiro mais bonito, seguro e fácil de limpar."
         features={[
           "Vidro temperado de 8mm com tecnologia anti-estilhaço",
           "Ferragens cromadas com garantia estendida",
