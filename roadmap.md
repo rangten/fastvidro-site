@@ -16,3 +16,6 @@
 - [x] Preparar a regra de redirecionamento 301 sem ativar (redirects/fullvidros-301.md).
 - [x] Conferir as 5 páginas no computador e no celular e devolver a tabela de conferência atualizada.
 - [x] Banner de preço: mantido sem alteração, conforme confirmado pelo cliente.
+- [x] Rodapé das 5 páginas com o arquivo da logo oficial, igual ao cabeçalho, sem a marca em texto.
+- [x] Instagram do rodapé @full.vidros nas 5 páginas; @fast.vidro preservado nas demais.
+- [x] Título "Cuidado em cada detalhe." na Home e rodapé sem "com velocidade".

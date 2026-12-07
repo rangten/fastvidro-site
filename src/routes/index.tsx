@@ -263,7 +263,7 @@ function Home() {
             <span className="speed-line text-xs font-bold uppercase tracking-[0.3em] text-primary">
               Sobre a Full Vidros
             </span>
-            <h2 className="mt-3 text-5xl font-black">Velocidade que não compromete o cuidado.</h2>
+            <h2 className="mt-3 text-5xl font-black">Cuidado em cada detalhe.</h2>
             <p className="mt-5 text-base text-ink-foreground/80">
               Nascemos para encurtar prazos sem abrir mão da qualidade. Cada projeto da Full Vidros
               passa por medição precisa, fabricação em vidro temperado certificado e instalação

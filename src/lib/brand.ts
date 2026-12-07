@@ -24,3 +24,9 @@ export function showNewBrand(pathname: string): boolean {
 export function brandNameFor(pathname: string): string {
   return showNewBrand(pathname) ? NEW_BRAND_NAME : SITE.name;
 }
+
+// Conta oficial da nova marca: mostrada no rodapé somente nas páginas da Fase 1.
+export const NEW_BRAND_INSTAGRAM = {
+  handle: "@full.vidros",
+  url: "https://instagram.com/full.vidros",
+};
