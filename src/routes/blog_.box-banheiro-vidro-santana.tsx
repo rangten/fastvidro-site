@@ -7,7 +7,7 @@ import cover from "@/assets/blog-box-banheiro-santana-cover.webp";
 const TITLE =
   "Box de Banheiro em Vidro em Santana: Segurança e Elegância para Seu Projeto | Vidraçaria Santana";
 const DESC =
-  "Box de banheiro em vidro em Santana com a Fast Vidro: vidro temperado Cebrace/Guardian 8mm, modelos sob medida e película Secure Box. Vidraçaria Santana desde 1995.";
+  "Box de banheiro em vidro em Santana com a Full Vidros: vidro temperado Cebrace/Guardian 8mm, modelos sob medida e película Secure Box. Vidraçaria Santana desde 1995.";
 
 export const Route = createFileRoute("/blog_/box-banheiro-vidro-santana")({
   head: () => ({
@@ -37,10 +37,10 @@ export const Route = createFileRoute("/blog_/box-banheiro-vidro-santana")({
           description: DESC,
           image: cover,
           datePublished: "2026-06-04",
-          author: { "@type": "Organization", name: "Fast Vidro" },
+          author: { "@type": "Organization", name: "Full Vidros" },
           publisher: {
             "@type": "Organization",
-            name: "Fast Vidro",
+            name: "Full Vidros",
           },
           mainEntityOfPage:
             "https://glass-swift-site.lovable.app/blog/box-banheiro-vidro-santana",
@@ -69,7 +69,7 @@ function Post() {
             <div className="mt-6 overflow-hidden rounded-xl">
               <img width={1200} height={800}
                 src={cover}
-                alt="Box de Banheiro em Vidro em Santana — Fast Vidro Vidraçaria Santana"
+                alt="Box de Banheiro em Vidro em Santana — Full Vidros Vidraçaria Santana"
                 className="block w-full h-auto"
                 loading="eager"
               />
@@ -99,7 +99,7 @@ function Post() {
               durabilidade que a sua família merece.
             </p>
             <p>
-              Na Fast Vidro, trazemos a tradição de quem atua no mercado de{" "}
+              Na Full Vidros, trazemos a tradição de quem atua no mercado de{" "}
               <strong>vidraçaria Santana</strong> desde 1995, entregando projetos
               sob medida com instalação rápida e alto padrão de acabamento.
             </p>
@@ -169,7 +169,7 @@ function Post() {
 
           <div className="mt-12 rounded-xl border border-border bg-card p-8 text-center">
             <p className="text-sm font-bold uppercase tracking-wider text-muted-foreground">
-              Fale agora com a Fast Vidro
+              Fale agora com a Full Vidros
             </p>
             <h3 className="mt-2 text-2xl sm:text-3xl font-black">
               Orçamento de Box de Banheiro em Santana no WhatsApp

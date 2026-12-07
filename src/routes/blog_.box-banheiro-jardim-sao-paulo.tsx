@@ -35,8 +35,8 @@ export const Route = createFileRoute("/blog_/box-banheiro-jardim-sao-paulo")({
           description: DESC,
           image: cover,
           datePublished: "2026-06-09",
-          author: { "@type": "Organization", name: "Fast Vidro" },
-          publisher: { "@type": "Organization", name: "Fast Vidro" },
+          author: { "@type": "Organization", name: "Full Vidros" },
+          publisher: { "@type": "Organization", name: "Full Vidros" },
           mainEntityOfPage: URL,
         }),
       },
@@ -63,7 +63,7 @@ function Post() {
             <div className="mt-6 overflow-hidden rounded-xl">
               <img width={1200} height={800}
                 src={cover}
-                alt="Box de Banheiro no Jardim São Paulo — Fast Vidro Vidraçaria Zona Norte"
+                alt="Box de Banheiro no Jardim São Paulo — Full Vidros Vidraçaria Zona Norte"
                 className="block w-full h-auto"
                 loading="eager"
               />
@@ -98,7 +98,7 @@ function Post() {
             <p>
               Por ser um bairro predominantemente residencial e de alto padrão,
               o perfil dos imóveis no Jardim São Paulo exige soluções que unam
-              estética impecável com engenharia de ponta. A Fast Vidro, com sua
+              estética impecável com engenharia de ponta. A Full Vidros, com sua
               sólida tradição no mercado de vidraçaria desde 1995, atende a
               região com uma estrutura logística e técnica focada em entregar
               projetos sob medida utilizando as melhores matérias-primas do
@@ -134,7 +134,7 @@ function Post() {
             </ul>
             <p>
               Compreender essa realidade local é o que permite à equipe técnica
-              da Fast Vidro realizar medições milimétricas, avaliando o prumo
+              da Full Vidros realizar medições milimétricas, avaliando o prumo
               das paredes e o nível do piso para garantir uma instalação sem
               frestas, eliminando vazamentos e ruídos no manuseio das portas de
               vidro.
@@ -211,7 +211,7 @@ function Post() {
 
             <h3 className="text-xl sm:text-2xl font-black pt-4">🛡️ A Alta Resistência do Vidro Temperado</h3>
             <p>
-              Na Fast Vidro, trabalhamos rigorosamente com chapas de{" "}
+              Na Full Vidros, trabalhamos rigorosamente com chapas de{" "}
               <strong>vidro temperado de 8mm</strong> de procedência certificada,
               produzidas pelas líderes mundiais Cebrace e Guardian. A têmpera é
               um tratamento térmico que torna o vidro até cinco vezes mais
@@ -262,7 +262,7 @@ function Post() {
 
           <div className="mt-12 rounded-xl border border-border bg-card p-8 text-center">
             <p className="text-sm font-bold uppercase tracking-wider text-muted-foreground">
-              Fale agora com a Fast Vidro
+              Fale agora com a Full Vidros
             </p>
             <h3 className="mt-2 text-2xl sm:text-3xl font-black">
               Orçamento de Box de Banheiro no Jardim São Paulo

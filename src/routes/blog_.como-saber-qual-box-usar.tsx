@@ -9,10 +9,10 @@ import { Phone, ShieldCheck, Palette, Box, ChevronRight } from "lucide-react";
 export const Route = createFileRoute("/blog_/como-saber-qual-box-usar")({
   head: () => ({
     meta: [
-      { title: "Como Saber Qual Box Usar? Guia Definitivo para Escolher o Box de Vidro Perfeito — Fast Vidro" },
-      { name: "description", content: "Aprenda a escolher o box de banheiro ideal: análise de vão, layout, altura e segurança. Guia completo da Fast Vidro com tabela de decisão rápida e atendimento em São Paulo." },
-      { property: "og:title", content: "Como Saber Qual Box Usar? Guia Definitivo para Escolher o Box de Vidro Perfeito — Fast Vidro" },
-      { property: "og:description", content: "Aprenda a escolher o box de banheiro ideal: análise de vão, layout, altura e segurança. Guia completo da Fast Vidro com tabela de decisão rápida." },
+      { title: "Como Saber Qual Box Usar? Guia Definitivo para Escolher o Box de Vidro Perfeito — Full Vidros" },
+      { name: "description", content: "Aprenda a escolher o box de banheiro ideal: análise de vão, layout, altura e segurança. Guia completo da Full Vidros com tabela de decisão rápida e atendimento em São Paulo." },
+      { property: "og:title", content: "Como Saber Qual Box Usar? Guia Definitivo para Escolher o Box de Vidro Perfeito — Full Vidros" },
+      { property: "og:description", content: "Aprenda a escolher o box de banheiro ideal: análise de vão, layout, altura e segurança. Guia completo da Full Vidros com tabela de decisão rápida." },
       { property: "og:type", content: "article" },
       { property: "og:image", content: "https://glass-swift-site.lovable.app/src/assets/blog-qual-box-usar-cover.webp" },
       { name: "twitter:card", content: "summary_large_image" },
@@ -29,12 +29,12 @@ export const Route = createFileRoute("/blog_/como-saber-qual-box-usar")({
           "@context": "https://schema.org",
           "@type": "Article",
           headline: "Como Saber Qual Box Usar? O Guia Definitivo para Escolher o Box de Vidro Perfeito para Seu Banheiro",
-          description: "Aprenda a escolher o box de banheiro ideal: análise de vão, layout, altura e segurança. Guia completo da Fast Vidro com tabela de decisão rápida.",
+          description: "Aprenda a escolher o box de banheiro ideal: análise de vão, layout, altura e segurança. Guia completo da Full Vidros com tabela de decisão rápida.",
           image: "https://glass-swift-site.lovable.app/src/assets/blog-qual-box-usar-cover.webp",
-          author: { "@type": "Organization", name: "Fast Vidro" },
+          author: { "@type": "Organization", name: "Full Vidros" },
           publisher: {
             "@type": "Organization",
-            name: "Fast Vidro",
+            name: "Full Vidros",
             logo: { "@type": "ImageObject", url: "https://glass-swift-site.lovable.app/favicon.png" },
           },
           datePublished: "2026-07-06",
@@ -60,7 +60,7 @@ function ComoSaberQualBoxUsar() {
       <article className="mx-auto max-w-4xl px-4 lg:px-8 py-16">
         <img width={1200} height={800}
           src={coverImg}
-          alt="Como Saber Qual Box Usar - Guia Definitivo Fast Vidro"
+          alt="Como Saber Qual Box Usar - Guia Definitivo Full Vidros"
           className="w-full rounded-xl mb-10"
           loading="eager"
         />
@@ -71,7 +71,7 @@ function ComoSaberQualBoxUsar() {
           </p>
 
           <p>
-            Escolher o modelo errado pode transformar o momento do banho — que deveria ser o mais relaxante do dia — em uma experiência frustrante. Um box mal planejado pode deixar a área de passagem apertada, bater nos móveis, vazar água por todo o piso ou quebrar a harmonia visual do ambiente. Na <strong>Fast Vidro</strong>, desenvolvemos este guia definitivo para cruzar as dimensões do seu banheiro com a engenharia de vidro ideal.
+            Escolher o modelo errado pode transformar o momento do banho — que deveria ser o mais relaxante do dia — em uma experiência frustrante. Um box mal planejado pode deixar a área de passagem apertada, bater nos móveis, vazar água por todo o piso ou quebrar a harmonia visual do ambiente. Na <strong>Full Vidros</strong>, desenvolvemos este guia definitivo para cruzar as dimensões do seu banheiro com a engenharia de vidro ideal.
           </p>
 
           <p>
@@ -81,7 +81,7 @@ function ComoSaberQualBoxUsar() {
           <h2>1. Passo 1: Analise a Largura do Vão (O Critério Técnico Eliminatório)</h2>
 
           <p>
-            O tamanho da abertura onde o chuveiro está posicionado é o fator que mais dita qual sistema de engenharia pode ou não ser instalado. Como regra de fábrica na Fast Vidro, dividimos os vãos em três grandes categorias de tamanho para guiar a escolha do modelo:
+            O tamanho da abertura onde o chuveiro está posicionado é o fator que mais dita qual sistema de engenharia pode ou não ser instalado. Como regra de fábrica na Full Vidros, dividimos os vãos em três grandes categorias de tamanho para guiar a escolha do modelo:
           </p>
 
           <h3>Vãos Pequenos ou Estreitos (De 60 cm a 90 cm)</h3>
@@ -114,7 +114,7 @@ function ComoSaberQualBoxUsar() {
               Quer saber exatamente qual modelo cabe nas medidas do seu banheiro?
             </h4>
             <p className="text-sm text-muted-foreground mb-4">
-              Fale agora com um Especialista da Fast Vidro no WhatsApp e envie as medidas aproximadas para receber uma indicação personalizada!
+              Fale agora com um Especialista da Full Vidros no WhatsApp e envie as medidas aproximadas para receber uma indicação personalizada!
             </p>
             <a
               href={waLink("Olá! Quero saber qual box usar no meu banheiro. Tenho as medidas do vão!")}
@@ -230,7 +230,7 @@ function ComoSaberQualBoxUsar() {
           <h2>5. Customização Estética e Blindagem com Película</h2>
 
           <p>
-            Na Fast Vidro, o box ideal se complementa com a escolha correta de cores e acabamentos que conversem com a decoração do seu lar. Os perfis de alumínio podem ser personalizados em <strong>Preto Fosco (Black Matte), Cromado Alto Brilho, Branco ou Bronze/Champanhe</strong>. Os vidros temperados de 8mm de marcas renomadas (Cebrace e Guardian) estão disponíveis nas versões <strong>Incolor, Fumê, Verde ou Jateado</strong>.
+            Na Full Vidros, o box ideal se complementa com a escolha correta de cores e acabamentos que conversem com a decoração do seu lar. Os perfis de alumínio podem ser personalizados em <strong>Preto Fosco (Black Matte), Cromado Alto Brilho, Branco ou Bronze/Champanhe</strong>. Os vidros temperados de 8mm de marcas renomadas (Cebrace e Guardian) estão disponíveis nas versões <strong>Incolor, Fumê, Verde ou Jateado</strong>.
           </p>
 
           <div className="not-prose my-8 rounded-xl border border-border bg-card p-6">
@@ -252,7 +252,7 @@ function ComoSaberQualBoxUsar() {
           <h3>Segurança Inegociável: Película Secure Box</h3>
 
           <p>
-            Independentemente do modelo escolhido, a segurança da sua família deve vir em primeiro lugar. O banheiro é um local úmido, propício a escorregões, e o vidro temperado sofre com constantes choques térmicos. Por isso, a Fast Vidro recomenda fortemente a inclusão da <strong>Película Secure Box</strong>.
+            Independentemente do modelo escolhido, a segurança da sua família deve vir em primeiro lugar. O banheiro é um local úmido, propício a escorregões, e o vidro temperado sofre com constantes choques térmicos. Por isso, a Full Vidros recomenda fortemente a inclusão da <strong>Película Secure Box</strong>.
           </p>
 
           <p>
@@ -278,7 +278,7 @@ function ComoSaberQualBoxUsar() {
           <h2>6. Atendimento Técnico com Medição de Precisão em SP (GEO)</h2>
 
           <p>
-            Não se preocupe em acertar milimetricamente as medidas do vão na hora de solicitar o seu orçamento. O papel do cliente é passar uma noção aproximada para que possamos calcular os valores diretos de fábrica. Após a pré-aprovação do orçamento, a Fast Vidro envia um técnico especializado até o seu endereço para realizar a medição técnica oficial utilizando <strong>trenas a laser de alta precisão</strong>.
+            Não se preocupe em acertar milimetricamente as medidas do vão na hora de solicitar o seu orçamento. O papel do cliente é passar uma noção aproximada para que possamos calcular os valores diretos de fábrica. Após a pré-aprovação do orçamento, a Full Vidros envia um técnico especializado até o seu endereço para realizar a medição técnica oficial utilizando <strong>trenas a laser de alta precisão</strong>.
           </p>
 
           <p>
@@ -300,7 +300,7 @@ function ComoSaberQualBoxUsar() {
           <h2>Conclusão: O Box Perfeito Existe e Está na Fábrica</h2>
 
           <p>
-            Saber qual box usar é uma equação simples quando cruzamos o tamanho do seu vão com o layout e as suas necessidades de conforto. Seja um modelo <Link to="/box-de-banheiro/flex" className="text-primary hover:underline font-semibold">Flex</Link> para vãos compactos, um sistema <Link to="/box-de-banheiro/transfer" className="text-primary hover:underline font-semibold">Versatik</Link> para máxima acessibilidade ou a <Link to="/box-de-banheiro/elegance" className="text-primary hover:underline font-semibold">Linha Elegance</Link> para o topo do luxo, a Fast Vidro tem a engenharia exata para o seu projeto.
+            Saber qual box usar é uma equação simples quando cruzamos o tamanho do seu vão com o layout e as suas necessidades de conforto. Seja um modelo <Link to="/box-de-banheiro/flex" className="text-primary hover:underline font-semibold">Flex</Link> para vãos compactos, um sistema <Link to="/box-de-banheiro/transfer" className="text-primary hover:underline font-semibold">Versatik</Link> para máxima acessibilidade ou a <Link to="/box-de-banheiro/elegance" className="text-primary hover:underline font-semibold">Linha Elegance</Link> para o topo do luxo, a Full Vidros tem a engenharia exata para o seu projeto.
           </p>
 
           <p>
@@ -313,7 +313,7 @@ function ComoSaberQualBoxUsar() {
             PRONTO PARA FAZER A ESCOLHA CERTA?
           </h3>
           <p className="text-primary-foreground/90 mb-6 max-w-xl mx-auto">
-            Deixe que o time técnico da Fast Vidro calcule o projeto perfeito para o seu banheiro! Mande uma foto do seu banheiro ou as medidas aproximadas do seu vão. Nossa equipe responderá em poucos minutos com a melhor indicação de modelo e o orçamento direto de fábrica para o seu bairro!
+            Deixe que o time técnico da Full Vidros calcule o projeto perfeito para o seu banheiro! Mande uma foto do seu banheiro ou as medidas aproximadas do seu vão. Nossa equipe responderá em poucos minutos com a melhor indicação de modelo e o orçamento direto de fábrica para o seu bairro!
           </p>
           <a
             href={waLink(WA_MESSAGES.default)}

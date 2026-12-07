@@ -5,9 +5,9 @@ import { waLink } from "@/lib/site";
 import cover from "@/assets/blog-box-de-canto-cover.webp";
 
 const TITLE =
-  "Box de Canto (Em L / Angular): A Solução Inteligente para Otimizar Banheiros Quadrados e Quinas | Fast Vidro";
+  "Box de Canto (Em L / Angular): A Solução Inteligente para Otimizar Banheiros Quadrados e Quinas | Full Vidros";
 const DESC =
-  "Conheça o Box de Canto (Em L / Angular) da Fast Vidro: a solução ideal para banheiros quadrados e quinas. Veja vantagens, cores, segurança com Película Secure Box e atendimento em toda São Paulo.";
+  "Conheça o Box de Canto (Em L / Angular) da Full Vidros: a solução ideal para banheiros quadrados e quinas. Veja vantagens, cores, segurança com Película Secure Box e atendimento em toda São Paulo.";
 const URL = "https://glass-swift-site.lovable.app/blog/box-de-canto";
 
 export const Route = createFileRoute("/blog_/box-de-canto")({
@@ -34,8 +34,8 @@ export const Route = createFileRoute("/blog_/box-de-canto")({
           description: DESC,
           image: cover,
           datePublished: "2026-07-01",
-          author: { "@type": "Organization", name: "Fast Vidro" },
-          publisher: { "@type": "Organization", name: "Fast Vidro" },
+          author: { "@type": "Organization", name: "Full Vidros" },
+          publisher: { "@type": "Organization", name: "Full Vidros" },
           mainEntityOfPage: URL,
         }),
       },
@@ -62,7 +62,7 @@ function Post() {
             <div className="mt-6 overflow-hidden rounded-xl">
               <img width={1200} height={800}
                 src={cover}
-                alt="Box de Canto (Em L / Angular) — Fast Vidro"
+                alt="Box de Canto (Em L / Angular) — Full Vidros"
                 className="block w-full h-auto"
                 loading="eager"
               />
@@ -96,7 +96,7 @@ function Post() {
               Se você tentar instalar um box reto tradicional nesse tipo de
               layout, acabará bloqueando a circulação ou reduzindo
               drasticamente a área útil do cômodo. Para resolver esse dilema
-              arquitetônico com elegância e inteligência, a Fast Vidro fabrica e
+              arquitetônico com elegância e inteligência, a Full Vidros fabrica e
               instala o <strong>Box de Canto</strong>, também amplamente
               conhecido no mercado como <strong>Box em L</strong> ou{" "}
               <strong>Box Angular</strong>.
@@ -124,8 +124,8 @@ function Post() {
               Como funciona a abertura mecânica?
             </h3>
             <p>
-              A configuração mais comum e eficiente do Box de Canto na Fast
-              Vidro é composta por <strong>4 folhas de vidro temperado de 8mm</strong>:
+              A configuração mais comum e eficiente do Box de Canto na Full
+              Vidros é composta por <strong>4 folhas de vidro temperado de 8mm</strong>:
             </p>
             <ul className="list-disc pl-6 space-y-2">
               <li>
@@ -156,7 +156,7 @@ function Post() {
                 espaço?
               </h4>
               <p className="mt-2 text-sm text-muted-foreground">
-                Fale Agora com um Especialista da Fast Vidro no WhatsApp e
+                Fale Agora com um Especialista da Full Vidros no WhatsApp e
                 receba um projeto sob medida para o seu ambiente hoje mesmo!
               </p>
               <a
@@ -226,7 +226,7 @@ function Post() {
               </h4>
               <p className="mt-2 text-sm text-muted-foreground">
                 Visite nossa Página de Modelos de Box e comprove o acabamento
-                impecável da Fast Vidro.
+                impecável da Full Vidros.
               </p>
               <Link
                 to="/box-de-banheiro"
@@ -308,8 +308,8 @@ function Post() {
               4. Cores de Perfis de Alumínio e Tipos de Vidro Temperado
             </h2>
             <p>
-              A personalização técnica é a nossa marca registrada na Fast
-              Vidro. O Box de Canto pode ser fabricado com uma ampla variedade
+              A personalização técnica é a nossa marca registrada na Full
+              Vidros. O Box de Canto pode ser fabricado com uma ampla variedade
               de cores e acabamentos de perfis para harmonizar perfeitamente com
               os revestimentos, pastilhas e metais escolhidos para o seu
               banheiro.
@@ -389,7 +389,7 @@ function Post() {
               bruscos por crianças), a segurança é prioridade número um.
             </p>
             <p>
-              Por essa razão, a Fast Vidro recomenda de forma unânime a
+              Por essa razão, a Full Vidros recomenda de forma unânime a
               aplicação da <strong>Película Secure Box</strong> em todos os
               projetos angulares.
             </p>
@@ -434,7 +434,7 @@ function Post() {
               A instalação de um Box em L exige um nível técnico altíssimo. As
               paredes da quina precisam ter o prumo checado milimetricamente e o
               encontro dos vidros no centro em 90° deve ser exato para evitar
-              frestas e garantir o deslize suave das portas. A Fast Vidro conta
+              frestas e garantir o deslize suave das portas. A Full Vidros conta
               com frota própria e equipes de montadores altamente
               especializados atendendo todas as regiões estratégicas de São
               Paulo:
@@ -497,14 +497,14 @@ function Post() {
 
             <div className="mt-12 rounded-xl border border-border bg-card p-8 text-center">
               <p className="text-sm font-bold uppercase tracking-wider text-muted-foreground">
-                AGENDE SUA MEDIÇÃO COM A FAST VIDRO
+                AGENDE SUA MEDIÇÃO COM A FULL VIDROS
               </p>
               <h3 className="mt-2 text-2xl sm:text-3xl font-black">
                 Orçamento de Box de Canto (Em L) no WhatsApp
               </h3>
               <p className="mt-4 text-sm text-muted-foreground">
                 Não corra o risco de errar nos ângulos da sua quina. Deixe que a
-                equipe técnica da Fast Vidro resolva tudo para você! Mande as
+                equipe técnica da Full Vidros resolva tudo para você! Mande as
                 medidas aproximadas das duas laterais ou uma foto do canto do
                 seu banheiro. Nossa equipe responderá em minutos com o melhor
                 orçamento direto de fábrica para a sua região!

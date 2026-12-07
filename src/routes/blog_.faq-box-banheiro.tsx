@@ -5,7 +5,7 @@ import { waLink } from "@/lib/site";
 import cover from "@/assets/blog-faq-box-banheiro-cover.webp";
 
 const TITLE =
-  "Guia de Dúvidas Frequentes (FAQ): Tudo o que Você Precisa Saber antes de Comprar Seu Box de Vidro | Fast Vidro";
+  "Guia de Dúvidas Frequentes (FAQ): Tudo o que Você Precisa Saber antes de Comprar Seu Box de Vidro | Full Vidros";
 const DESC =
   "As 14 principais dúvidas sobre box de banheiro respondidas por especialistas: Box Flex, segurança, película Secure Box, preços e atendimento em São Paulo.";
 const URL =
@@ -38,7 +38,7 @@ export const Route = createFileRoute("/blog_/faq-box-banheiro")({
               name: "O Box Flex é resistente e seguro?",
               acceptedAnswer: {
                 "@type": "Answer",
-                text: "Sim, com total segurança. O Box Flex da Fast Vidro utiliza vidros temperados de 8mm de marcas líderes (Cebrace ou Guardian) e ferragens em latão ou alumínio de alta densidade. O sistema articulado suporta milhares de ciclos de abertura e fechamento sem ceder.",
+                text: "Sim, com total segurança. O Box Flex da Full Vidros utiliza vidros temperados de 8mm de marcas líderes (Cebrace ou Guardian) e ferragens em latão ou alumínio de alta densidade. O sistema articulado suporta milhares de ciclos de abertura e fechamento sem ceder.",
               },
             },
             {
@@ -70,7 +70,7 @@ export const Route = createFileRoute("/blog_/faq-box-banheiro")({
               name: "O Box Até o Teto não fica muito pesado para deslizar?",
               acceptedAnswer: {
                 "@type": "Answer",
-                text: "Não. A Fast Vidro utiliza roldanas de engenharia com rolamentos blindados e blindagem dupla contra umidade. O sistema distribui o peso de forma otimizada sobre o trilho superior de alumínio estrutural, permitindo deslizamento ultra suave.",
+                text: "Não. A Full Vidros utiliza roldanas de engenharia com rolamentos blindados e blindagem dupla contra umidade. O sistema distribui o peso de forma otimizada sobre o trilho superior de alumínio estrutural, permitindo deslizamento ultra suave.",
               },
             },
             {
@@ -131,10 +131,10 @@ export const Route = createFileRoute("/blog_/faq-box-banheiro")({
             },
             {
               "@type": "Question",
-              name: "Encontrei um orçamento de box mais barato no mercado. Por que escolher a Fast Vidro?",
+              name: "Encontrei um orçamento de box mais barato no mercado. Por que escolher a Full Vidros?",
               acceptedAnswer: {
                 "@type": "Answer",
-                text: "A Fast Vidro é especialista fabril em engenharia de vidros temperados. Entregamos matérias-primas de usinas líderes (Cebrace/Guardian), kits de alumínio estrutural robusto, instalação técnica por montadores próprios e conformidade rigorosa com as normas da ABNT.",
+                text: "A Full Vidros é especialista fabril em engenharia de vidros temperados. Entregamos matérias-primas de usinas líderes (Cebrace/Guardian), kits de alumínio estrutural robusto, instalação técnica por montadores próprios e conformidade rigorosa com as normas da ABNT.",
               },
             },
             {
@@ -172,7 +172,7 @@ function Post() {
             <div className="mt-6 overflow-hidden rounded-xl">
               <img width={1200} height={800}
                 src={cover}
-                alt="FAQ Box de Banheiro — Dúvidas Frequentes sobre Box de Vidro Temperado — Fast Vidro"
+                alt="FAQ Box de Banheiro — Dúvidas Frequentes sobre Box de Vidro Temperado — Full Vidros"
                 className="block w-full h-auto"
                 loading="eager"
               />
@@ -198,7 +198,7 @@ function Post() {
               Decidir qual é o melhor modelo de box, garantir a segurança da sua família e entender os detalhes técnicos da instalação são passos fundamentais para quem está reformando ou construindo em São Paulo. É muito comum surgirem dúvidas complexas sobre resistência, vazamentos, películas de proteção e o layout ideal do banheiro.
             </p>
             <p>
-              Na <strong>Fast Vidro</strong>, acreditamos que a transparência com o cliente vem em primeiro lugar. Por isso, reunimos neste guia definitivo as <strong>14 principais perguntas e respostas</strong> que recebemos diariamente em nossa fábrica. Nossos especialistas responderam a cada uma delas de forma técnica, clara e direta para te dar total segurança na hora da escolha.
+              Na <strong>Full Vidros</strong>, acreditamos que a transparência com o cliente vem em primeiro lugar. Por isso, reunimos neste guia definitivo as <strong>14 principais perguntas e respostas</strong> que recebemos diariamente em nossa fábrica. Nossos especialistas responderam a cada uma delas de forma técnica, clara e direta para te dar total segurança na hora da escolha.
             </p>
 
             <h2 className="text-2xl sm:text-3xl font-black pt-6">
@@ -207,7 +207,7 @@ function Post() {
 
             <h3 className="text-xl font-bold pt-4">O Box Flex é resistente e seguro?</h3>
             <p>
-              <strong>Sim, com total segurança.</strong> O Box Flex comercializado pela Fast Vidro utiliza vidros temperados de 8mm de espessura de marcas líderes de mercado (Cebrace ou Guardian) e ferragens em latão ou alumínio de alta densidade. O sistema articulado é projetado para suportar milhares de ciclos de abertura e fechamento sem ceder. Como não possui trilho superior, toda a carga estrutural e o torque são distribuídos em dobradiças de alta performance com amortecimento interno, garantindo estabilidade e robustez mecânica.
+              <strong>Sim, com total segurança.</strong> O Box Flex comercializado pela Full Vidros utiliza vidros temperados de 8mm de espessura de marcas líderes de mercado (Cebrace ou Guardian) e ferragens em latão ou alumínio de alta densidade. O sistema articulado é projetado para suportar milhares de ciclos de abertura e fechamento sem ceder. Como não possui trilho superior, toda a carga estrutural e o torque são distribuídos em dobradiças de alta performance com amortecimento interno, garantindo estabilidade e robustez mecânica.
             </p>
 
             <h3 className="text-xl font-bold pt-4">O Box Flex vaza água para fora do banheiro?</h3>
@@ -253,7 +253,7 @@ function Post() {
 
             <h3 className="text-xl font-bold pt-4">O Box Até o Teto não fica muito pesado para deslizar?</h3>
             <p>
-              <strong>Não.</strong> Embora a folha de vidro seja consideravelmente maior e mais pesada devido à altura total (piso ao teto), a Fast Vidro utiliza roldanas de engenharia com rolamentos blindados e blindagem dupla contra umidade. Esse sistema distribui o peso de forma otimizada sobre o trilho superior de alumínio estrutural, permitindo um deslizamento ultra suave, leve e silencioso, que pode ser operado com o toque de apenas um dedo.
+              <strong>Não.</strong> Embora a folha de vidro seja consideravelmente maior e mais pesada devido à altura total (piso ao teto), a Full Vidros utiliza roldanas de engenharia com rolamentos blindados e blindagem dupla contra umidade. Esse sistema distribui o peso de forma otimizada sobre o trilho superior de alumínio estrutural, permitindo um deslizamento ultra suave, leve e silencioso, que pode ser operado com o toque de apenas um dedo.
             </p>
 
             <h3 className="text-xl font-bold pt-4">Todo banheiro pode receber o modelo de Box Até o Teto?</h3>
@@ -290,7 +290,7 @@ function Post() {
 
             <h3 className="text-xl font-bold pt-4">A Película de Segurança Secure Box altera a estética ou a cor do vidro?</h3>
             <p>
-              <strong>De forma alguma.</strong> A película protetora utilizada pela Fast Vidro possui tecnologia óptica de alta claridade e transparência cristalina. Ela é <strong>100% invisível a olho nu</strong> e não interfere no brilho, na tonalidade ou na translucidez original do vidro temperado (seja ele incolor, fumê ou verde).
+              <strong>De forma alguma.</strong> A película protetora utilizada pela Full Vidros possui tecnologia óptica de alta claridade e transparência cristalina. Ela é <strong>100% invisível a olho nu</strong> e não interfere no brilho, na tonalidade ou na translucidez original do vidro temperado (seja ele incolor, fumê ou verde).
             </p>
 
             <h3 className="text-xl font-bold pt-4">A película vai descolar ou estragar com o contato constante com a água e o vapor do chuveiro?</h3>
@@ -333,12 +333,12 @@ function Post() {
               4. Dúvidas sobre Mercado, Preço e Atendimento
             </h2>
 
-            <h3 className="text-xl font-bold pt-4">Encontrei um orçamento de box mais barato no mercado. Por que escolher a Fast Vidro?</h3>
+            <h3 className="text-xl font-bold pt-4">Encontrei um orçamento de box mais barato no mercado. Por que escolher a Full Vidros?</h3>
             <p>
               O mercado de vidraçarias em São Paulo possui variações de preços, mas o vidro do seu banheiro é um item de segurança estrutural que não aceita improvisos. Muitos fornecedores utilizam vidros sem têmpera certificada, ferragens de alumínio reciclado de baixa espessura (que entortam) e roldanas paralelas que travam em poucos meses.
             </p>
             <p>
-              Na <strong>Fast Vidro</strong>, nós somos especialistas fabris em engenharia de vidros temperados. Não vendemos apenas vidros; entregamos um pacote completo de engenharia que inclui matérias-primas de usinas líderes (Cebrace/Guardian), kits de alumínio estrutural robusto, instalação técnica executada por montadores próprios e conformidade rigorosa com as normas da <strong>ABNT</strong>. O valor que você investe se traduz em paz de espírito e na proteção real da vida da sua família.
+              Na <strong>Full Vidros</strong>, nós somos especialistas fabris em engenharia de vidros temperados. Não vendemos apenas vidros; entregamos um pacote completo de engenharia que inclui matérias-primas de usinas líderes (Cebrace/Guardian), kits de alumínio estrutural robusto, instalação técnica executada por montadores próprios e conformidade rigorosa com as normas da <strong>ABNT</strong>. O valor que você investe se traduz em paz de espírito e na proteção real da vida da sua família.
             </p>
 
             <h3 className="text-xl font-bold pt-4">Posso visitar a loja física de vocês para ver os modelos?</h3>
@@ -354,7 +354,7 @@ function Post() {
             </h2>
 
             <p>
-              Independentemente do seu bairro ou região na Grande São Paulo, a equipe técnica da Fast Vidro vai até você com frota própria e equipe altamente qualificada:
+              Independentemente do seu bairro ou região na Grande São Paulo, a equipe técnica da Full Vidros vai até você com frota própria e equipe altamente qualificada:
             </p>
 
             <p>
@@ -393,7 +393,7 @@ function Post() {
           {/* WhatsApp CTA */}
           <div className="mt-12 rounded-xl border border-border bg-card p-8 text-center">
             <p className="text-sm font-bold uppercase tracking-wider text-muted-foreground">
-              Fale agora com a Fast Vidro
+              Fale agora com a Full Vidros
             </p>
             <h3 className="mt-2 text-2xl sm:text-3xl font-black">
               Ficou com mais alguma dúvida ou quer seu orçamento?

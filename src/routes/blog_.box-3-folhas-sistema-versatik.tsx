@@ -9,7 +9,7 @@ export const Route = createFileRoute("/blog_/box-3-folhas-sistema-versatik")({
     meta: [
       {
         title:
-          "Box 3 Folhas (Sistema Versatik): Guia Completo | Fast Vidro",
+          "Box 3 Folhas (Sistema Versatik): Guia Completo | Full Vidros",
       },
       {
         name: "description",
@@ -24,7 +24,7 @@ export const Route = createFileRoute("/blog_/box-3-folhas-sistema-versatik")({
       {
         property: "og:description",
         content:
-          "Guia definitivo do Box 3 Folhas com Sistema Versatik: abertura de 66% do vão, acessibilidade, cores de perfil, vidros temperados e segurança com Película Secure Box da Fast Vidro.",
+          "Guia definitivo do Box 3 Folhas com Sistema Versatik: abertura de 66% do vão, acessibilidade, cores de perfil, vidros temperados e segurança com Película Secure Box da Full Vidros.",
       },
       { property: "og:image", content: cover },
       { property: "og:type", content: "article" },
@@ -54,7 +54,7 @@ function Post() {
             <div className="mt-6 overflow-hidden rounded-xl">
               <img width={1200} height={800}
                 src={cover}
-                alt="Box 3 Folhas Sistema Versatik — Fast Vidro"
+                alt="Box 3 Folhas Sistema Versatik — Full Vidros"
                 className="block w-full h-auto"
                 loading="eager"
               />
@@ -88,7 +88,7 @@ function Post() {
               Em cidades dinâmicas como São Paulo, onde os projetos residenciais
               exigem soluções que unam sofisticação, ganho de espaço e
               acessibilidade, esse modelo tornou-se o queridinho de arquitetos e
-              decoradores. Na Fast Vidro, este sistema é amplamente fabricado
+              decoradores. Na Full Vidros, este sistema é amplamente fabricado
               sob medida para resolver o problema de quem não quer ficar
               esbarrando nos perfis na hora do banho.
             </p>
@@ -134,7 +134,7 @@ function Post() {
                 🛠️ Tem um vão médio ou grande e quer aproveitar cada centímetro?
               </h4>
               <p className="mt-2 text-sm text-muted-foreground">
-                Fale com um especialista da Fast Vidro e receba uma simulação de
+                Fale com um especialista da Full Vidros e receba uma simulação de
                 abertura para o seu espaço.
               </p>
               <a
@@ -200,7 +200,7 @@ function Post() {
               </h4>
               <p className="mt-2 text-sm text-muted-foreground">
                 Veja a elegância das 3 folhas instaladas em projetos reais da
-                Fast Vidro.
+                Full Vidros.
               </p>
               <Link
                 to="/box-de-banheiro"
@@ -262,7 +262,7 @@ function Post() {
               4. Cores de Perfis de Alumínio e Tipos de Vidro
             </h2>
             <p>
-              Na Fast Vidro, acreditamos que a segurança deve caminhar lado a
+              Na Full Vidros, acreditamos que a segurança deve caminhar lado a
               lado com o design de interiores. Sendo assim, o sistema de 3
               folhas pode ser completamente personalizado para combinar com os
               metais, cubas e nichos do seu banheiro.
@@ -339,7 +339,7 @@ function Post() {
               vidro temperado.
             </p>
             <p>
-              Pensando na total integridade da sua família, a Fast Vidro
+              Pensando na total integridade da sua família, a Full Vidros
               recomenda fortemente a inclusão da{" "}
               <strong>Película Secure Box</strong> na instalação do seu sistema.
             </p>
@@ -382,8 +382,8 @@ function Post() {
             <p>
               O Box de 3 folhas exige uma instalação com nível e prumo
               cirúrgicos para que as duas portas corram de forma suave e
-              sincronizada, sem travar ou fazer ruídos. A equipe técnica da Fast
-              Vidro conta com frota própria e profissionais especializados que
+              sincronizada, sem travar ou fazer ruídos. A equipe técnica da Full
+              Vidros conta com frota própria e profissionais especializados que
               atuam diariamente em todas as regiões estratégicas de São Paulo:
             </p>
             <ul className="list-disc pl-6 space-y-2">
@@ -436,7 +436,7 @@ function Post() {
               </li>
             </ul>
             <p>
-              Ao escolher a Fast Vidro, nossos técnicos vão até o seu endereço
+              Ao escolher a Full Vidros, nossos técnicos vão até o seu endereço
               para realizar a medição técnica de precisão fina, garantindo que
               o trilho duplo seja fixado com a vedação perfeita contra
               vazamentos.
@@ -471,7 +471,7 @@ function Post() {
             </h3>
             <p className="mt-3 text-sm text-muted-foreground">
               Não arrisque a funcionalidade do seu banheiro com medições
-              incorretas. Deixe os especialistas da Fast Vidro cuidarem de tudo!
+              incorretas. Deixe os especialistas da Full Vidros cuidarem de tudo!
               Envie a largura aproximada do seu vão e receba uma proposta
               comercial detalhada e sob medida para o seu bairro em poucos
               minutos!

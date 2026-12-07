@@ -9,12 +9,12 @@ export const Route = createFileRoute("/blog_/cor-box-incolor-fume-verde-bronze")
     meta: [
       {
         title:
-          "Vidro Incolor, Fumê, Verde ou Bronze? Guia Definitivo para Escolher a Cor do Seu Box — Fast Vidro",
+          "Vidro Incolor, Fumê, Verde ou Bronze? Guia Definitivo para Escolher a Cor do Seu Box — Full Vidros",
       },
       {
         name: "description",
         content:
-          "Guia completo para escolher a cor do box de vidro temperado: incolor, fumê, verde ou bronze. Vantagens, estilos e indicações para cada banheiro. Fast Vidro em São Paulo.",
+          "Guia completo para escolher a cor do box de vidro temperado: incolor, fumê, verde ou bronze. Vantagens, estilos e indicações para cada banheiro. Full Vidros em São Paulo.",
       },
       {
         property: "og:title",
@@ -54,7 +54,7 @@ function Post() {
             <div className="mt-6 overflow-hidden rounded-xl">
               <img width={1200} height={800}
                 src={cover}
-                alt="Guia de cores de box de vidro: incolor, fumê, verde e bronze — Fast Vidro"
+                alt="Guia de cores de box de vidro: incolor, fumê, verde e bronze — Full Vidros"
                 className="block w-full h-auto"
                 loading="eager"
               />
@@ -241,13 +241,13 @@ function Post() {
               de alta resistência.
             </p>
             <p>
-              Na Fast Vidro, todos os nossos projetos seguem as normas rígidas
+              Na Full Vidros, todos os nossos projetos seguem as normas rígidas
               da ABNT e contam com a tecnologia de instalação de ponta para
               garantir um deslizamento suave, silencioso e totalmente seguro.
             </p>
 
             <h2 className="text-2xl sm:text-3xl font-black pt-6">
-              Conheça os Modelos de Box da Fast Vidro
+              Conheça os Modelos de Box da Full Vidros
             </h2>
             <p>
               Além da cor, escolher o <strong>modelo de abertura</strong> também
@@ -284,7 +284,7 @@ function Post() {
           {/* WhatsApp CTA */}
           <div className="mt-12 rounded-xl border border-border bg-card p-8 text-center">
             <p className="text-sm font-bold uppercase tracking-wider text-muted-foreground">
-              Fale agora com a Fast Vidro
+              Fale agora com a Full Vidros
             </p>
             <h3 className="mt-2 text-2xl sm:text-3xl font-black">
               Quer transformar o seu banheiro com o box ideal?

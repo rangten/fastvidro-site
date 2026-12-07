@@ -9,12 +9,12 @@ export const Route = createFileRoute("/blog_/manutencao-box-banheiro")({
     meta: [
       {
         title:
-          "Manutenção do Box de Banheiro: Obrigatória uma Vez por Ano? | Fast Vidro",
+          "Manutenção do Box de Banheiro: Obrigatória uma Vez por Ano? | Full Vidros",
       },
       {
         name: "description",
         content:
-          "Saiba por que a manutenção anual do box de vidro é obrigatória segundo a NBR 14207 da ABNT. Dicas de segurança, sinais de alerta e serviço técnico da Fast Vidro em São Paulo.",
+          "Saiba por que a manutenção anual do box de vidro é obrigatória segundo a NBR 14207 da ABNT. Dicas de segurança, sinais de alerta e serviço técnico da Full Vidros em São Paulo.",
       },
       {
         property: "og:title",
@@ -54,7 +54,7 @@ function Post() {
             <div className="mt-6 overflow-hidden rounded-xl">
               <img width={1200} height={800}
                 src={cover}
-                alt="Manutenção do Box de Banheiro: revisão anual obrigatória pela NBR 14207 — Fast Vidro"
+                alt="Manutenção do Box de Banheiro: revisão anual obrigatória pela NBR 14207 — Full Vidros"
                 className="block w-full h-auto"
                 loading="eager"
               />
@@ -164,10 +164,10 @@ function Post() {
             </ul>
 
             <h2 className="text-2xl sm:text-3xl font-black pt-6">
-              Como Funciona a Revisão da Fast Vidro?
+              Como Funciona a Revisão da Full Vidros?
             </h2>
             <p>
-              Na Fast Vidro, nós não apenas instalamos os melhores modelos do
+              Na Full Vidros, nós não apenas instalamos os melhores modelos do
               mercado (como os sistemas{" "}
               <Link
                 to="/box-de-banheiro/tradicional"
@@ -213,7 +213,7 @@ function Post() {
                 className="text-primary hover:underline font-bold"
               >
                 clique aqui para agendar uma manutenção preventiva ou solicitar um
-                orçamento com os especialistas da Fast Vidro no WhatsApp
+                orçamento com os especialistas da Full Vidros no WhatsApp
               </a>
               !
             </p>
@@ -222,7 +222,7 @@ function Post() {
           {/* WhatsApp CTA */}
           <div className="mt-12 rounded-xl border border-border bg-card p-8 text-center">
             <p className="text-sm font-bold uppercase tracking-wider text-muted-foreground">
-              Fale agora com a Fast Vidro
+              Fale agora com a Full Vidros
             </p>
             <h3 className="mt-2 text-2xl sm:text-3xl font-black">
               Agende a revisão do seu box e durma tranquilo

@@ -12,12 +12,12 @@ export const Route = createFileRoute("/box-de-banheiro/$modelo")({
   head: ({ loaderData }) => ({
     meta: loaderData
       ? [
-          { title: `Box ${loaderData.model.name} — Fast Vidro` },
+          { title: `Box ${loaderData.model.name} — Full Vidros` },
           { name: "description", content: loaderData.model.description },
-          { property: "og:title", content: `Box ${loaderData.model.name} — Fast Vidro` },
+          { property: "og:title", content: `Box ${loaderData.model.name} — Full Vidros` },
           { property: "og:description", content: loaderData.model.description },
         ]
-      : [{ title: "Modelo de Box — Fast Vidro" }],
+      : [{ title: "Modelo de Box — Full Vidros" }],
   }),
   component: () => {
     const { category, model } = Route.useLoaderData();

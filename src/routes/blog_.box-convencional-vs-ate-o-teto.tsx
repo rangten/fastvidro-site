@@ -9,7 +9,7 @@ export const Route = createFileRoute("/blog_/box-convencional-vs-ate-o-teto")({
     meta: [
       {
         title:
-          "Box Convencional vs. Box Até o Teto: Qual o Melhor? | Fast Vidro",
+          "Box Convencional vs. Box Até o Teto: Qual o Melhor? | Full Vidros",
       },
       {
         name: "description",
@@ -24,7 +24,7 @@ export const Route = createFileRoute("/blog_/box-convencional-vs-ate-o-teto")({
       {
         property: "og:description",
         content:
-          "Análise completa dos modelos convencional e piso-teto: retenção de calor, proteção de móveis, investimento e segurança. Descubra o ideal para você com a Fast Vidro.",
+          "Análise completa dos modelos convencional e piso-teto: retenção de calor, proteção de móveis, investimento e segurança. Descubra o ideal para você com a Full Vidros.",
       },
       { property: "og:image", content: cover },
       { property: "og:type", content: "article" },
@@ -54,7 +54,7 @@ function Post() {
             <div className="mt-6 overflow-hidden rounded-xl">
               <img width={1200} height={800}
                 src={cover}
-                alt="Box de Banheiro Convencional vs. Box Até o Teto: qual o melhor para seu banheiro? — Fast Vidro"
+                alt="Box de Banheiro Convencional vs. Box Até o Teto: qual o melhor para seu banheiro? — Full Vidros"
                 className="block w-full h-auto"
                 loading="eager"
               />
@@ -81,7 +81,7 @@ function Post() {
               Na hora de reformar ou construir o banheiro dos seus sonhos, a
               escolha do <strong>box ideal</strong> vai muito além da estética.
               Trata-se de funcionalidade, segurança, valorização do imóvel e
-              conforto térmico diário. Na Fast Vidro, percebemos que duas
+              conforto térmico diário. Na Full Vidros, percebemos que duas
               opções dominam os projetos modernos na Grande São Paulo: o
               clássico <strong>Box Convencional</strong> e o sofisticado{" "}
               <strong>Box Até o Teto</strong>.
@@ -143,7 +143,7 @@ function Post() {
                 🛠️ Precisa de um orçamento para o seu bairro?
               </h4>
               <p className="mt-2 text-sm text-muted-foreground">
-                Receba atendimento personalizado da Fast Vidro para a sua região.
+                Receba atendimento personalizado da Full Vidros para a sua região.
               </p>
               <a
                 href={waLink(
@@ -229,7 +229,7 @@ function Post() {
             <p>
               Para facilitar sua decisão, criamos uma tabela comparativa direta
               entre os dois modelos com base nos critérios mais solicitados pelos
-              nossos clientes na fábrica da Fast Vidro:
+              nossos clientes na fábrica da Full Vidros:
             </p>
 
             <div className="overflow-x-auto my-6 rounded-xl border border-border">
@@ -277,7 +277,7 @@ function Post() {
             <p>
               Independente de escolher o modelo convencional ou o até o teto, a
               personalização dos perfis de alumínio e das roldanas é essencial
-              para combinar com os metais do seu banheiro. Na Fast Vidro,
+              para combinar com os metais do seu banheiro. Na Full Vidros,
               trabalhamos com uma paleta completa de cores de alta durabilidade
               e pintura eletrostática ou anodizada.
             </p>
@@ -338,7 +338,7 @@ function Post() {
               constante, a segurança da sua família deve ser blindada.
             </p>
             <p>
-              É por isso que a Fast Vidro recomenda fortemente a aplicação da{" "}
+              É por isso que a Full Vidros recomenda fortemente a aplicação da{" "}
               <strong>Película Secure Box</strong>.
             </p>
 
@@ -377,7 +377,7 @@ function Post() {
               6. Atendimento e Instalação de Box de Vidro em São Paulo
             </h2>
             <p>
-              A Fast Vidro é referência no mercado de vidraçaria porque une
+              A Full Vidros é referência no mercado de vidraçaria porque une
               agilidade de fábrica com instalação técnica residencial
               impecável. Atendemos com frota própria e profissionais
               especializados em diversos bairros e regiões estratégicas da
@@ -464,7 +464,7 @@ function Post() {
               📞 Não perca tempo calculando medidas erradas
             </h3>
             <p className="mt-3 text-sm text-muted-foreground">
-              Deixe que o especialista da Fast Vidro resolva para você. Envie
+              Deixe que o especialista da Full Vidros resolva para você. Envie
               uma foto do seu banheiro e receba uma estimativa de preço em
               poucos minutos para o seu bairro!
             </p>

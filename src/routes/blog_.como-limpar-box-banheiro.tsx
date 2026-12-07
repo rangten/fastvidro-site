@@ -5,9 +5,9 @@ import { waLink } from "@/lib/site";
 import cover from "@/assets/blog-como-limpar-box-cover.webp";
 
 const TITLE =
-  "Como Limpar o Box de Banheiro Corretamente: O Guia Definitivo para Eliminar Manchas sem Danificar o Vidro | Fast Vidro";
+  "Como Limpar o Box de Banheiro Corretamente: O Guia Definitivo para Eliminar Manchas sem Danificar o Vidro | Full Vidros";
 const DESC =
-  "Aprenda a limpar seu box de vidro temperado corretamente: receita caseira com bicarbonato e vinagre, produtos que nunca deve usar, tabela de frequência e dicas para manter o box novo por anos. Fast Vidro SP.";
+  "Aprenda a limpar seu box de vidro temperado corretamente: receita caseira com bicarbonato e vinagre, produtos que nunca deve usar, tabela de frequência e dicas para manter o box novo por anos. Full Vidros SP.";
 const URL =
   "https://glass-swift-site.lovable.app/blog/como-limpar-box-banheiro";
 
@@ -35,8 +35,8 @@ export const Route = createFileRoute("/blog_/como-limpar-box-banheiro")({
           description: DESC,
           image: cover,
           datePublished: "2026-07-03",
-          author: { "@type": "Organization", name: "Fast Vidro" },
-          publisher: { "@type": "Organization", name: "Fast Vidro" },
+          author: { "@type": "Organization", name: "Full Vidros" },
+          publisher: { "@type": "Organization", name: "Full Vidros" },
           mainEntityOfPage: URL,
         }),
       },
@@ -64,7 +64,7 @@ function Post() {
             <div className="mt-6 overflow-hidden rounded-xl">
               <img width={1200} height={800}
                 src={cover}
-                alt="Como limpar o box de banheiro corretamente sem danificar o vidro temperado — Fast Vidro"
+                alt="Como limpar o box de banheiro corretamente sem danificar o vidro temperado — Full Vidros"
                 className="block w-full h-auto"
                 loading="eager"
               />
@@ -97,7 +97,7 @@ function Post() {
               recentemente.
             </p>
             <p>
-              Na Fast Vidro, recebemos diariamente mensagens de clientes
+              Na Full Vidros, recebemos diariamente mensagens de clientes
               perguntando se o vidro "manchou para sempre" ou qual é o produto
               milagroso para resolver esse problema. A verdade é que a maioria
               das pessoas limpa o box de forma errada, utilizando produtos
@@ -158,7 +158,7 @@ function Post() {
               travando?
             </h3>
             <p className="mt-3 text-sm text-muted-foreground">
-              Fale agora com um Especialista da Fast Vidro no WhatsApp e solicite
+              Fale agora com um Especialista da Full Vidros no WhatsApp e solicite
               um orçamento de manutenção ou troca direto de fábrica!
             </p>
             <a
@@ -212,7 +212,7 @@ function Post() {
             </h2>
             <p>
               Para limpar o vidro sem correr riscos e remover toda a gordura
-              impregnada, a equipe técnica da Fast Vidro recomenda uma mistura
+              impregnada, a equipe técnica da Full Vidros recomenda uma mistura
               simples, barata e altamente eficaz baseada em desengordurantes
               naturais.
             </p>
@@ -294,7 +294,7 @@ function Post() {
             </h2>
             <p>
               Para garantir que os vidros da marca Cebrace ou Guardian
-              instalados pela Fast Vidro mantenham a transparência de fábrica
+              instalados pela Full Vidros mantenham a transparência de fábrica
               por anos, siga este cronograma técnico de manutenção doméstica:
             </p>
 
@@ -366,7 +366,7 @@ function Post() {
               5. Como Limpar Box com Película Secure Box?
             </h2>
             <p>
-              Se você seguiu a recomendação de segurança da Fast Vidro e
+              Se você seguiu a recomendação de segurança da Full Vidros e
               instalou a <strong>Película Secure Box</strong> para proteger seus
               filhos e familiares contra acidentes domésticos, os cuidados com a
               limpeza devem ser ligeiramente adaptados. Como a película fica
@@ -429,7 +429,7 @@ function Post() {
               silicone antigo que acumulou mofo preto impossível de limpar.
             </p>
             <p>
-              A Fast Vidro conta com equipes de técnicos que realizam vistorias
+              A Full Vidros conta com equipes de técnicos que realizam vistorias
               de manutenção e troca de kits antigos nos principais bairros e
               regiões estratégicas de São Paulo:
             </p>
@@ -509,7 +509,7 @@ function Post() {
               Deixe seu box antigo e manchado no passado!
             </p>
             <h3 className="mt-2 text-2xl sm:text-3xl font-black">
-              Fale agora mesmo com a equipe de atendimento técnico da Fast Vidro
+              Fale agora mesmo com a equipe de atendimento técnico da Full Vidros
               e renove o visual do seu banheiro com preço direto de fábrica.
             </h3>
             <p className="mt-3 text-sm text-muted-foreground">

@@ -37,8 +37,8 @@ export const Route = createFileRoute("/blog_/box-banheiro-mandaqui")({
           description: DESC,
           image: cover,
           datePublished: "2026-06-07",
-          author: { "@type": "Organization", name: "Fast Vidro" },
-          publisher: { "@type": "Organization", name: "Fast Vidro" },
+          author: { "@type": "Organization", name: "Full Vidros" },
+          publisher: { "@type": "Organization", name: "Full Vidros" },
           mainEntityOfPage:
             "https://glass-swift-site.lovable.app/blog/box-banheiro-mandaqui",
         }),
@@ -80,7 +80,7 @@ function Post() {
           <figure className="overflow-hidden rounded-xl ring-1 ring-border shadow-ink">
             <img width={1200} height={800}
               src={cover}
-              alt="Box de banheiro no Mandaqui com película Secure Box — Fast Vidro"
+              alt="Box de banheiro no Mandaqui com película Secure Box — Full Vidros"
               className="w-full h-auto object-cover"
 loading="eager" fetchPriority="high" decoding="async"
 />
@@ -95,7 +95,7 @@ loading="eager" fetchPriority="high" decoding="async"
               engenharia correta e, acima de tudo, foco total na segurança da sua família.
             </p>
             <p>
-              Na Fast Vidro, combinamos a tradição e a precisão técnica de quem atua no mercado de
+              Na Full Vidros, combinamos a tradição e a precisão técnica de quem atua no mercado de
               box e vidros desde 1995. Ao longo de mais de três décadas, aprendemos que cada bairro
               possui suas características de moradia — desde os amplos apartamentos próximos à
               Avenida Engenheiro Caetano Álvares até as casas tradicionais das ruas residenciais do
@@ -187,7 +187,7 @@ loading="eager" fetchPriority="high" decoding="async"
             </p>
             <p>
               Pensando na total proteção da sua família — especialmente em residências que contam
-              com crianças, pets ou idosos —, a Fast Vidro desenvolveu e implementou o sistema{" "}
+              com crianças, pets ou idosos —, a Full Vidros desenvolveu e implementou o sistema{" "}
               <strong>SECURE BOX</strong>.
             </p>
             <p>
@@ -212,7 +212,7 @@ loading="eager" fetchPriority="high" decoding="async"
             </p>
 
             <h2 className="mt-10 text-3xl font-black">
-              📐 O Diferencial da Instalação Profissional com a Fast Vidro
+              📐 O Diferencial da Instalação Profissional com a Full Vidros
             </h2>
             <p>
               Um bom projeto de vidraçaria não depende apenas de um vidro de marca renomada ou de

@@ -9,7 +9,7 @@ export const Route = createFileRoute("/blog_/secure-box-pelicula-protecao")({
     meta: [
       {
         title:
-          "O que é Secure Box? Película de Proteção para Box de Vidro Temperado — Fast Vidro",
+          "O que é Secure Box? Película de Proteção para Box de Vidro Temperado — Full Vidros",
       },
       {
         name: "description",
@@ -19,12 +19,12 @@ export const Route = createFileRoute("/blog_/secure-box-pelicula-protecao")({
       {
         property: "og:title",
         content:
-          "O que é Secure Box? Película de Proteção para Box de Vidro Temperado — Fast Vidro",
+          "O que é Secure Box? Película de Proteção para Box de Vidro Temperado — Full Vidros",
       },
       {
         property: "og:description",
         content:
-          "Saiba como funciona a tecnologia Secure Box, a película antiestilhaço da Fast Vidro que protege sua família contra acidentes no banheiro.",
+          "Saiba como funciona a tecnologia Secure Box, a película antiestilhaço da Full Vidros que protege sua família contra acidentes no banheiro.",
       },
       { property: "og:image", content: cover },
       { property: "og:type", content: "article" },
@@ -53,7 +53,7 @@ function Post() {
             <div className="mt-6 overflow-hidden rounded-xl">
               <img width={1200} height={800}
                 src={cover}
-                alt="Secure Box — Película de Segurança para Box de Vidro Temperado | Fast Vidro"
+                alt="Secure Box — Película de Segurança para Box de Vidro Temperado | Full Vidros"
                 className="block w-full h-auto"
                 loading="eager"
               />
@@ -80,7 +80,7 @@ function Post() {
               box é um dos momentos mais importantes. O vidro temperado é o
               padrão do mercado devido à sua resistência, mas você já parou para
               pensar no que acontece se ele quebrar? Pensando em levar o máximo
-              de tranquilidade e proteção para o seu lar, a Fast Vidro traz uma
+              de tranquilidade e proteção para o seu lar, a Full Vidros traz uma
               tecnologia revolucionária: o <strong>Secure Box</strong>, a
               película de segurança definitiva para box de vidro.
             </p>
@@ -160,7 +160,7 @@ function Post() {
                 to="/box-de-banheiro/secure-box"
                 className="text-primary hover:underline font-bold"
               >
-                página exclusiva do Sistema Secure Box Fast Vidro
+                página exclusiva do Sistema Secure Box Full Vidros
               </Link>
               .
             </p>
@@ -169,7 +169,7 @@ function Post() {
               Atendimento Especializado em Box de Vidro em São Paulo
             </h2>
             <p>
-              A Fast Vidro realiza a medição, fabricação e instalação do seu box
+              A Full Vidros realiza a medição, fabricação e instalação do seu box
               com película de segurança com uma equipe própria e altamente
               treinada. Nossa base atende com rapidez cirúrgica toda a{" "}
               <strong>Zona Norte de São Paulo</strong> (Santana, Tucuruvi,
@@ -200,7 +200,7 @@ function Post() {
 
           <div className="mt-12 rounded-xl border border-border bg-card p-8 text-center">
             <p className="text-sm font-bold uppercase tracking-wider text-muted-foreground">
-              Fale agora com a Fast Vidro
+              Fale agora com a Full Vidros
             </p>
             <h3 className="mt-2 text-2xl sm:text-3xl font-black">
               Quero um orçamento de Secure Box no WhatsApp

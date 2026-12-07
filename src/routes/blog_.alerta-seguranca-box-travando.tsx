@@ -5,9 +5,9 @@ import { waLink } from "@/lib/site";
 import cover from "@/assets/blog-alerta-seguranca-box-travando-cover.webp";
 
 const TITLE =
-  "Alerta de Segurança: Box Travando ou Emperrado? Pare de Usar Agora e Chame a Assistência! | Fast Vidro";
+  "Alerta de Segurança: Box Travando ou Emperrado? Pare de Usar Agora e Chame a Assistência! | Full Vidros";
 const DESC =
-  "Box de banheiro travando ou emperrado é risco de acidente. Saiba os sinais de alerta, por que ocorre e como a manutenção preventiva da Fast Vidro protege sua família em São Paulo.";
+  "Box de banheiro travando ou emperrado é risco de acidente. Saiba os sinais de alerta, por que ocorre e como a manutenção preventiva da Full Vidros protege sua família em São Paulo.";
 const URL =
   "https://glass-swift-site.lovable.app/blog/alerta-seguranca-box-travando";
 
@@ -35,8 +35,8 @@ export const Route = createFileRoute("/blog_/alerta-seguranca-box-travando")({
           description: DESC,
           image: cover,
           datePublished: "2026-07-04",
-          author: { "@type": "Organization", name: "Fast Vidro" },
-          publisher: { "@type": "Organization", name: "Fast Vidro" },
+          author: { "@type": "Organization", name: "Full Vidros" },
+          publisher: { "@type": "Organization", name: "Full Vidros" },
           mainEntityOfPage: URL,
         }),
       },
@@ -64,7 +64,7 @@ function Post() {
             <div className="mt-6 overflow-hidden rounded-xl">
               <img width={1200} height={800}
                 src={cover}
-                alt="Alerta de Segurança: Box Travando ou Emperrado — Fast Vidro Assistência Técnica"
+                alt="Alerta de Segurança: Box Travando ou Emperrado — Full Vidros Assistência Técnica"
                 className="block w-full h-auto"
                 loading="eager"
               />
@@ -98,7 +98,7 @@ function Post() {
               para correr?
             </p>
             <p>
-              Na <strong>Fast Vidro</strong>, emitimos um alerta técnico urgente:
+              Na <strong>Full Vidros</strong>, emitimos um alerta técnico urgente:
               um <strong>box de banheiro travando ou emperrado</strong> é um
               risco iminente de acidente doméstico. O vidro temperado de 8mm ou
               10mm é extremamente resistente a impactos frontais, mas ele possui
@@ -169,7 +169,7 @@ function Post() {
               O seu box está fazendo barulho, pesado ou raspando no chão?
             </h3>
             <p className="mt-3 text-sm text-muted-foreground">
-              Fale Agora com a Assistência Técnica da Fast Vidro no WhatsApp e
+              Fale Agora com a Assistência Técnica da Full Vidros no WhatsApp e
               agende uma vistoria de segurança preventiva para o seu bairro hoje
               mesmo!
             </p>
@@ -232,7 +232,7 @@ function Post() {
               manutenção preventiva técnica a cada 12 meses.
             </p>
             <p>
-              Nessa revisão realizada pelos técnicos da Fast Vidro, nós fazemos:
+              Nessa revisão realizada pelos técnicos da Full Vidros, nós fazemos:
             </p>
             <ul className="list-disc pl-6 space-y-2">
               <li>
@@ -364,7 +364,7 @@ function Post() {
               Mesmo realizando a manutenção preventiva anualmente, imprevistos
               mecânicos ou impactos acidentais bruscos (como um escorregão no
               piso molhado do chuveiro) podem quebrar o vidro. É por isso que a{" "}
-              <strong>Fast Vidro</strong> não abre mão de recomendar em 100% das
+              <strong>Full Vidros</strong> não abre mão de recomendar em 100% das
               instalações a <strong>Película Secure Box</strong>.
             </p>
 
@@ -427,7 +427,7 @@ function Post() {
             <p>
               Não tente consertar o box sozinho tirando o vidro do trilho; o
               peso e o manuseio incorreto por falta de ferramentas apropriadas
-              podem causar o estouro da peça nas suas mãos. A Fast Vidro possui
+              podem causar o estouro da peça nas suas mãos. A Full Vidros possui
               equipes técnicas focadas exclusivamente em vistorias, troca de
               roldanas e reparos urgentes em todas as zonas de São Paulo:
             </p>
@@ -680,7 +680,7 @@ function Post() {
               Sinal de alerta ativado?
             </p>
             <h3 className="mt-2 text-2xl sm:text-3xl font-black">
-              Chame a Fast Vidro Agora!
+              Chame a Full Vidros Agora!
             </h3>
             <p className="mt-3 text-sm text-muted-foreground">
               Evite que um susto aconteça no momento do banho. Fale com o nosso

@@ -35,8 +35,8 @@ export const Route = createFileRoute("/blog_/box-banheiro-vila-guilherme")({
           description: DESC,
           image: cover,
           datePublished: "2026-06-10",
-          author: { "@type": "Organization", name: "Fast Vidro" },
-          publisher: { "@type": "Organization", name: "Fast Vidro" },
+          author: { "@type": "Organization", name: "Full Vidros" },
+          publisher: { "@type": "Organization", name: "Full Vidros" },
           mainEntityOfPage: URL,
         }),
       },
@@ -63,7 +63,7 @@ function Post() {
             <div className="mt-6 overflow-hidden rounded-xl">
               <img width={1200} height={800}
                 src={cover}
-                alt="Box de Banheiro na Vila Guilherme — Fast Vidro Vidraçaria Zona Norte"
+                alt="Box de Banheiro na Vila Guilherme — Full Vidros Vidraçaria Zona Norte"
                 className="block w-full h-auto"
                 loading="eager"
               />
@@ -94,7 +94,7 @@ function Post() {
             <p>
               Por ser uma região que une a tradição residencial a um forte desenvolvimento
               imobiliário vertical, a busca por serviços de vidraçaria com alto padrão técnico
-              disparou. A Fast Vidro, atuando com excelência desde 1995, atende toda a Vila
+              disparou. A Full Vidros, atuando com excelência desde 1995, atende toda a Vila
               Guilherme com frota própria e equipes de instalação altamente experientes, trabalhando
               exclusivamente com vidros das marcas globais <strong>Cebrace e Guardian</strong>.
             </p>
@@ -236,7 +236,7 @@ function Post() {
 
           <div className="mt-12 rounded-xl border border-border bg-card p-8 text-center">
             <p className="text-sm font-bold uppercase tracking-wider text-muted-foreground">
-              Fale agora com a Fast Vidro
+              Fale agora com a Full Vidros
             </p>
             <h3 className="mt-2 text-2xl sm:text-3xl font-black">
               Orçamento de Box de Banheiro na Vila Guilherme

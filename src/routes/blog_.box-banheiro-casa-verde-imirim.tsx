@@ -35,8 +35,8 @@ export const Route = createFileRoute("/blog_/box-banheiro-casa-verde-imirim")({
           description: DESC,
           image: cover,
           datePublished: "2026-06-10",
-          author: { "@type": "Organization", name: "Fast Vidro" },
-          publisher: { "@type": "Organization", name: "Fast Vidro" },
+          author: { "@type": "Organization", name: "Full Vidros" },
+          publisher: { "@type": "Organization", name: "Full Vidros" },
           mainEntityOfPage: URL,
         }),
       },
@@ -63,7 +63,7 @@ function Post() {
             <div className="mt-6 overflow-hidden rounded-xl">
               <img width={1200} height={800}
                 src={cover}
-                alt="Box de Banheiro na Casa Verde e Imirim — Fast Vidro Vidraçaria Zona Norte"
+                alt="Box de Banheiro na Casa Verde e Imirim — Full Vidros Vidraçaria Zona Norte"
                 className="block w-full h-auto"
                 loading="eager"
               />
@@ -97,7 +97,7 @@ function Post() {
               Com o mercado imobiliário aquecido nessas localidades, as exigências por materiais
               duráveis de alta procedência (como as marcas globais{" "}
               <strong>Cebrace e Guardian</strong>) e por mão de obra técnica qualificada cresceram
-              consideravelmente. A Fast Vidro, com sua sólida bagagem no mercado de vidraçaria
+              consideravelmente. A Full Vidros, com sua sólida bagagem no mercado de vidraçaria
               construída desde 1995, atende toda a região da Casa Verde e Imirim com frota própria
               e equipes de instaladores altamente treinadas.
             </p>
@@ -119,7 +119,7 @@ function Post() {
               parte dos fornecedores para evitar atrasos crônicos de cronograma.
             </p>
             <p>
-              Ao escolher a Fast Vidro, você opta por uma empresa com base operacional e rotina de
+              Ao escolher a Full Vidros, você opta por uma empresa com base operacional e rotina de
               atendimento totalmente integradas à Zona Norte. Isso traz vantagens claras para o
               seu projeto:
             </p>
@@ -145,7 +145,7 @@ function Post() {
             <p>
               Acertar no formato de abertura e no tipo de engenharia do vidro temperado é o
               segredo para garantir um fluxo confortável de circulação no banheiro. Conheça as
-              opções mais eficientes trabalhadas pela Fast Vidro para atender aos lares da Casa
+              opções mais eficientes trabalhadas pela Full Vidros para atender aos lares da Casa
               Verde e Imirim:
             </p>
 
@@ -257,7 +257,7 @@ function Post() {
 
           <div className="mt-12 rounded-xl border border-border bg-card p-8 text-center">
             <p className="text-sm font-bold uppercase tracking-wider text-muted-foreground">
-              Fale agora com a Fast Vidro
+              Fale agora com a Full Vidros
             </p>
             <h3 className="mt-2 text-2xl sm:text-3xl font-black">
               Orçamento de Box de Banheiro na Casa Verde e Imirim

@@ -9,12 +9,12 @@ import videoNobre from "@/assets/video-nobre.mp4";
 const TITLE =
   "Box Nobre Ideia Glass: Conheça os Diferenciais que Definem o Novo Padrão de Luxo e Segurança no Banheiro";
 const DESC =
-  "Box Nobre Ideia Glass na Fast Vidro: amortecimento duplo, Puxador Asa Linear, trava anti-descarrilamento e vidro temperado ou laminado. Instalação técnica em toda São Paulo.";
+  "Box Nobre Ideia Glass na Full Vidros: amortecimento duplo, Puxador Asa Linear, trava anti-descarrilamento e vidro temperado ou laminado. Instalação técnica em toda São Paulo.";
 
 export const Route = createFileRoute("/blog_/box-nobre-ideia-glass")({
   head: () => ({
     meta: [
-      { title: `${TITLE} | Fast Vidro` },
+      { title: `${TITLE} | Full Vidros` },
       { name: "description", content: DESC },
       { property: "og:title", content: TITLE },
       { property: "og:description", content: DESC },
@@ -39,8 +39,8 @@ export const Route = createFileRoute("/blog_/box-nobre-ideia-glass")({
           description: DESC,
           image: cover,
           datePublished: "2026-08-22",
-          author: { "@type": "Organization", name: "Fast Vidro" },
-          publisher: { "@type": "Organization", name: "Fast Vidro" },
+          author: { "@type": "Organization", name: "Full Vidros" },
+          publisher: { "@type": "Organization", name: "Full Vidros" },
           mainEntityOfPage:
             "https://glass-swift-site.lovable.app/blog/box-nobre-ideia-glass",
         }),
@@ -82,7 +82,7 @@ function Post() {
                 width={1200}
                 height={800}
                 src={cover}
-                alt="Box Nobre Ideia Glass — novo padrão de luxo e segurança no banheiro | Fast Vidro"
+                alt="Box Nobre Ideia Glass — novo padrão de luxo e segurança no banheiro | Full Vidros"
                 className="block w-full h-auto"
                 loading="eager"
               />
@@ -115,7 +115,7 @@ function Post() {
             <p>
               Para resolver definitivamente esses problemas, a Ideia Glass
               desenvolveu o <strong>Box Nobre</strong>. Neste artigo, a equipe
-              técnica da <strong>Fast Vidro</strong> detalha por que esse
+              técnica da <strong>Full Vidros</strong> detalha por que esse
               modelo se consolidou como a melhor escolha em engenharia de
               vidros para quem não abre mão de conforto, máxima segurança e
               elegância.
@@ -208,14 +208,14 @@ function Post() {
                 width={1000}
                 height={1000}
                 src={interna}
-                alt="Box Nobre com acabamento Rose Ideia Glass instalado em banheiro moderno — Fast Vidro"
+                alt="Box Nobre com acabamento Rose Ideia Glass instalado em banheiro moderno — Full Vidros"
                 className="w-full h-auto rounded-xl"
                 loading="lazy"
                 decoding="async"
               />
               <figcaption className="mt-3 text-sm text-muted-foreground text-center">
-                Box Nobre com ferragens em acabamento Rose instalado pela Fast
-                Vidro.
+                Box Nobre com ferragens em acabamento Rose instalado pela Full
+                Vidros.
               </figcaption>
             </figure>
 
@@ -285,12 +285,12 @@ function Post() {
             </p>
 
             <h2 className="text-2xl sm:text-3xl font-black pt-6">
-              Por que Instalar seu Box Nobre com a Fast Vidro?
+              Por que Instalar seu Box Nobre com a Full Vidros?
             </h2>
             <p>
               O Box Nobre é um produto de alta engenharia, e sua performance
               depende 100% de uma instalação técnica precisa e alinhada às
-              normas da ABNT (NBR 14207). Na Fast Vidro, oferecemos um
+              normas da ABNT (NBR 14207). Na Full Vidros, oferecemos um
               atendimento completo sem você precisar sair de casa:
             </p>
             <ul className="list-disc pl-6 space-y-2">
@@ -316,7 +316,7 @@ function Post() {
             <p>
               Quer transformar seu banho em uma experiência diária de conforto,
               praticidade e segurança? Escolha o Box Nobre da Ideia Glass com a
-              qualidade de instalação da Fast Vidro.
+              qualidade de instalação da Full Vidros.
             </p>
             <p>
               Solicite um orçamento sem compromisso no seu WhatsApp! Atendemos
@@ -327,7 +327,7 @@ function Post() {
 
           <div className="mt-12 rounded-xl border border-border bg-card p-8 text-center">
             <p className="text-sm font-bold uppercase tracking-wider text-muted-foreground">
-              Fale agora com a Fast Vidro
+              Fale agora com a Full Vidros
             </p>
             <h3 className="mt-2 text-2xl sm:text-3xl font-black">
               Orçamento do Box Nobre no WhatsApp

@@ -5,9 +5,9 @@ import { waLink } from "@/lib/site";
 import cover from "@/assets/blog-box-elegance-roldanas-aparentes-cover.webp";
 
 const TITLE =
-  "Box Elegance (Roldanas Aparentes): O Guia Definitivo do Box de Alto Padrão para Seu Banheiro | Fast Vidro";
+  "Box Elegance (Roldanas Aparentes): O Guia Definitivo do Box de Alto Padrão para Seu Banheiro | Full Vidros";
 const DESC =
-  "Conheça o Box Elegance com Roldanas Aparentes da Fast Vidro: design premium, deslize suave, metais nobres e vidro temperado 8mm/10mm. Veja cores, segurança com Película Secure Box e atendimento em São Paulo.";
+  "Conheça o Box Elegance com Roldanas Aparentes da Full Vidros: design premium, deslize suave, metais nobres e vidro temperado 8mm/10mm. Veja cores, segurança com Película Secure Box e atendimento em São Paulo.";
 const URL = "https://glass-swift-site.lovable.app/blog/box-elegance-roldanas-aparentes";
 
 export const Route = createFileRoute("/blog_/box-elegance-roldanas-aparentes")({
@@ -34,8 +34,8 @@ export const Route = createFileRoute("/blog_/box-elegance-roldanas-aparentes")({
           description: DESC,
           image: cover,
           datePublished: "2026-07-02",
-          author: { "@type": "Organization", name: "Fast Vidro" },
-          publisher: { "@type": "Organization", name: "Fast Vidro" },
+          author: { "@type": "Organization", name: "Full Vidros" },
+          publisher: { "@type": "Organization", name: "Full Vidros" },
           mainEntityOfPage: URL,
         }),
       },
@@ -62,7 +62,7 @@ function Post() {
             <div className="mt-6 overflow-hidden rounded-xl">
               <img width={1200} height={800}
                 src={cover}
-                alt="Box Elegance com Roldanas Aparentes — Fast Vidro"
+                alt="Box Elegance com Roldanas Aparentes — Full Vidros"
                 className="block w-full h-auto"
                 loading="eager"
               />
@@ -97,7 +97,7 @@ function Post() {
             <p>
               Desenvolvido para quem não abre mão do design premium, este
               modelo revolucionou o mercado de vidraçaria. Na{" "}
-              <strong>Fast Vidro</strong>, nós fabricamos e instalamos o Sistema
+              <strong>Full Vidros</strong>, nós fabricamos e instalamos o Sistema
               Elegance sob medida, garantindo que a robustez do metal nobre e a
               leveza do vidro temperado tragam uma atmosfera de hotel cinco
               estrelas para a sua casa.
@@ -144,7 +144,7 @@ function Post() {
                 arquitetos?
               </h4>
               <p className="mt-2 text-sm text-muted-foreground">
-                Fale Agora com um Especialista da Fast Vidro no WhatsApp e
+                Fale Agora com um Especialista da Full Vidros no WhatsApp e
                 solicite um orçamento do modelo Elegance para o seu espaço!
               </p>
               <a
@@ -298,7 +298,7 @@ function Post() {
               4. Cores de Metais e Personalização do Vidro Premium
             </h2>
             <p>
-              Na <strong>Fast Vidro</strong>, cada projeto da Linha Elegance é
+              Na <strong>Full Vidros</strong>, cada projeto da Linha Elegance é
               tratado como uma obra de arte única. Os metais de sustentação e
               as roldanas estão disponíveis em acabamentos nobres com
               tratamento especial contra oxidação e manchas d'água.
@@ -380,7 +380,7 @@ function Post() {
             </p>
             <p>
               Para blindar o seu investimento e garantir a total integridade
-              física da sua família, a <strong>Fast Vidro</strong> recomenda a
+              física da sua família, a <strong>Full Vidros</strong> recomenda a
               aplicação da <strong>Película Secure Box</strong>.
             </p>
 
@@ -425,7 +425,7 @@ function Post() {
               Como o tubo superior suporta todo o peso do vidro móvel, a
               furação na parede deve ser milimetricamente calculada e os
               freios regulados com precisão para que a porta pare suavemente e
-              nunca bata nas extremidades. A Fast Vidro atende com frota
+              nunca bata nas extremidades. A Full Vidros atende com frota
               própria e montadores especialistas nos bairros mais nobres e
               regiões estratégicas de São Paulo:
             </p>
@@ -501,7 +501,7 @@ function Post() {
                 Transforme Seu Banheiro em um Ambiente de Luxo Hoje Mesmo!
               </h3>
               <p className="mt-3 text-base text-muted-foreground">
-                Deixe que os especialistas da Fast Vidro cuidem do design e da
+                Deixe que os especialistas da Full Vidros cuidem do design e da
                 instalação técnica com perfeição.
               </p>
               <a

@@ -17,7 +17,7 @@ const DESC =
 export const Route = createFileRoute("/blog_/box-flex-cor-aco-inox")({
   head: () => ({
     meta: [
-      { title: `${TITLE} | Fast Vidro` },
+      { title: `${TITLE} | Full Vidros` },
       { name: "description", content: DESC },
       { property: "og:title", content: TITLE },
       { property: "og:description", content: DESC },
@@ -42,8 +42,8 @@ export const Route = createFileRoute("/blog_/box-flex-cor-aco-inox")({
           description: DESC,
           image: cover,
           datePublished: "2026-08-22",
-          author: { "@type": "Organization", name: "Fast Vidro" },
-          publisher: { "@type": "Organization", name: "Fast Vidro" },
+          author: { "@type": "Organization", name: "Full Vidros" },
+          publisher: { "@type": "Organization", name: "Full Vidros" },
           mainEntityOfPage:
             "https://glass-swift-site.lovable.app/blog/box-flex-cor-aco-inox",
         }),
@@ -85,7 +85,7 @@ function Post() {
                 width={1086}
                 height={1448}
                 src={cover}
-                alt="Box Flex Ideia Glass cor Aço Inox com até 90% de abertura útil — Fast Vidro"
+                alt="Box Flex Ideia Glass cor Aço Inox com até 90% de abertura útil — Full Vidros"
                 className="block w-full h-auto"
                 loading="eager"
               />
@@ -116,7 +116,7 @@ function Post() {
             </p>
             <p>
               Para resolver definitivamente essa limitação, a{" "}
-              <strong>Fast Vidro</strong> apresenta o{" "}
+              <strong>Full Vidros</strong> apresenta o{" "}
               <strong>Box Flex da Ideia Glass na Cor Aço Inox</strong>. Trata-se
               de um sistema articulado inteligente (tipo camarão) que recolhe os
               painéis de vidro rente à parede, entregando uma impressionante
@@ -133,14 +133,14 @@ function Post() {
                 width={1066}
                 height={1476}
                 src={interna2}
-                alt="Box Flex cor Aço Inox Escovado instalado em banheiro com acabamento premium — Fast Vidro SP"
+                alt="Box Flex cor Aço Inox Escovado instalado em banheiro com acabamento premium — Full Vidros SP"
                 className="w-full h-auto rounded-xl"
                 loading="lazy"
                 decoding="async"
               />
               <figcaption className="mt-3 text-sm text-muted-foreground text-center">
                 Box Flex Ideia Glass com ferragens em Inox Escovado instalado
-                pela Fast Vidro.
+                pela Full Vidros.
               </figcaption>
             </figure>
 
@@ -248,12 +248,12 @@ function Post() {
             </figure>
 
             <h2 className="text-2xl sm:text-3xl font-black pt-6">
-              Atendimento Fast Vidro: Cobertura por Região e Bairros de São
+              Atendimento Full Vidros: Cobertura por Região e Bairros de São
               Paulo
             </h2>
             <p>
               Para garantir que o seu projeto receba uma instalação técnica
-              impecável dentro das normas ABNT (NBR 14207), a Fast Vidro envia
+              impecável dentro das normas ABNT (NBR 14207), a Full Vidros envia
               projetistas equipados com trena a laser diretamente ao seu
               endereço. Abaixo, confira como atendemos as principais regiões e
               bairros da capital paulista:
@@ -358,7 +358,7 @@ function Post() {
             <p>
               Se você reside em edifícios na Zona Oeste e busca por box
               articulado sem trilho no piso em Pinheiros ou box de vidro dobrável
-              em Perdizes, a Fast Vidro oferece soluções personalizadas:
+              em Perdizes, a Full Vidros oferece soluções personalizadas:
             </p>
             <ul className="list-disc pl-6 space-y-2">
               <li>
@@ -453,7 +453,7 @@ function Post() {
             </ul>
 
             <h2 className="text-2xl sm:text-3xl font-black pt-6">
-              Por que Escolher a Fast Vidro para Instalar seu Box Flex?
+              Por que Escolher a Full Vidros para Instalar seu Box Flex?
             </h2>
             <p>
               Por se tratar de um sistema articulado de precisão, o Box Flex
@@ -510,7 +510,7 @@ function Post() {
 
           <div className="mt-12 rounded-xl border border-border bg-card p-8 text-center">
             <p className="text-sm font-bold uppercase tracking-wider text-muted-foreground">
-              Fale agora com a Fast Vidro
+              Fale agora com a Full Vidros
             </p>
             <h3 className="mt-2 text-2xl sm:text-3xl font-black">
               Orçamento do Box Flex Aço Inox no WhatsApp

@@ -1,7 +1,7 @@
 
 import { PageHero } from "./PageHero";
 import { waLink } from "@/lib/site";
-import fastVidroLogo from "@/assets/fast-vidro-logo.webp";
+import fastVidroLogo from "@/assets/full-vidros-logo.webp";
 import { Check, ArrowRight, DoorOpen, ShieldCheck, Sparkles } from "lucide-react";
 
 interface ProductModel {

@@ -5,7 +5,7 @@ import { waLink } from "@/lib/site";
 import cover from "@/assets/blog-box-abrir-vs-correr-cover.webp";
 
 const TITLE =
-  "Box de Abrir (Porta de Giro) vs. Box de Correr: Quando Escolher Cada Modelo? | Fast Vidro";
+  "Box de Abrir (Porta de Giro) vs. Box de Correr: Quando Escolher Cada Modelo? | Full Vidros";
 const DESC =
   "Box de Abrir (Porta de Giro) ou Box de Correr? Veja o comparativo completo: vão livre, espaço, trilhos, segurança e qual o melhor modelo para o seu banheiro em São Paulo.";
 const URL =
@@ -35,8 +35,8 @@ export const Route = createFileRoute("/blog_/box-abrir-vs-correr")({
           description: DESC,
           image: cover,
           datePublished: "2026-06-30",
-          author: { "@type": "Organization", name: "Fast Vidro" },
-          publisher: { "@type": "Organization", name: "Fast Vidro" },
+          author: { "@type": "Organization", name: "Full Vidros" },
+          publisher: { "@type": "Organization", name: "Full Vidros" },
           mainEntityOfPage: URL,
         }),
       },
@@ -63,7 +63,7 @@ function Post() {
             <div className="mt-6 overflow-hidden rounded-xl">
               <img width={1200} height={800}
                 src={cover}
-                alt="Box de Abrir (Porta de Giro) vs. Box de Correr — Fast Vidro"
+                alt="Box de Abrir (Porta de Giro) vs. Box de Correr — Full Vidros"
                 className="block w-full h-auto"
                 loading="eager"
               />
@@ -90,7 +90,7 @@ function Post() {
               abertura da porta de vidro temperado é um dos fatores mais
               determinantes para o conforto do seu banho e a circulação do
               banheiro. Entre as diversas opções de engenharia disponíveis na
-              Fast Vidro, duas se destacam como soluções tradicionais e
+              Full Vidros, duas se destacam como soluções tradicionais e
               altamente eficientes: o{" "}
               <strong>Box de Abrir (Porta de Giro)</strong> e o clássico{" "}
               <strong>Box de Correr</strong>.
@@ -161,7 +161,7 @@ function Post() {
                 🛠️ Tem um vão padrão ou grande e quer um orçamento sob medida?
               </h4>
               <p className="mt-2 text-sm text-muted-foreground">
-                Fale agora com um Especialista da Fast Vidro no WhatsApp e envie
+                Fale agora com um Especialista da Full Vidros no WhatsApp e envie
                 as fotos do seu banheiro para receber um projeto personalizado
                 hoje mesmo!
               </p>
@@ -234,7 +234,7 @@ function Post() {
               </h4>
               <p className="mt-2 text-sm text-muted-foreground">
                 Acesse nossa Página de Modelos de Box e inspire-se com as
-                soluções da Fast Vidro.
+                soluções da Full Vidros.
               </p>
               <Link
                 to="/box-de-banheiro"
@@ -298,8 +298,8 @@ function Post() {
             <p>
               Independentemente de o seu projeto pedir uma porta de giro ou de
               correr, a personalização dos metais e do vidro temperado de 8mm é
-              fundamental para a harmonia com o revestimento do ambiente. Na Fast
-              Vidro, trabalhamos com acabamentos nobres de alta resistência à
+              fundamental para a harmonia com o revestimento do ambiente. Na Full
+              Vidros, trabalhamos com acabamentos nobres de alta resistência à
               oxidação.
             </p>
 
@@ -371,7 +371,7 @@ function Post() {
               vidro temperado é inegociável.
             </p>
             <p>
-              Na Fast Vidro, todos os nossos produtos seguem rigorosamente as
+              Na Full Vidros, todos os nossos produtos seguem rigorosamente as
               normas técnicas da ABNT, mas para uma proteção residencial total,
               recomendamos sempre a aplicação da{" "}
               <strong>Película Secure Box</strong>.
@@ -415,7 +415,7 @@ function Post() {
             <p>
               Sistemas de porta de giro exigem um cálculo de prumo perfeito da
               parede e folgas milimétricas nas dobradiças para evitar que o
-              vidro raspe no chão ou apresente vazamentos de água. A Fast Vidro
+              vidro raspe no chão ou apresente vazamentos de água. A Full Vidros
               conta com frota própria e equipes de montadores experientes
               atendendo com máxima rapidez as seguintes regiões:
             </p>
@@ -473,7 +473,7 @@ function Post() {
 
             <div className="mt-12 rounded-xl border border-border bg-card p-8 text-center">
               <p className="text-sm font-bold uppercase tracking-wider text-muted-foreground">
-                Fale agora com a Fast Vidro
+                Fale agora com a Full Vidros
               </p>
               <h3 className="mt-2 text-2xl sm:text-3xl font-black">
                 Orçamento de Box de Abrir ou Box de Correr no WhatsApp

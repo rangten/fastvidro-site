@@ -9,17 +9,17 @@ export const Route = createFileRoute("/blog_/espelhos-led-sob-medida")({
     meta: [
       {
         title:
-          "Espelho com LED Sob Medida: Como Escolher a Iluminação Perfeita — Fast Vidro",
+          "Espelho com LED Sob Medida: Como Escolher a Iluminação Perfeita — Full Vidros",
       },
       {
         name: "description",
         content:
-          "Descubra como escolher a iluminação perfeita para seu espelho com LED sob medida. Luz quente, neutra ou fria? Frontal ou retroiluminado? Veja o guia completo da Fast Vidro em São Paulo.",
+          "Descubra como escolher a iluminação perfeita para seu espelho com LED sob medida. Luz quente, neutra ou fria? Frontal ou retroiluminado? Veja o guia completo da Full Vidros em São Paulo.",
       },
       {
         property: "og:title",
         content:
-          "Espelho com LED Sob Medida: Como Escolher a Iluminação Perfeita — Fast Vidro",
+          "Espelho com LED Sob Medida: Como Escolher a Iluminação Perfeita — Full Vidros",
       },
       {
         property: "og:description",
@@ -54,7 +54,7 @@ function Post() {
             <div className="mt-6 overflow-hidden rounded-xl">
               <img width={1200} height={800}
                 src={cover}
-                alt="Espelho com LED sob medida — Fast Vidro"
+                alt="Espelho com LED sob medida — Full Vidros"
                 className="block w-full h-auto"
                 loading="eager"
               />
@@ -134,7 +134,7 @@ function Post() {
             </h2>
             <p>
               Outro ponto crucial para o seu projeto é o direcionamento do fluxo
-              luminoso. A Fast Vidro trabalha com tecnologias sob medida que se
+              luminoso. A Full Vidros trabalha com tecnologias sob medida que se
               adaptam exatamente ao seu objetivo:
             </p>
 
@@ -168,7 +168,7 @@ function Post() {
               intensidade de luz necessária.
             </p>
             <p>
-              Optar por um espelho sob medida com a Fast Vidro garante que cada
+              Optar por um espelho sob medida com a Full Vidros garante que cada
               milímetro seja aproveitado. Nossos produtos utilizam espelhos de
               marcas líderes de mercado (como Guardian e Cebrace), garantindo
               reflexo perfeito, sem distorções, com proteção avançada contra
@@ -179,7 +179,7 @@ function Post() {
               Atendimento e Instalação Profissional em São Paulo
             </h2>
             <p>
-              A Fast Vidro cuida de todo o processo para você, desde a medição
+              A Full Vidros cuida de todo o processo para você, desde a medição
               técnica precisa até a instalação final com segurança. Atendemos
               com máxima agilidade toda a <strong>Zona Norte de São Paulo</strong>{" "}
               (Santana, Tucuruvi, Freguesia do Ó, Casa Verde, Mandaqui, Vila
@@ -199,7 +199,7 @@ function Post() {
           {/* WhatsApp CTA */}
           <div className="mt-12 rounded-xl border border-border bg-card p-8 text-center">
             <p className="text-sm font-bold uppercase tracking-wider text-muted-foreground">
-              Fale agora com a Fast Vidro
+              Fale agora com a Full Vidros
             </p>
             <h3 className="mt-2 text-2xl sm:text-3xl font-black">
               Quer transformar o seu banheiro com um Espelho LED Sob Medida?

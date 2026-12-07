@@ -5,9 +5,9 @@ import { waLink } from "@/lib/site";
 import cover from "@/assets/blog-como-medir-box-cover.webp";
 
 const TITLE =
-  "Como Medir Seu Box de Forma Correta antes de Pedir um Orçamento: O Guia Técnico Passo a Passo | Fast Vidro";
+  "Como Medir Seu Box de Forma Correta antes de Pedir um Orçamento: O Guia Técnico Passo a Passo | Full Vidros";
 const DESC =
-  "Aprenda a medir corretamente o vão do seu box de banheiro antes de pedir orçamento: regra dos 3 pontos, altura ideal, tabela de modelos por largura e dicas técnicas da Fast Vidro em São Paulo.";
+  "Aprenda a medir corretamente o vão do seu box de banheiro antes de pedir orçamento: regra dos 3 pontos, altura ideal, tabela de modelos por largura e dicas técnicas da Full Vidros em São Paulo.";
 const URL =
   "https://glass-swift-site.lovable.app/blog/como-medir-box-banheiro";
 
@@ -35,8 +35,8 @@ export const Route = createFileRoute("/blog_/como-medir-box-banheiro")({
           description: DESC,
           image: cover,
           datePublished: "2026-07-05",
-          author: { "@type": "Organization", name: "Fast Vidro" },
-          publisher: { "@type": "Organization", name: "Fast Vidro" },
+          author: { "@type": "Organization", name: "Full Vidros" },
+          publisher: { "@type": "Organization", name: "Full Vidros" },
           mainEntityOfPage: URL,
         }),
       },
@@ -60,7 +60,7 @@ function Post() {
             <div className="mt-6 overflow-hidden rounded-xl">
               <img width={1200} height={800}
                 src={cover}
-                alt="Como medir seu box de banheiro de forma correta — Guia Técnico Fast Vidro"
+                alt="Como medir seu box de banheiro de forma correta — Guia Técnico Full Vidros"
                 className="block w-full h-auto"
                 loading="eager"
               />
@@ -91,7 +91,7 @@ function Post() {
               peça.
             </p>
             <p>
-              Na Fast Vidro, sabemos que muitos clientes ficam em dúvida ou
+              Na Full Vidros, sabemos que muitos clientes ficam em dúvida ou
               com medo de passar as medidas erradas no momento do atendimento
               digital pelo WhatsApp. Embora a nossa equipe técnica sempre
               realize uma medição fina e oficial com trena a laser antes da
@@ -173,7 +173,7 @@ function Post() {
             </p>
 
             <h3 className="text-xl font-black pt-4">
-              Qual medida passar para a Fast Vidro?
+              Qual medida passar para a Full Vidros?
             </h3>
             <p>
               Para o orçamento inicial de boxes de correr tradicionais, passe
@@ -194,7 +194,7 @@ function Post() {
               Não se preocupe! Te guiamos por vídeo no WhatsApp.
             </h3>
             <p className="mt-3 text-sm text-muted-foreground">
-              Fale agora com um Especialista da Fast Vidro e envie uma foto do
+              Fale agora com um Especialista da Full Vidros e envie uma foto do
               seu banheiro — nós te orientamos passo a passo em tempo real.
             </p>
             <a
@@ -224,7 +224,7 @@ function Post() {
               Altura para Box Padrão Convencional
             </h3>
             <p>
-              O padrão de mercado utilizado na fábrica da Fast Vidro para
+              O padrão de mercado utilizado na fábrica da Full Vidros para
               boxes convencionais de correr ou de abrir é de{" "}
               <strong>1,90 metro de altura</strong> (contando o trilho
               superior). Para medir, basta colocar a ponta da trena no chão
@@ -254,7 +254,7 @@ function Post() {
               Veja todos os modelos de box para qualquer medida.
             </h3>
             <p className="mt-3 text-sm text-muted-foreground">
-              Conheça as opções da Fast Vidro para vãos pequenos, médios e
+              Conheça as opções da Full Vidros para vãos pequenos, médios e
               amplos — sob medida e direto de fábrica.
             </p>
             <div className="mt-6 flex flex-wrap justify-center gap-3">
@@ -366,7 +366,7 @@ function Post() {
             </h2>
             <p>
               Depois de definir as medidas e o modelo, chega a hora de
-              escolher a personalização. Na Fast Vidro, trabalhamos com perfis
+              escolher a personalização. Na Full Vidros, trabalhamos com perfis
               de alumínio de alta durabilidade em cores modernas como o{" "}
               <strong>Preto Fosco (Black Matte)</strong>, Cromado Alto Brilho,
               Branco e Bronze. Os vidros temperados de 8mm podem ser Incolor,
@@ -452,7 +452,7 @@ function Post() {
               Reforçando: você não precisa se preocupar em passar a medida
               com precisão milimétrica pelo WhatsApp. A medida do cliente
               serve apenas para gerarmos o orçamento inicial estimado. Assim
-              que o projeto é pré-aprovado, a Fast Vidro envia um técnico
+              que o projeto é pré-aprovado, a Full Vidros envia um técnico
               especializado até a sua residência para realizar a medição
               oficial com ferramentas a laser de alta precisão.
             </p>

@@ -35,8 +35,8 @@ export const Route = createFileRoute("/blog_/box-banheiro-tucuruvi")({
           description: DESC,
           image: cover,
           datePublished: "2026-06-09",
-          author: { "@type": "Organization", name: "Fast Vidro" },
-          publisher: { "@type": "Organization", name: "Fast Vidro" },
+          author: { "@type": "Organization", name: "Full Vidros" },
+          publisher: { "@type": "Organization", name: "Full Vidros" },
           mainEntityOfPage: URL,
         }),
       },
@@ -63,7 +63,7 @@ function Post() {
             <div className="mt-6 overflow-hidden rounded-xl">
               <img width={1200} height={800}
                 src={cover}
-                alt="Box de Banheiro no Tucuruvi — Fast Vidro Vidraçaria Zona Norte"
+                alt="Box de Banheiro no Tucuruvi — Full Vidros Vidraçaria Zona Norte"
                 className="block w-full h-auto"
                 loading="eager"
               />
@@ -95,7 +95,7 @@ function Post() {
             <p>
               Como o Tucuruvi é uma das regiões mais conectadas e em plena expansão residencial da
               Zona Norte, os projetos de arquitetura locais demandam um olhar técnico apurado. A
-              Fast Vidro, com uma trajetória sólida no segmento de vidraçaria iniciada em 1995,
+              Full Vidros, com uma trajetória sólida no segmento de vidraçaria iniciada em 1995,
               atende toda a região do Tucuruvi com equipes próprias, oferecendo o que há de melhor
               em vidros temperados de marcas líderes como <strong>Cebrace e Guardian</strong>.
             </p>
@@ -133,7 +133,7 @@ function Post() {
               </li>
             </ul>
             <p>
-              Na Fast Vidro, nossos técnicos mapeiam as características estruturais de cada imóvel
+              Na Full Vidros, nossos técnicos mapeiam as características estruturais de cada imóvel
               no Tucuruvi. Realizamos medições precisas para assegurar prumo perfeito, vedação
               total com silicone antifungo de alta performance e deslizamento suave que elimina
               barulhos ou travamentos no dia a dia.
@@ -249,7 +249,7 @@ function Post() {
 
           <div className="mt-12 rounded-xl border border-border bg-card p-8 text-center">
             <p className="text-sm font-bold uppercase tracking-wider text-muted-foreground">
-              Fale agora com a Fast Vidro
+              Fale agora com a Full Vidros
             </p>
             <h3 className="mt-2 text-2xl sm:text-3xl font-black">
               Orçamento de Box de Banheiro no Tucuruvi

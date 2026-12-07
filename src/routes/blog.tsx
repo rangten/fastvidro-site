@@ -33,9 +33,9 @@ import { waLink } from "@/lib/site";
 export const Route = createFileRoute("/blog")({
   head: () => ({
     meta: [
-      { title: "Blog Fast Vidro — Dicas, Vidros e Reformas em São Paulo" },
+      { title: "Blog Full Vidros — Dicas, Vidros e Reformas em São Paulo" },
       { name: "description", content: "Guias e artigos sobre box de banheiro, espelhos LED, vidros temperados e tendências de reformas em São Paulo." },
-      { property: "og:title", content: "Blog Fast Vidro — Vidros, Box e Espelhos em SP" },
+      { property: "og:title", content: "Blog Full Vidros — Vidros, Box e Espelhos em SP" },
       { property: "og:description", content: "Conteúdo prático sobre vidros, segurança e decoração para sua casa em São Paulo." },
     ],
   }),
@@ -77,7 +77,7 @@ const posts: Array<{
     title:
       "Guia de Dúvidas Frequentes (FAQ): Tudo o que Você Precisa Saber antes de Comprar Seu Box de Vidro",
     excerpt:
-      "As 14 principais dúvidas sobre box de banheiro respondidas por especialistas da Fast Vidro: Box Flex, segurança, película Secure Box, preços e atendimento em São Paulo.",
+      "As 14 principais dúvidas sobre box de banheiro respondidas por especialistas da Full Vidros: Box Flex, segurança, película Secure Box, preços e atendimento em São Paulo.",
     to: "/blog/faq-box-banheiro",
   },
   {
@@ -97,7 +97,7 @@ const posts: Array<{
     title:
       "Como Medir Seu Box de Forma Correta antes de Pedir um Orçamento: O Guia Técnico Passo a Passo",
     excerpt:
-      "Aprenda a medir o vão do box de banheiro com a regra dos 3 pontos, defina a altura ideal e use nossa tabela de modelos por largura para pedir um orçamento preciso na Fast Vidro.",
+      "Aprenda a medir o vão do box de banheiro com a regra dos 3 pontos, defina a altura ideal e use nossa tabela de modelos por largura para pedir um orçamento preciso na Full Vidros.",
     to: "/blog/como-medir-box-banheiro",
   },
   {
@@ -107,7 +107,7 @@ const posts: Array<{
     title:
       "Alerta de Segurança: Box Travando ou Emperrado? Pare de Usar Agora e Chame a Assistência!",
     excerpt:
-      "Box de banheiro travando ou emperrado é risco de acidente. Saiba os sinais de alerta, por que ocorre e como a manutenção preventiva da Fast Vidro protege sua família em São Paulo.",
+      "Box de banheiro travando ou emperrado é risco de acidente. Saiba os sinais de alerta, por que ocorre e como a manutenção preventiva da Full Vidros protege sua família em São Paulo.",
     to: "/blog/alerta-seguranca-box-travando",
   },
   {
@@ -127,7 +127,7 @@ const posts: Array<{
     title:
       "Box Elegance (Roldanas Aparentes): O Guia Definitivo do Box de Alto Padrão para Seu Banheiro",
     excerpt:
-      "Conheça o Box Elegance com Roldanas Aparentes da Fast Vidro: design premium, deslize suave, metais nobres e vidro temperado 8mm/10mm. Veja cores, segurança com Película Secure Box e atendimento em São Paulo.",
+      "Conheça o Box Elegance com Roldanas Aparentes da Full Vidros: design premium, deslize suave, metais nobres e vidro temperado 8mm/10mm. Veja cores, segurança com Película Secure Box e atendimento em São Paulo.",
     to: "/blog/box-elegance-roldanas-aparentes",
   },
   {
@@ -137,7 +137,7 @@ const posts: Array<{
     title:
       "Box de Canto (Em L / Angular): A Solução Inteligente para Otimizar Banheiros Quadrados e Quinas",
     excerpt:
-      "Conheça o Box de Canto da Fast Vidro: a solução ideal para banheiros quadrados e quinas. Veja vantagens, cores, segurança com Película Secure Box e atendimento em toda São Paulo.",
+      "Conheça o Box de Canto da Full Vidros: a solução ideal para banheiros quadrados e quinas. Veja vantagens, cores, segurança com Película Secure Box e atendimento em toda São Paulo.",
     to: "/blog/box-de-canto",
   },
   {
@@ -187,7 +187,7 @@ const posts: Array<{
     title:
       "Manutenção do Box de Banheiro: Você Sabia que Ela é Obrigatória uma Vez por Ano?",
     excerpt:
-      "Descubra por que a revisão anual do box de vidro temperado é obrigatória pela NBR 14207 da ABNT e como a Fast Vidro realiza a manutenção preventiva em São Paulo.",
+      "Descubra por que a revisão anual do box de vidro temperado é obrigatória pela NBR 14207 da ABNT e como a Full Vidros realiza a manutenção preventiva em São Paulo.",
     to: "/blog/manutencao-box-banheiro",
   },
   {
@@ -267,7 +267,7 @@ const posts: Array<{
     title:
       "Box de Banheiro em Vidro em Santana: Segurança e Elegância para Seu Projeto | Vidraçaria Santana",
     excerpt:
-      "Box de banheiro em vidro temperado em Santana com a Fast Vidro: modelos sob medida, vidros Cebrace/Guardian e película Secure Box. Vidraçaria Santana desde 1995.",
+      "Box de banheiro em vidro temperado em Santana com a Full Vidros: modelos sob medida, vidros Cebrace/Guardian e película Secure Box. Vidraçaria Santana desde 1995.",
     to: "/blog/box-banheiro-vidro-santana",
   },
   {
@@ -277,7 +277,7 @@ const posts: Array<{
     title:
       "O que é Secure Box? Conheça a Película de Proteção para Box de Vidro Temperado que Protege sua Família",
     excerpt:
-      "Entenda como a tecnologia Secure Box, a película de segurança da Fast Vidro, mantém os fragmentos de vidro presos em caso de quebra — protegendo crianças, idosos e toda a família.",
+      "Entenda como a tecnologia Secure Box, a película de segurança da Full Vidros, mantém os fragmentos de vidro presos em caso de quebra — protegendo crianças, idosos e toda a família.",
     to: "/blog/secure-box-pelicula-protecao",
   },
   {
@@ -286,7 +286,7 @@ const posts: Array<{
     img: espelhosLedImg,
     title: "Espelho com LED Sob Medida: Como Escolher a Iluminação Perfeita para seu Banheiro",
     excerpt:
-      "Descubra como escolher a iluminação ideal para o seu espelho com LED sob medida. Luz quente, neutra ou fria? Frontal ou retroiluminado? Veja o guia completo da Fast Vidro em São Paulo.",
+      "Descubra como escolher a iluminação ideal para o seu espelho com LED sob medida. Luz quente, neutra ou fria? Frontal ou retroiluminado? Veja o guia completo da Full Vidros em São Paulo.",
     to: "/blog/espelhos-led-sob-medida",
   },
   {
@@ -294,9 +294,9 @@ const posts: Array<{
     date: "Jun 2026",
     img: quemSomosImg,
     title:
-      "Fast Vidro: Mais de 30 Anos de História, Inovação e Soluções em Vidros e Box de Banheiro em São Paulo",
+      "Full Vidros: Mais de 30 Anos de História, Inovação e Soluções em Vidros e Box de Banheiro em São Paulo",
     excerpt:
-      "Conheça a trajetória da Fast Vidro desde 1995, nossos valores, a linha completa de produtos (Secure Box, Flex, Elegance, espelhos, portas) e as regiões de São Paulo onde atendemos com agilidade.",
+      "Conheça a trajetória da Full Vidros desde 1995, nossos valores, a linha completa de produtos (Secure Box, Flex, Elegance, espelhos, portas) e as regiões de São Paulo onde atendemos com agilidade.",
     to: "/blog/fast-vidro-historia",
   },
 ];
@@ -317,7 +317,7 @@ function Blog() {
             <span className="speed-line text-xs font-bold uppercase tracking-[0.3em] text-foreground/60">
               Últimas publicações
             </span>
-            <h2 className="mt-3 text-4xl font-black">Feed Fast Vidro</h2>
+            <h2 className="mt-3 text-4xl font-black">Feed Full Vidros</h2>
           </div>
           <p className="max-w-md text-sm text-muted-foreground">
             Guias práticos para quem quer reformar com vidro temperado em São Paulo sem dor de cabeça.

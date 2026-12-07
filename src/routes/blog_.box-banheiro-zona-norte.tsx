@@ -37,8 +37,8 @@ export const Route = createFileRoute("/blog_/box-banheiro-zona-norte")({
           description: DESC,
           image: cover,
           datePublished: "2026-06-08",
-          author: { "@type": "Organization", name: "Fast Vidro" },
-          publisher: { "@type": "Organization", name: "Fast Vidro" },
+          author: { "@type": "Organization", name: "Full Vidros" },
+          publisher: { "@type": "Organization", name: "Full Vidros" },
           mainEntityOfPage:
             "https://glass-swift-site.lovable.app/blog/box-banheiro-zona-norte",
         }),
@@ -80,7 +80,7 @@ function Post() {
           <figure className="overflow-hidden rounded-xl ring-1 ring-border shadow-ink">
             <img width={1200} height={800}
               src={cover}
-              alt="Box de banheiro na Zona Norte de SP com película Secure Box — Fast Vidro"
+              alt="Box de banheiro na Zona Norte de SP com película Secure Box — Full Vidros"
               className="w-full h-auto object-cover"
 loading="eager" fetchPriority="high" decoding="async"
 />
@@ -102,7 +102,7 @@ loading="eager" fetchPriority="high" decoding="async"
               funcional para se tornar um espaço de relaxamento e valorização do imóvel.
             </p>
             <p>
-              Na Fast Vidro, com nossa sólida tradição de mercado iniciada em 1995, estruturamos
+              Na Full Vidros, com nossa sólida tradição de mercado iniciada em 1995, estruturamos
               uma operação logística e técnica focada em atender toda a Zona Norte de SP com
               agilidade e precisão milimétrica. Neste guia, vamos mostrar o que você deve levar em
               conta ao escolher seu box de vidro temperado e como transformar seu ambiente com
@@ -120,7 +120,7 @@ loading="eager" fetchPriority="high" decoding="async"
               instalação.
             </p>
             <p>
-              A Fast Vidro garante um atendimento ágil porque possui mapeamento completo dos
+              A Full Vidros garante um atendimento ágil porque possui mapeamento completo dos
               bairros da ZN, atendendo com frota própria e técnicos experientes regiões como:
             </p>
             <ul className="list-disc pl-6 space-y-1">
@@ -198,7 +198,7 @@ loading="eager" fetchPriority="high" decoding="async"
             <p>
               Porém, qualquer vidro temperado está sujeito a quebras por impactos fortes nas bordas
               ou desgaste natural dos componentes ao longo dos anos. Pensando na total
-              tranquilidade de lares com crianças, idosos e animais de estimação, a Fast Vidro
+              tranquilidade de lares com crianças, idosos e animais de estimação, a Full Vidros
               oferece a tecnologia exclusiva <strong>SECURE BOX</strong>.
             </p>
             <p>
@@ -224,7 +224,7 @@ loading="eager" fetchPriority="high" decoding="async"
             <p>
               Além de oferecer as melhores matérias-primas do mercado e instalação técnica
               especializada com vedação de silicone antifungo, nós facilitamos o investimento no
-              seu lar. Na Fast Vidro, você encontra opções modernas de box de vidro incolor 8mm
+              seu lar. Na Full Vidros, você encontra opções modernas de box de vidro incolor 8mm
               temperado com preços especiais a partir de <strong>12x de R$ 89,99 instalado</strong>!
               Não ponha em risco a segurança da sua casa contratando curiosos ou empresas sem
               histórico. Unimos mais de 30 anos de experiência com o melhor preço e prazo de
@@ -236,7 +236,7 @@ loading="eager" fetchPriority="high" decoding="async"
             </h2>
             <p>
               Chega de procurar! A melhor solução para o seu projeto de vidros e boxes está aqui na
-              Fast Vidro. Nossa equipe está de prontidão para analisar as medidas do seu banheiro,
+              Full Vidros. Nossa equipe está de prontidão para analisar as medidas do seu banheiro,
               tirar dúvidas sobre acabamentos e enviar uma proposta comercial imbatível.
             </p>
             <p>

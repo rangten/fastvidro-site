@@ -9,7 +9,7 @@ export const Route = createFileRoute("/blog_/box-tradicional-vs-flex")({
     meta: [
       {
         title:
-          "Box Tradicional de Correr vs. Box Flex (Sanfonado) | Fast Vidro",
+          "Box Tradicional de Correr vs. Box Flex (Sanfonado) | Full Vidros",
       },
       {
         name: "description",
@@ -24,7 +24,7 @@ export const Route = createFileRoute("/blog_/box-tradicional-vs-flex")({
       {
         property: "og:description",
         content:
-          "Guia definitivo entre Box de Correr e Box Flex Sanfonado: vão livre, mecânica, estética, cores e segurança com a Película Secure Box da Fast Vidro.",
+          "Guia definitivo entre Box de Correr e Box Flex Sanfonado: vão livre, mecânica, estética, cores e segurança com a Película Secure Box da Full Vidros.",
       },
       { property: "og:image", content: cover },
       { property: "og:type", content: "article" },
@@ -54,7 +54,7 @@ function Post() {
             <div className="mt-6 overflow-hidden rounded-xl">
               <img width={1200} height={800}
                 src={cover}
-                alt="Box Tradicional de Correr vs. Box Flex (Sanfonado) — Fast Vidro"
+                alt="Box Tradicional de Correr vs. Box Flex (Sanfonado) — Full Vidros"
                 className="block w-full h-auto"
                 loading="eager"
               />
@@ -88,7 +88,7 @@ function Post() {
             <p>
               Quando o assunto é a área do banho, a escolha da abertura da
               porta do vidro temperado é o fator que dita se o seu ambiente
-              será prático ou apertado. Na Fast Vidro, recebemos diariamente
+              será prático ou apertado. Na Full Vidros, recebemos diariamente
               clientes com uma dúvida muito comum: devo escolher o clássico{" "}
               <strong>Box Tradicional de Correr</strong> ou apostar na inovação
               do <strong>Box Flex</strong> (também conhecido como Box Sanfonado
@@ -132,7 +132,7 @@ function Post() {
               <li>
                 <strong>Excelente Custo-Benefício:</strong> Devido à alta
                 escala de produção industrial das ferragens desse modelo, o
-                valor final direto de fábrica na Fast Vidro é extremamente
+                valor final direto de fábrica na Full Vidros é extremamente
                 competitivo.
               </li>
             </ul>
@@ -293,7 +293,7 @@ function Post() {
             </h2>
             <p>
               A harmonia visual do seu banheiro depende da escolha correta das
-              cores dos acabamentos e do tipo de vidro. Na Fast Vidro,
+              cores dos acabamentos e do tipo de vidro. Na Full Vidros,
               customizamos o seu Box Flex ou de Correr para que converse
               perfeitamente com o revestimento, nichos e louças do seu ambiente.
             </p>
@@ -369,7 +369,7 @@ function Post() {
               de cotovelo, escorregões ou fechamentos bruscos por crianças.
             </p>
             <p>
-              Por isso, na Fast Vidro, não abrimos mão da segurança técnica.
+              Por isso, na Full Vidros, não abrimos mão da segurança técnica.
               Independentemente de escolher o sistema de correr ou o sistema
               articulado flex, recomendamos fortemente a aplicação da{" "}
               <strong>Película Secure Box</strong>.
@@ -416,7 +416,7 @@ function Post() {
               A precisão na instalação de um box — principalmente o Box Flex,
               que exige furação e regulagem milimétrica das dobradiças para
               não travar — demanda mão de obra própria e altamente treinada. A
-              Fast Vidro atende com rapidez, frota equipada e garantia técnica
+              Full Vidros atende com rapidez, frota equipada e garantia técnica
               estendida nas principais regiões da capital de São Paulo e
               cidades vizinhas:
             </p>

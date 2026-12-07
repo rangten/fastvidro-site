@@ -9,18 +9,18 @@ export const Route = createFileRoute("/blog_/fast-vidro-historia")({
     meta: [
       {
         title:
-          "Fast Vidro: 30+ Anos em Vidros e Box de Banheiro em São Paulo",
+          "Full Vidros: 30+ Anos em Vidros e Box de Banheiro em São Paulo",
       },
       {
         name: "description",
         content:
-          "Conheça a história da Fast Vidro: mais de 30 anos no ramo do vidro em São Paulo, com box de banheiro, espelhos, portas e projetos sob medida.",
+          "Conheça a história da Full Vidros: mais de 30 anos no ramo do vidro em São Paulo, com box de banheiro, espelhos, portas e projetos sob medida.",
       },
-      { property: "og:title", content: "Fast Vidro: 30+ Anos de História em Vidros e Box em SP" },
+      { property: "og:title", content: "Full Vidros: 30+ Anos de História em Vidros e Box em SP" },
       {
         property: "og:description",
         content:
-          "Trajetória, valores e linha completa de produtos da Fast Vidro: box Secure, Flex, Elegance, espelhos, portas e mais.",
+          "Trajetória, valores e linha completa de produtos da Full Vidros: box Secure, Flex, Elegance, espelhos, portas e mais.",
       },
       { property: "og:image", content: cover },
       { property: "og:type", content: "article" },
@@ -50,7 +50,7 @@ function Post() {
             <div className="mt-6 overflow-hidden rounded-xl">
               <img width={1200} height={800}
                 src={cover}
-                alt="Fast Vidro — Quem Somos: mais de 30 anos em soluções em vidro"
+                alt="Full Vidros — Quem Somos: mais de 30 anos em soluções em vidro"
                 className="block w-full h-auto"
                 loading="eager"
               />
@@ -68,16 +68,16 @@ function Post() {
           </div>
 
           <h1 className="text-3xl sm:text-4xl lg:text-5xl font-black leading-[1.05] tracking-tight">
-            Fast Vidro: Mais de 30 Anos de História, Inovação e Soluções em
+            Full Vidros: Mais de 30 Anos de História, Inovação e Soluções em
             Vidros e Box de Banheiro em São Paulo
           </h1>
 
           <div className="prose-content mt-8 space-y-6 text-[17px] leading-relaxed text-foreground/90">
             <p>
-              A história da Fast Vidro não é apenas sobre vender vidros; é sobre
+              A história da Full Vidros não é apenas sobre vender vidros; é sobre
               transformar ambientes e realizar sonhos com segurança e elegância.
               Com uma trajetória sólida e de muita dedicação, o proprietário da
-              Fast Vidro atua no ramo do vidro desde <strong>1995</strong>. São
+              Full Vidros atua no ramo do vidro desde <strong>1995</strong>. São
               mais de três décadas de experiência prática, acompanhando a
               evolução do mercado e trazendo o que há de mais moderno para cada
               projeto.
@@ -95,7 +95,7 @@ function Post() {
               Conheça Nossa Linha Completa de Produtos de Alta Qualidade
             </h2>
             <p>
-              Se você procura por durabilidade e sofisticação, a Fast Vidro é a
+              Se você procura por durabilidade e sofisticação, a Full Vidros é a
               sua melhor escolha. Especialistas no segmento, oferecemos uma
               linha completa de soluções para o seu lar ou empresa, com destaque
               para a nossa especialidade: o <strong>box de banheiro</strong>.
@@ -145,7 +145,7 @@ function Post() {
               <strong>Zona Norte de São Paulo</strong>. Se você está buscando
               instalação de box de vidro em Santana, Tucuruvi, Vila Maria, Casa
               Verde, Mandaqui, Freguesia do Ó, Tremembé, Cachoeirinha, Limão ou
-              Jaçanã, a Fast Vidro garante uma visita técnica rápida e uma
+              Jaçanã, a Full Vidros garante uma visita técnica rápida e uma
               entrega eficiente.
             </p>
             <p>
@@ -174,10 +174,10 @@ function Post() {
             </ul>
 
             <h2 className="text-2xl sm:text-3xl font-black pt-6">
-              Por que Escolher a Fast Vidro?
+              Por que Escolher a Full Vidros?
             </h2>
             <p>
-              Quando você escolhe a Fast Vidro, você contrata a experiência de
+              Quando você escolhe a Full Vidros, você contrata a experiência de
               quem entende do assunto desde <strong>1995</strong>. Unimos o
               conhecimento técnico tradicional com as soluções mais modernas do
               mercado arquitetônico atual.
@@ -186,14 +186,14 @@ function Post() {
               Precisa de um projeto exclusivo para o seu banheiro ou quer
               renovar os vidros da sua casa com quem entende de verdade? Entre
               em contato conosco hoje mesmo, solicite um orçamento personalizado
-              e descubra a solução ideal que a Fast Vidro preparou para você!
+              e descubra a solução ideal que a Full Vidros preparou para você!
             </p>
           </div>
 
           {/* WhatsApp CTA */}
           <div className="mt-12 rounded-xl border border-border bg-card p-8 text-center">
             <p className="text-sm font-bold uppercase tracking-wider text-muted-foreground">
-              Fale agora com a Fast Vidro
+              Fale agora com a Full Vidros
             </p>
             <h3 className="mt-2 text-2xl sm:text-3xl font-black">
               Peça seu orçamento personalizado no WhatsApp

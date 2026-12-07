@@ -6,7 +6,7 @@ import { WHATSAPP_NUMBER } from "@/lib/site";
 import secureBoxLogo from "@/assets/secure-box-logo.webp";
 import secureBoxPelicula from "@/assets/secure-box-pelicula.webp";
 
-const META_TITLE = "Secure Box em SP | Box com Película Antiestilhaço - Fast Vidro";
+const META_TITLE = "Secure Box em SP | Box com Película Antiestilhaço - Full Vidros";
 const META_DESC =
   "Conheça o Secure Box na Zona Norte de SP. O box de banheiro com película de segurança que retém os estilhaços em caso de quebra. Proteja sua família e peça orçamento!";
 
@@ -19,7 +19,7 @@ const beneficios = [
   "Proteção extra para famílias com crianças, idosos e pets",
   "Acabamento idêntico ao box convencional, sem alterar a estética",
   "Resistência adicional contra riscos do dia a dia",
-  "Garantia estendida exclusiva Fast Vidro",
+  "Garantia estendida exclusiva Full Vidros",
 ];
 
 export const Route = createFileRoute("/box-de-banheiro/secure-box")({
@@ -104,7 +104,7 @@ loading="lazy" decoding="async"
         <article className="prose-fast">
           <p className="text-base leading-relaxed text-foreground/90">
             Se a sua prioridade absoluta é a proteção da sua família dentro do banheiro, a
-            Fast Vidro apresenta a solução definitiva em engenharia de prevenção. Somos a sua
+            Full Vidros apresenta a solução definitiva em engenharia de prevenção. Somos a sua
             grande referência em <strong>box de vidro</strong> e especialista em projetos de{" "}
             <strong>box de banheiro na Zona Norte de São Paulo</strong> e demais regiões da
             capital. O <strong>Secure Box</strong> foi desenvolvido exclusivamente para quem
@@ -141,7 +141,7 @@ loading="lazy" decoding="async"
             Alta Resistência Mecânica e Acabamento de Alto Padrão
           </h2>
           <p className="mt-4 text-base leading-relaxed text-foreground/90">
-            Na Fast Vidro, não comprometemos o cuidado e a qualidade. O Secure Box é produzido
+            Na Full Vidros, não comprometemos o cuidado e a qualidade. O Secure Box é produzido
             rigorosamente sob medida com painéis de vidro temperado de 8mm de espessura
             certificado, que já possui uma resistência até 5 vezes maior que o vidro comum.
             Com a adição da película antiestilhaço integrada, o box ganha uma camada extra de
@@ -168,7 +168,7 @@ loading="lazy" decoding="async"
               Santana, Tucuruvi, Parada Inglesa, Jardim São Paulo, Vila Maria, Vila Guilherme,
               Casa Verde, Mandaqui e Tremembé
             </strong>{" "}
-            — a Fast Vidro orgulha-se de levar esse mesmo padrão de excelência para todas as
+            — a Full Vidros orgulha-se de levar esse mesmo padrão de excelência para todas as
             regiões de SP.
           </p>
           <p className="mt-5 text-base leading-relaxed text-foreground/90">
@@ -214,7 +214,7 @@ loading="lazy" decoding="async"
 
         <div className="mt-12 flex items-center justify-center gap-3 text-xs uppercase tracking-wider text-muted-foreground">
           <Shield className="h-4 w-4 text-primary" />
-          Disponível para todos os modelos de box da Fast Vidro
+          Disponível para todos os modelos de box da Full Vidros
         </div>
       </section>
 

@@ -21,21 +21,21 @@ const H1_VARIACOES = [
   (b: string) => `Box Seguro em ${b} | Película de Segurança para Box`,
   (b: string) => `Como Deixar meu Box Seguro no ${b}? Película Anti Estilhaço`,
   (b: string) => `Película Segurança Box no ${b} | Proteção Antiestilhaço e Instalação Rápida`,
-  (b: string) => `Película de Segurança para Box de Banheiro em ${b} | Fast Vidros`,
+  (b: string) => `Película de Segurança para Box de Banheiro em ${b} | Full Vidros`,
   (b: string) => `Secure Box no ${b} | Instalação de Película Anti Estilhaço para Box Seguro`,
 ];
 
 const INTRO_VARIACOES = [
   (b: string) =>
-    `Se você quer saber como deixar meu box seguro para proteger sua família contra acidentes domésticos, a Fast Vidros traz a solução ideal para o ${b}. O Secure Box consiste na aplicação de uma película de segurança para box de alta resistência. Caso ocorra a quebra do vidro temperado, a película anti estilhaço retém todos os fragmentos grudados na estrutura, eliminando o risco de cortes graves e garantindo total tranquilidade no banho.`,
+    `Se você quer saber como deixar meu box seguro para proteger sua família contra acidentes domésticos, a Full Vidros traz a solução ideal para o ${b}. O Secure Box consiste na aplicação de uma película de segurança para box de alta resistência. Caso ocorra a quebra do vidro temperado, a película anti estilhaço retém todos os fragmentos grudados na estrutura, eliminando o risco de cortes graves e garantindo total tranquilidade no banho.`,
   (b: string) =>
     `A segurança dentro do banheiro é uma prioridade absoluta, e a melhor forma de ter um box seguro no ${b} é com o nosso sistema de proteção ativa. Instalamos a película segurança box diretamente nos vidros temperados na sua residência. Essa película de segurança para box atua como um escudo invisível de alta performance mecânica, impedindo que os estilhaços se espalhem pelo chão caso o vidro venha a sofrer algum impacto.`,
   (b: string) =>
-    `Procurando por película anti estilhaço para garantir um box seguro na sua casa ou apartamento no ${b}? A Fast Vidros realiza a aplicação especializada com corte preciso e película homologada de alta resistência. Descubra como deixar meu box seguro de verdade com nossa película segurança box, que oferece uma camada extra de proteção mecânica sem alterar a estética e a transparência original do seu vidro.`,
+    `Procurando por película anti estilhaço para garantir um box seguro na sua casa ou apartamento no ${b}? A Full Vidros realiza a aplicação especializada com corte preciso e película homologada de alta resistência. Descubra como deixar meu box seguro de verdade com nossa película segurança box, que oferece uma camada extra de proteção mecânica sem alterar a estética e a transparência original do seu vidro.`,
   (b: string) =>
-    `Evite acidentes graves no banheiro aplicando a película de segurança para box da Fast Vidros no ${b}. Esse sistema inovador de película segurança box é essencial para lares com crianças, idosos ou pets. Em caso de quebra por impacto ou choque térmico, a tecnologia da nossa película anti estilhaço mantém toda a estrutura firme e intacta até que a manutenção ou substituição do vidro seja feita com total segurança.`,
+    `Evite acidentes graves no banheiro aplicando a película de segurança para box da Full Vidros no ${b}. Esse sistema inovador de película segurança box é essencial para lares com crianças, idosos ou pets. Em caso de quebra por impacto ou choque térmico, a tecnologia da nossa película anti estilhaço mantém toda a estrutura firme e intacta até que a manutenção ou substituição do vidro seja feita com total segurança.`,
   (b: string) =>
-    `Muitas pessoas pesquisam sobre como deixar meu box seguro após ouvirem relatos de vidros de banheiro que estouram espontaneamente. No ${b}, a Fast Vidros resolve essa preocupação com a aplicação rápida de película anti estilhaço de padrão profissional. Tenha um box seguro de verdade aplicando a película segurança box com nossa equipe técnica qualificada, garantindo excelente durabilidade, fácil limpeza e proteção máxima para quem você mais ama.`,
+    `Muitas pessoas pesquisam sobre como deixar meu box seguro após ouvirem relatos de vidros de banheiro que estouram espontaneamente. No ${b}, a Full Vidros resolve essa preocupação com a aplicação rápida de película anti estilhaço de padrão profissional. Tenha um box seguro de verdade aplicando a película segurança box com nossa equipe técnica qualificada, garantindo excelente durabilidade, fácil limpeza e proteção máxima para quem você mais ama.`,
 ];
 
 const MODELOS_DESTAQUE = [
@@ -67,7 +67,7 @@ const MODELOS_DESTAQUE = [
   {
     nome: (b: string) => `Ver Todos os Modelos em ${b}`,
     to: "/box-de-banheiro" as const,
-    desc: "Explore o catálogo completo Fast Vidro e escolha o modelo ideal para receber a proteção Secure Box.",
+    desc: "Explore o catálogo completo Full Vidros e escolha o modelo ideal para receber a proteção Secure Box.",
   },
 ] as const;
 
@@ -96,11 +96,11 @@ export const Route = createFileRoute("/secure-box/$bairro")({
     return { nome: bairro.nome, zona: bairro.zona };
   },
   head: ({ loaderData, params }) => {
-    if (!loaderData) return { meta: [{ title: "Secure Box — Fast Vidro" }] };
+    if (!loaderData) return { meta: [{ title: "Secure Box — Full Vidros" }] };
     const { nome } = loaderData;
     const seed = hashSlug(params.bairro);
-    const title = H1_VARIACOES[seed % H1_VARIACOES.length](nome) + " — Fast Vidro";
-    const desc = `Aplicação de película de segurança antiestilhaço para box de banheiro no ${nome}. Proteja sua família com o sistema Secure Box da Fast Vidro.`;
+    const title = H1_VARIACOES[seed % H1_VARIACOES.length](nome) + " — Full Vidros";
+    const desc = `Aplicação de película de segurança antiestilhaço para box de banheiro no ${nome}. Proteja sua família com o sistema Secure Box da Full Vidros.`;
     return {
       meta: [
         { title },
@@ -149,7 +149,7 @@ function SecureBoxBairroPage() {
             {h1}
           </h1>
           <p className="mt-5 max-w-2xl text-base text-ink-foreground/80">
-            Película de segurança antiestilhaço aplicada por equipe técnica Fast Vidros em {nome}.
+            Película de segurança antiestilhaço aplicada por equipe técnica Full Vidros em {nome}.
           </p>
           <a
             href={waUrl}
@@ -171,7 +171,7 @@ function SecureBoxBairroPage() {
           Aplicações Secure Box em {nome}
         </h2>
         <p className="mt-2 text-sm text-muted-foreground max-w-2xl">
-          Exemplos reais de instalação da película antiestilhaço pela equipe Fast Vidros na {zona.label}.
+          Exemplos reais de instalação da película antiestilhaço pela equipe Full Vidros na {zona.label}.
         </p>
         <ul className="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
           {galeria.map((g, i) => (
@@ -179,7 +179,7 @@ function SecureBoxBairroPage() {
               <div className="aspect-[4/5] overflow-hidden bg-black/5">
                 <img width={1200} height={800}
                   src={g.src}
-                  alt={`${g.modelo} aplicado em ${nome} — Fast Vidros`}
+                  alt={`${g.modelo} aplicado em ${nome} — Full Vidros`}
                   loading="lazy"
                   decoding="async"
                   className="h-full w-full object-cover group-hover:scale-[1.03] transition"
@@ -187,7 +187,7 @@ function SecureBoxBairroPage() {
               </div>
               <div className="p-4">
                 <p className="text-[10px] font-bold uppercase tracking-[0.2em] text-primary">
-                  Secure Box Fast Vidros
+                  Secure Box Full Vidros
                 </p>
                 <p className="mt-1 text-sm font-black leading-tight">
                   {g.modelo} • {nome}
