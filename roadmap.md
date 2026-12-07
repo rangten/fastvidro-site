@@ -25,3 +25,4 @@
 - [x] Lote 2: Box de Banheiro, zonas, Portas, Espelhos, Projetos + meta tags globais Full Vidros (sem "agilidade" como slogan).
 - [x] Lote 3: bairros de Espelhos, Portas e Projetos + mensagens de WhatsApp Full Vidros + card "Prazo combinado".
 - [x] Lote 4: bairros Secure Box, página Secure Box e blog (texto + logo oficial nas capas).
+- [x] Faixa fina no topo da home e título "Agora somos Full Vidros" na seção Sobre, sem citar a marca antiga.
