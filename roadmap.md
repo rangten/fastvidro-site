@@ -26,3 +26,4 @@
 - [x] Lote 3: bairros de Espelhos, Portas e Projetos + mensagens de WhatsApp Full Vidros + card "Prazo combinado".
 - [x] Lote 4: bairros Secure Box, página Secure Box e blog (texto + logo oficial nas capas).
 - [x] Faixa fina no topo da home e título "Agora somos Full Vidros" na seção Sobre, sem citar a marca antiga.
+- [x] Substituir a logo antiga pela oficial nas capas Tradicional, Flex, Piso ao Teto, Transfer, Nobre e Elegance, revisando todas as demais capas.
