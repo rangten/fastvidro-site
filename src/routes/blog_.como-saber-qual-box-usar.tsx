@@ -6,6 +6,8 @@ import heroImg from "@/assets/product-projetos.webp";
 import { waLink, WA_MESSAGES } from "@/lib/site";
 import { Phone, ShieldCheck, Palette, Box, ChevronRight } from "lucide-react";
 
+const coverUrl = "https://glass-swift-site.lovable.app/assets/blog-qual-box-usar-cover-B36PX4tl.webp";
+
 export const Route = createFileRoute("/blog_/como-saber-qual-box-usar")({
   head: () => ({
     meta: [
@@ -14,7 +16,8 @@ export const Route = createFileRoute("/blog_/como-saber-qual-box-usar")({
       { property: "og:title", content: "Como Saber Qual Box Usar? Guia Definitivo para Escolher o Box de Vidro Perfeito — Full Vidros" },
       { property: "og:description", content: "Aprenda a escolher o box de banheiro ideal: análise de vão, layout, altura e segurança. Guia completo da Full Vidros com tabela de decisão rápida." },
       { property: "og:type", content: "article" },
-      { property: "og:image", content: "https://glass-swift-site.lovable.app/src/assets/blog-qual-box-usar-cover.webp" },
+      { property: "og:image", content: coverUrl },
+      { name: "twitter:image", content: coverUrl },
       { name: "twitter:card", content: "summary_large_image" },
       { name: "article:published_time", content: "2026-07-06" },
       { name: "robots", content: "index, follow" },
@@ -30,7 +33,7 @@ export const Route = createFileRoute("/blog_/como-saber-qual-box-usar")({
           "@type": "Article",
           headline: "Como Saber Qual Box Usar? O Guia Definitivo para Escolher o Box de Vidro Perfeito para Seu Banheiro",
           description: "Aprenda a escolher o box de banheiro ideal: análise de vão, layout, altura e segurança. Guia completo da Full Vidros com tabela de decisão rápida.",
-          image: "https://glass-swift-site.lovable.app/src/assets/blog-qual-box-usar-cover.webp",
+          image: coverUrl,
           author: { "@type": "Organization", name: "Full Vidros" },
           publisher: {
             "@type": "Organization",

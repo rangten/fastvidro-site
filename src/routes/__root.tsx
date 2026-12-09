@@ -88,8 +88,6 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { name: "twitter:card", content: "summary_large_image" },
       { name: "twitter:title", content: "Full Vidros — Soluções em Vidros e Espelhos" },
       { name: "twitter:description", content: "Box de banheiro, portas de vidro, espelhos e espelhos LED. Projetos sob medida com tecnologia anti-estilhaço." },
-      { property: "og:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/926668dd-5c52-4794-a905-1b86b7465602/id-preview-b13171af--100b1016-c973-4192-9f56-d825a6b0ff30.lovable.app-1780839221439.png" },
-      { name: "twitter:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/926668dd-5c52-4794-a905-1b86b7465602/id-preview-b13171af--100b1016-c973-4192-9f56-d825a6b0ff30.lovable.app-1780839221439.png" },
     ],
     links: [
       { rel: "stylesheet", href: appCss },

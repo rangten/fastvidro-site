@@ -6,7 +6,7 @@ import espelhosImgAsset from "@/assets/card-espelhos.webp";
 import projetosImgAsset from "@/assets/card-projetos.webp";
 import secureBoxLogo from "@/assets/secure-box-logo.webp";
 import secureBoxHeroAsset from "@/assets/secure-box-hero.webp";
-import sobreFastVidroAsset from "@/assets/sobre-fast-vidro.webp";
+import sobreFullVidrosAsset from "@/assets/sobre-full-vidros.webp";
 const boxImg = boxImgAsset;
 const portasImg = portasImgAsset;
 const espelhosImg = espelhosImgAsset;
@@ -285,7 +285,7 @@ function Home() {
           </div>
           <div className="w-full">
             <img
-              src={sobreFastVidroAsset}
+              src={sobreFullVidrosAsset}
               alt="Box de vidro temperado instalado em São Paulo - Full Vidros"
               width={1200}
               height={800}

@@ -27,3 +27,9 @@
 - [x] Lote 4: bairros Secure Box, página Secure Box e blog (texto + logo oficial nas capas).
 - [x] Faixa fina no topo da home e título "Agora somos Full Vidros" na seção Sobre, sem citar a marca antiga.
 - [x] Substituir a logo antiga pela oficial nas capas Tradicional, Flex, Piso ao Teto, Transfer, Nobre e Elegance, revisando todas as demais capas.
+
+## Últimos ajustes solicitados
+- [x] Substituir a imagem padrão de compartilhamento sem alterar as capas dos artigos.
+- [x] Trocar somente a logo na imagem Porta Versatik dos bairros.
+- [x] Corrigir og:image e JSON-LD do artigo Como Saber Qual Box Usar.
+- [x] Renomear a imagem Sobre sem mudar seu conteúdo e validar as três páginas.
