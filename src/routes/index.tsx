@@ -14,7 +14,6 @@ const projetosImg = projetosImgAsset;
 import { SiteLayout } from "@/components/SiteLayout";
 import { HeroCarousel } from "@/components/HeroCarousel";
 import { RegioesAtendidasCard } from "@/components/RegioesAtendidasCard";
-import { BRAND_CHANGE_TEXT } from "@/lib/brand";
 import { waLink } from "@/lib/site";
 import heroArticuladoMobile from "@/assets/hero-box-articulado-mobile.webp";
 import heroArticuladoDesktop from "@/assets/hero-box-articulado-desktop.webp";
@@ -270,10 +269,6 @@ function Home() {
               passa por medição precisa, fabricação em vidro temperado certificado e instalação
               feita por equipe própria.
             </p>
-            <div className="mt-6 border-l-4 border-primary pl-5">
-              <h3 className="text-xl font-black text-primary">Agora somos Full Vidros</h3>
-              <p className="mt-2 text-sm leading-relaxed text-ink-foreground/80">{BRAND_CHANGE_TEXT}</p>
-            </div>
             <a
               href={waLink()}
               target="_blank"

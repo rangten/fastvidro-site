@@ -30,10 +30,6 @@ export function brandNameFor(pathname: string): string {
   return showNewBrand(pathname) ? NEW_BRAND_NAME : SITE.name;
 }
 
-// Aviso de mudança de marca exibido na seção Sobre da home.
-export const BRAND_CHANGE_TEXT =
-  "Agora somos Full Vidros — a mesma equipe, o mesmo atendimento e o mesmo WhatsApp de sempre.";
-
 // Conta oficial da nova marca: mostrada no rodapé somente nas páginas da Fase 1.
 export const NEW_BRAND_INSTAGRAM = {
   handle: "@full.vidros",
