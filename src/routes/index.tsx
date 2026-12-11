@@ -14,7 +14,7 @@ const projetosImg = projetosImgAsset;
 import { SiteLayout } from "@/components/SiteLayout";
 import { HeroCarousel } from "@/components/HeroCarousel";
 import { RegioesAtendidasCard } from "@/components/RegioesAtendidasCard";
-import { BRAND_CHANGE_TEXT } from "@/components/BrandChangeNotice";
+import { BRAND_CHANGE_TEXT } from "@/lib/brand";
 import { waLink } from "@/lib/site";
 import heroArticuladoMobile from "@/assets/hero-box-articulado-mobile.webp";
 import heroArticuladoDesktop from "@/assets/hero-box-articulado-desktop.webp";

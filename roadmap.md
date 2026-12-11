@@ -33,3 +33,4 @@
 - [x] Trocar somente a logo na imagem Porta Versatik dos bairros.
 - [x] Corrigir og:image e JSON-LD do artigo Como Saber Qual Box Usar.
 - [x] Renomear a imagem Sobre sem mudar seu conteúdo e validar as três páginas.
+- [x] Remover a faixa do topo "Agora somos Full Vidros" de todas as páginas, mantendo o aviso na seção Sobre.
