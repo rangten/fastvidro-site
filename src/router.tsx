@@ -24,7 +24,8 @@ export const getRouter = () => {
         const meta: NonNullable<AnyRouteMatch["meta"]> = head?.meta ?? [];
         const ogImage = meta.find((tag) => tag && "property" in tag && tag.property === "og:image");
         const twitterImage = meta.find((tag) => tag && "name" in tag && tag.name === "twitter:image");
-        const image = ogImage && "content" in ogImage && typeof ogImage.content === "string"
+        const keepArticleCover = context.match.pathname.startsWith("/blog/");
+        const image = keepArticleCover && ogImage && "content" in ogImage && typeof ogImage.content === "string"
           ? ogImage.content
           : DEFAULT_SOCIAL_IMAGE;
         const pathname = context.match.pathname === "/"
@@ -36,9 +37,17 @@ export const getRouter = () => {
         return {
           ...head,
           meta: [
-            ...meta.filter((tag) => !(tag && "property" in tag && tag.property === "og:url")),
-            ...(!ogImage ? [{ property: "og:image", content: image }] : []),
-            ...(!twitterImage ? [{ name: "twitter:image", content: image }] : []),
+            ...meta.filter((tag) => {
+              if (!tag) return true;
+              if ("property" in tag && tag.property === "og:url") return false;
+              if (keepArticleCover) return true;
+              return !(
+                ("property" in tag && tag.property === "og:image") ||
+                ("name" in tag && tag.name === "twitter:image")
+              );
+            }),
+            ...(!keepArticleCover || !ogImage ? [{ property: "og:image", content: image }] : []),
+            ...(!keepArticleCover || !twitterImage ? [{ name: "twitter:image", content: image }] : []),
             { property: "og:url", content: pageUrl },
           ],
           links: [...linksWithoutCanonical, { rel: "canonical", href: pageUrl }],

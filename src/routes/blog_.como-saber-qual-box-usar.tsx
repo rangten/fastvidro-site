@@ -6,7 +6,7 @@ import heroImg from "@/assets/product-projetos.webp";
 import { waLink, WA_MESSAGES } from "@/lib/site";
 import { Phone, ShieldCheck, Palette, Box, ChevronRight } from "lucide-react";
 
-const coverUrl = "https://glass-swift-site.lovable.app/assets/blog-qual-box-usar-cover-B36PX4tl.webp";
+const coverUrl = "https://www.fullvidros.com.br/assets/blog-qual-box-usar-cover-B36PX4tl.webp";
 
 export const Route = createFileRoute("/blog_/como-saber-qual-box-usar")({
   head: () => ({
