@@ -10,7 +10,7 @@ const lastmodOf = (...files: string[]) =>
 const routeFile = (path: string) =>
   path === "/" ? "routes/index.tsx" : `routes/${path.slice(1).replace(/\//g, ".")}.tsx`;
 
-const BASE_URL = "https://www.fastvidro.com.br";
+const BASE_URL = "https://www.fullvidros.com.br";
 
 // ============================================================
 // MODELOS POR CATEGORIA — slugs reais que possuem rota estática
@@ -75,7 +75,7 @@ const BLOG_POSTS = [
   "cor-box-incolor-fume-verde-bronze",
   "espelhos-led-sob-medida",
   "faq-box-banheiro",
-  "fast-vidro-historia",
+  "full-vidros-historia",
   "manutencao-box-banheiro",
   "secure-box-pelicula-protecao",
 ];

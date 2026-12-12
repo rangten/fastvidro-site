@@ -13,7 +13,7 @@ import boxAbrirImg from "@/assets/tradicional-abrir.webp";
 import boxArticuladoCard from "@/assets/box-articulado-card.webp";
 import box3PortasCard from "@/assets/box-3-portas-card.webp";
 
-const CANONICAL = "https://www.fastvidro.com.br/box-de-banheiro";
+const CANONICAL = "https://www.fullvidros.com.br/box-de-banheiro";
 const META_TITLE = "Box de Banheiro em SP: Elegance, Flex e Secure Box | Full Vidros";
 const META_DESC =
   "Instalação ágil de box de banheiro em vidro temperado na Zona Norte e SP. Conheça o Secure Box e modelos Elegance e Flex. Solicite orçamento via WhatsApp!";
@@ -106,7 +106,7 @@ export const Route = createFileRoute("/box-de-banheiro/")({
             "@type": "LocalBusiness",
             name: "Full Vidros",
             telephone: "+55 11 99023-8648",
-            url: "https://www.fastvidro.com.br",
+            url: "https://www.fullvidros.com.br",
           },
           areaServed: {
             "@type": "City",

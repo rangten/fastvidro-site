@@ -93,7 +93,7 @@ function BoxTransferPage() {
 
       {/* Conteúdo SEO */}
       <section className="mx-auto max-w-4xl px-4 pb-16 lg:px-8 lg:pb-20">
-        <article className="prose-fast">
+        <article className="prose-full">
           <p className="text-base leading-relaxed text-foreground/90">
             Se você tem um banheiro com o espaço do chuveiro muito estreito e acha que nenhum
             box vai funcionar bem, a <strong>Full Vidros</strong> traz a engenharia perfeita

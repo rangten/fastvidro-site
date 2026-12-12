@@ -93,7 +93,7 @@ function BoxElegancePage() {
 
       {/* Conteúdo SEO */}
       <section className="mx-auto max-w-4xl px-4 pb-16 lg:px-8 lg:pb-20">
-        <article className="prose-fast">
+        <article className="prose-full">
           <p className="text-base leading-relaxed text-foreground/90">
             Se você deseja transformar o seu banheiro com um design contemporâneo e de alto
             padrão, a <strong>Full Vidros</strong> traz o modelo ideal. Somos a sua grande

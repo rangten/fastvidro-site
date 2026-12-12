@@ -4,7 +4,7 @@ import { SiteLayout } from "@/components/SiteLayout";
 import { waLink } from "@/lib/site";
 import cover from "@/assets/blog-quem-somos-cover.webp";
 
-export const Route = createFileRoute("/blog_/fast-vidro-historia")({
+export const Route = createFileRoute("/blog_/full-vidros-historia")({
   head: () => ({
     meta: [
       {

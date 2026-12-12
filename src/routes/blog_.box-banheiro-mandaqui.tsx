@@ -86,7 +86,7 @@ loading="eager" fetchPriority="high" decoding="async"
 />
           </figure>
 
-          <div className="prose-fast mt-10 space-y-5 text-base leading-relaxed text-foreground/90">
+          <div className="prose-full mt-10 space-y-5 text-base leading-relaxed text-foreground/90">
             <p>
               Se você está construindo, reformando ou apenas renovando o design do seu lar na Zona
               Norte de São Paulo, o planejamento do banheiro é um dos pontos cruciais da obra. A

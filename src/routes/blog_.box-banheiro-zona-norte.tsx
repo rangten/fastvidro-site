@@ -86,7 +86,7 @@ loading="eager" fetchPriority="high" decoding="async"
 />
           </figure>
 
-          <div className="prose-fast mt-10 space-y-5 text-base leading-relaxed text-foreground/90">
+          <div className="prose-full mt-10 space-y-5 text-base leading-relaxed text-foreground/90">
             <p>
               Planejar ou reformar um imóvel na Zona Norte de São Paulo exige atenção a cada
               detalhe. Quando o assunto é a área do banho, a pergunta mais comum entre moradores e

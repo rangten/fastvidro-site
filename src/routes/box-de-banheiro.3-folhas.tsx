@@ -5,7 +5,7 @@ import gallery2 from "@/assets/box-3-folhas-galeria-2.webp";
 import gallery3 from "@/assets/box-3-folhas-galeria-3.webp";
 import gallery4 from "@/assets/box-3-folhas-galeria-4.webp";
 
-const CANONICAL = "https://www.fastvidro.com.br/box-de-banheiro/3-folhas";
+const CANONICAL = "https://www.fullvidros.com.br/box-de-banheiro/3-folhas";
 const META_TITLE = "Box 3 Folhas em SP | Duas Folhas Móveis e Vão Ampliado - Full Vidros";
 const META_DESC = "Box 3 Folhas sob medida em São Paulo, com duas folhas móveis e uma fixa. Mais abertura, deslize suave e vidro temperado. Solicite um orçamento.";
 

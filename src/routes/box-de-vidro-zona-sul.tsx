@@ -23,10 +23,10 @@ export const Route = createFileRoute("/box-de-vidro-zona-sul")({
       { property: "og:title", content: "Box de Vidro para Banheiro na Zona Sul SP | Full Vidros" },
       { property: "og:description", content: "Box de banheiro sob medida na Zona Sul de SP: modelos elegantes, alta vedação e instalação rápida." },
       { property: "og:type", content: "website" },
-      { property: "og:url", content: "https://www.fastvidro.com.br/box-de-vidro-zona-sul" },
+      { property: "og:url", content: "https://www.fullvidros.com.br/box-de-vidro-zona-sul" },
       { name: "twitter:card", content: "summary_large_image" },
     ],
-    links: [{ rel: "canonical", href: "https://www.fastvidro.com.br/box-de-vidro-zona-sul" }],
+    links: [{ rel: "canonical", href: "https://www.fullvidros.com.br/box-de-vidro-zona-sul" }],
     scripts: [{ type: "application/ld+json", children: JSON.stringify(faqJsonLd(FAQ)) }],
   }),
   component: () => (

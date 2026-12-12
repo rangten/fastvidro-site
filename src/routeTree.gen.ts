@@ -39,7 +39,7 @@ import { Route as BlogComoSaberQualBoxUsarRouteImport } from './routes/blog_.com
 import { Route as BlogCorBoxIncolorFumeVerdeBronzeRouteImport } from './routes/blog_.cor-box-incolor-fume-verde-bronze'
 import { Route as BlogEspelhosLedSobMedidaRouteImport } from './routes/blog_.espelhos-led-sob-medida'
 import { Route as BlogFaqBoxBanheiroRouteImport } from './routes/blog_.faq-box-banheiro'
-import { Route as BlogFastVidroHistoriaRouteImport } from './routes/blog_.fast-vidro-historia'
+import { Route as BlogFullVidrosHistoriaRouteImport } from './routes/blog_.full-vidros-historia'
 import { Route as BlogManutencaoBoxBanheiroRouteImport } from './routes/blog_.manutencao-box-banheiro'
 import { Route as BlogSecureBoxPeliculaProtecaoRouteImport } from './routes/blog_.secure-box-pelicula-protecao'
 import { Route as BoxDeBanheiroIndexRouteImport } from './routes/box-de-banheiro.index'
@@ -250,9 +250,9 @@ const BlogFaqBoxBanheiroRoute = BlogFaqBoxBanheiroRouteImport.update({
   path: '/blog/faq-box-banheiro',
   getParentRoute: () => rootRouteImport,
 } as any)
-const BlogFastVidroHistoriaRoute = BlogFastVidroHistoriaRouteImport.update({
-  id: '/blog_/fast-vidro-historia',
-  path: '/blog/fast-vidro-historia',
+const BlogFullVidrosHistoriaRoute = BlogFullVidrosHistoriaRouteImport.update({
+  id: '/blog_/full-vidros-historia',
+  path: '/blog/full-vidros-historia',
   getParentRoute: () => rootRouteImport,
 } as any)
 const BlogManutencaoBoxBanheiroRoute =
@@ -511,7 +511,7 @@ export interface FileRoutesByFullPath {
   '/blog/cor-box-incolor-fume-verde-bronze': typeof BlogCorBoxIncolorFumeVerdeBronzeRoute
   '/blog/espelhos-led-sob-medida': typeof BlogEspelhosLedSobMedidaRoute
   '/blog/faq-box-banheiro': typeof BlogFaqBoxBanheiroRoute
-  '/blog/fast-vidro-historia': typeof BlogFastVidroHistoriaRoute
+  '/blog/full-vidros-historia': typeof BlogFullVidrosHistoriaRoute
   '/blog/manutencao-box-banheiro': typeof BlogManutencaoBoxBanheiroRoute
   '/blog/secure-box-pelicula-protecao': typeof BlogSecureBoxPeliculaProtecaoRoute
   '/box-de-banheiro/$modelo': typeof BoxDeBanheiroModeloRoute
@@ -588,7 +588,7 @@ export interface FileRoutesByTo {
   '/blog/cor-box-incolor-fume-verde-bronze': typeof BlogCorBoxIncolorFumeVerdeBronzeRoute
   '/blog/espelhos-led-sob-medida': typeof BlogEspelhosLedSobMedidaRoute
   '/blog/faq-box-banheiro': typeof BlogFaqBoxBanheiroRoute
-  '/blog/fast-vidro-historia': typeof BlogFastVidroHistoriaRoute
+  '/blog/full-vidros-historia': typeof BlogFullVidrosHistoriaRoute
   '/blog/manutencao-box-banheiro': typeof BlogManutencaoBoxBanheiroRoute
   '/blog/secure-box-pelicula-protecao': typeof BlogSecureBoxPeliculaProtecaoRoute
   '/box-de-banheiro/$modelo': typeof BoxDeBanheiroModeloRoute
@@ -666,7 +666,7 @@ export interface FileRoutesById {
   '/blog_/cor-box-incolor-fume-verde-bronze': typeof BlogCorBoxIncolorFumeVerdeBronzeRoute
   '/blog_/espelhos-led-sob-medida': typeof BlogEspelhosLedSobMedidaRoute
   '/blog_/faq-box-banheiro': typeof BlogFaqBoxBanheiroRoute
-  '/blog_/fast-vidro-historia': typeof BlogFastVidroHistoriaRoute
+  '/blog_/full-vidros-historia': typeof BlogFullVidrosHistoriaRoute
   '/blog_/manutencao-box-banheiro': typeof BlogManutencaoBoxBanheiroRoute
   '/blog_/secure-box-pelicula-protecao': typeof BlogSecureBoxPeliculaProtecaoRoute
   '/box-de-banheiro/$modelo': typeof BoxDeBanheiroModeloRoute
@@ -745,7 +745,7 @@ export interface FileRouteTypes {
     | '/blog/cor-box-incolor-fume-verde-bronze'
     | '/blog/espelhos-led-sob-medida'
     | '/blog/faq-box-banheiro'
-    | '/blog/fast-vidro-historia'
+    | '/blog/full-vidros-historia'
     | '/blog/manutencao-box-banheiro'
     | '/blog/secure-box-pelicula-protecao'
     | '/box-de-banheiro/$modelo'
@@ -822,7 +822,7 @@ export interface FileRouteTypes {
     | '/blog/cor-box-incolor-fume-verde-bronze'
     | '/blog/espelhos-led-sob-medida'
     | '/blog/faq-box-banheiro'
-    | '/blog/fast-vidro-historia'
+    | '/blog/full-vidros-historia'
     | '/blog/manutencao-box-banheiro'
     | '/blog/secure-box-pelicula-protecao'
     | '/box-de-banheiro/$modelo'
@@ -899,7 +899,7 @@ export interface FileRouteTypes {
     | '/blog_/cor-box-incolor-fume-verde-bronze'
     | '/blog_/espelhos-led-sob-medida'
     | '/blog_/faq-box-banheiro'
-    | '/blog_/fast-vidro-historia'
+    | '/blog_/full-vidros-historia'
     | '/blog_/manutencao-box-banheiro'
     | '/blog_/secure-box-pelicula-protecao'
     | '/box-de-banheiro/$modelo'
@@ -977,7 +977,7 @@ export interface RootRouteChildren {
   BlogCorBoxIncolorFumeVerdeBronzeRoute: typeof BlogCorBoxIncolorFumeVerdeBronzeRoute
   BlogEspelhosLedSobMedidaRoute: typeof BlogEspelhosLedSobMedidaRoute
   BlogFaqBoxBanheiroRoute: typeof BlogFaqBoxBanheiroRoute
-  BlogFastVidroHistoriaRoute: typeof BlogFastVidroHistoriaRoute
+  BlogFullVidrosHistoriaRoute: typeof BlogFullVidrosHistoriaRoute
   BlogManutencaoBoxBanheiroRoute: typeof BlogManutencaoBoxBanheiroRoute
   BlogSecureBoxPeliculaProtecaoRoute: typeof BlogSecureBoxPeliculaProtecaoRoute
   BoxDeBanheiroModeloRoute: typeof BoxDeBanheiroModeloRoute
@@ -1236,11 +1236,11 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof BlogFaqBoxBanheiroRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/blog_/fast-vidro-historia': {
-      id: '/blog_/fast-vidro-historia'
-      path: '/blog/fast-vidro-historia'
-      fullPath: '/blog/fast-vidro-historia'
-      preLoaderRoute: typeof BlogFastVidroHistoriaRouteImport
+    '/blog_/full-vidros-historia': {
+      id: '/blog_/full-vidros-historia'
+      path: '/blog/full-vidros-historia'
+      fullPath: '/blog/full-vidros-historia'
+      preLoaderRoute: typeof BlogFullVidrosHistoriaRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/blog_/manutencao-box-banheiro': {
@@ -1585,7 +1585,7 @@ const rootRouteChildren: RootRouteChildren = {
   BlogCorBoxIncolorFumeVerdeBronzeRoute: BlogCorBoxIncolorFumeVerdeBronzeRoute,
   BlogEspelhosLedSobMedidaRoute: BlogEspelhosLedSobMedidaRoute,
   BlogFaqBoxBanheiroRoute: BlogFaqBoxBanheiroRoute,
-  BlogFastVidroHistoriaRoute: BlogFastVidroHistoriaRoute,
+  BlogFullVidrosHistoriaRoute: BlogFullVidrosHistoriaRoute,
   BlogManutencaoBoxBanheiroRoute: BlogManutencaoBoxBanheiroRoute,
   BlogSecureBoxPeliculaProtecaoRoute: BlogSecureBoxPeliculaProtecaoRoute,
   BoxDeBanheiroModeloRoute: BoxDeBanheiroModeloRoute,

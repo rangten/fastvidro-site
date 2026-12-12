@@ -297,7 +297,7 @@ const posts: Array<{
       "Full Vidros: Mais de 30 Anos de História, Inovação e Soluções em Vidros e Box de Banheiro em São Paulo",
     excerpt:
       "Conheça a trajetória da Full Vidros desde 1995, nossos valores, a linha completa de produtos (Secure Box, Flex, Elegance, espelhos, portas) e as regiões de São Paulo onde atendemos com agilidade.",
-    to: "/blog/fast-vidro-historia",
+    to: "/blog/full-vidros-historia",
   },
 ];
 

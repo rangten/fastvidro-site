@@ -16,10 +16,10 @@ export const Route = createFileRoute("/portas-de-vidro/versatik")({
       { property: "og:title", content: TITLE },
       { property: "og:description", content: DESC },
       { property: "og:type", content: "article" },
-      { property: "og:url", content: "https://www.fastvidro.com.br/portas-de-vidro/versatik" },
+      { property: "og:url", content: "https://www.fullvidros.com.br/portas-de-vidro/versatik" },
       { name: "twitter:card", content: "summary_large_image" },
     ],
-    links: [{ rel: "canonical", href: "https://www.fastvidro.com.br/portas-de-vidro/versatik" }],
+    links: [{ rel: "canonical", href: "https://www.fullvidros.com.br/portas-de-vidro/versatik" }],
   }),
   component: () => (
     <PortaSeoPage

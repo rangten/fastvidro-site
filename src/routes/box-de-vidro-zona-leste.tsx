@@ -23,10 +23,10 @@ export const Route = createFileRoute("/box-de-vidro-zona-leste")({
       { property: "og:title", content: "Box de Vidro para Banheiro na Zona Leste SP | Full Vidros" },
       { property: "og:description", content: "Box de vidro temperado certificado na Zona Leste de SP, com preço justo, agilidade e garantia." },
       { property: "og:type", content: "website" },
-      { property: "og:url", content: "https://www.fastvidro.com.br/box-de-vidro-zona-leste" },
+      { property: "og:url", content: "https://www.fullvidros.com.br/box-de-vidro-zona-leste" },
       { name: "twitter:card", content: "summary_large_image" },
     ],
-    links: [{ rel: "canonical", href: "https://www.fastvidro.com.br/box-de-vidro-zona-leste" }],
+    links: [{ rel: "canonical", href: "https://www.fullvidros.com.br/box-de-vidro-zona-leste" }],
     scripts: [{ type: "application/ld+json", children: JSON.stringify(faqJsonLd(FAQ)) }],
   }),
   component: () => (

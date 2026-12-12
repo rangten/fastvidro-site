@@ -77,7 +77,7 @@ function BoxFlexPage() {
 
       {/* Conteúdo SEO */}
       <section className="mx-auto max-w-4xl px-4 py-16 lg:px-8 lg:py-20">
-        <article className="prose-fast">
+        <article className="prose-full">
           <p className="text-base leading-relaxed text-foreground/90">
             Se você procura otimizar o espaço do seu ambiente com elegância e alta qualidade, a{" "}
             <strong>Full Vidros</strong> é a sua grande referência em <strong>box de vidro</strong> e

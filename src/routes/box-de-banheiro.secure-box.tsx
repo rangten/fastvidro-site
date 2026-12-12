@@ -101,7 +101,7 @@ loading="lazy" decoding="async"
 
       {/* Conteúdo SEO expandido */}
       <section className="mx-auto max-w-4xl px-4 py-16 lg:px-8 lg:py-20">
-        <article className="prose-fast">
+        <article className="prose-full">
           <p className="text-base leading-relaxed text-foreground/90">
             Se a sua prioridade absoluta é a proteção da sua família dentro do banheiro, a
             Full Vidros apresenta a solução definitiva em engenharia de prevenção. Somos a sua

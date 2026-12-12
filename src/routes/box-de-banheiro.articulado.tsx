@@ -4,7 +4,7 @@ import gallery1 from "@/assets/box-articulado-galeria-1.webp";
 import gallery2 from "@/assets/box-articulado-galeria-2.webp";
 import gallery3 from "@/assets/box-articulado-galeria-3.webp";
 
-const CANONICAL = "https://www.fastvidro.com.br/box-de-banheiro/articulado";
+const CANONICAL = "https://www.fullvidros.com.br/box-de-banheiro/articulado";
 const META_TITLE = "Box Articulado em SP | Mais Abertura para Banheiro Pequeno - Full Vidros";
 const META_DESC = "Box Articulado sob medida em vidro temperado para banheiros pequenos em São Paulo. Amplie a passagem com instalação especializada. Peça seu orçamento.";
 

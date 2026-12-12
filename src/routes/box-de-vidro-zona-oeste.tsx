@@ -23,10 +23,10 @@ export const Route = createFileRoute("/box-de-vidro-zona-oeste")({
       { property: "og:title", content: "Box de Vidro para Banheiro na Zona Oeste SP | Full Vidros" },
       { property: "og:description", content: "Projetos sob medida de box de vidro na Zona Oeste de SP, com perfis minimalistas e box articulado Flex." },
       { property: "og:type", content: "website" },
-      { property: "og:url", content: "https://www.fastvidro.com.br/box-de-vidro-zona-oeste" },
+      { property: "og:url", content: "https://www.fullvidros.com.br/box-de-vidro-zona-oeste" },
       { name: "twitter:card", content: "summary_large_image" },
     ],
-    links: [{ rel: "canonical", href: "https://www.fastvidro.com.br/box-de-vidro-zona-oeste" }],
+    links: [{ rel: "canonical", href: "https://www.fullvidros.com.br/box-de-vidro-zona-oeste" }],
     scripts: [{ type: "application/ld+json", children: JSON.stringify(faqJsonLd(FAQ)) }],
   }),
   component: () => (

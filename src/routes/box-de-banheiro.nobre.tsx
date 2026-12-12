@@ -93,7 +93,7 @@ function BoxNobrePage() {
 
       {/* Conteúdo SEO */}
       <section className="mx-auto max-w-4xl px-4 pb-16 lg:px-8 lg:pb-20">
-        <article className="prose-fast">
+        <article className="prose-full">
           <p className="text-base leading-relaxed text-foreground/90">
             Se você busca o mais alto padrão de sofisticação combinado com uma engenharia
             focada na segurança total da sua família, a <strong>Full Vidros</strong> traz a

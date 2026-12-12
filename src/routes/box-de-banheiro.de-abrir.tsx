@@ -7,7 +7,7 @@ import imgAbrir from "@/assets/tradicional-abrir.webp";
 import imgCorrer from "@/assets/tradicional-correr.webp";
 import imgCanto from "@/assets/tradicional-canto.webp";
 
-const CANONICAL = "https://www.fastvidro.com.br/box-de-banheiro/de-abrir";
+const CANONICAL = "https://www.fullvidros.com.br/box-de-banheiro/de-abrir";
 const META_TITLE = "Box de Abrir em SP | Porta de Giro em Vidro Temperado - Full Vidros";
 const META_DESC =
   "Box de Abrir (porta de giro) em vidro temperado 8mm na Zona Norte e toda São Paulo. Ideal para vãos pequenos. Medição técnica gratuita e instalação rápida. Peça orçamento!";
@@ -75,7 +75,7 @@ function BoxDeAbrirPage() {
 
       {/* Conteúdo SEO */}
       <section className="mx-auto max-w-4xl px-4 py-16 lg:px-8 lg:py-20">
-        <article className="prose-fast">
+        <article className="prose-full">
           <p className="text-base leading-relaxed text-foreground/90">
             Se o seu banheiro é compacto e não dispõe de espaço livre nas laterais para o
             deslizamento de folhas de correr, a <strong>Full Vidros</strong> tem a solução ideal.
