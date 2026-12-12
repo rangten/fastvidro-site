@@ -9,7 +9,7 @@ const TITLE =
 const DESC =
   "As 14 principais dúvidas sobre box de banheiro respondidas por especialistas: Box Flex, segurança, película Secure Box, preços e atendimento em São Paulo.";
 const URL =
-  "https://glass-swift-site.lovable.app/blog/faq-box-banheiro";
+  "https://www.fullvidros.com.br/blog/faq-box-banheiro";
 
 export const Route = createFileRoute("/blog_/faq-box-banheiro")({
   head: () => ({

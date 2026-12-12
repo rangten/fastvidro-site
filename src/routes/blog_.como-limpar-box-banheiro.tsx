@@ -9,7 +9,7 @@ const TITLE =
 const DESC =
   "Aprenda a limpar seu box de vidro temperado corretamente: receita caseira com bicarbonato e vinagre, produtos que nunca deve usar, tabela de frequência e dicas para manter o box novo por anos. Full Vidros SP.";
 const URL =
-  "https://glass-swift-site.lovable.app/blog/como-limpar-box-banheiro";
+  "https://www.fullvidros.com.br/blog/como-limpar-box-banheiro";
 
 export const Route = createFileRoute("/blog_/como-limpar-box-banheiro")({
   head: () => ({

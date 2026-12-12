@@ -9,7 +9,7 @@ const TITLE =
 const DESC =
   "Box de banheiro travando ou emperrado é risco de acidente. Saiba os sinais de alerta, por que ocorre e como a manutenção preventiva da Full Vidros protege sua família em São Paulo.";
 const URL =
-  "https://glass-swift-site.lovable.app/blog/alerta-seguranca-box-travando";
+  "https://www.fullvidros.com.br/blog/alerta-seguranca-box-travando";
 
 export const Route = createFileRoute("/blog_/alerta-seguranca-box-travando")({
   head: () => ({

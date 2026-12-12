@@ -29,7 +29,7 @@ export const Route = createFileRoute("/blog_/box-flex-cor-aco-inox")({
     links: [
       {
         rel: "canonical",
-        href: "https://glass-swift-site.lovable.app/blog/box-flex-cor-aco-inox",
+        href: "https://www.fullvidros.com.br/blog/box-flex-cor-aco-inox",
       },
     ],
     scripts: [
@@ -45,7 +45,7 @@ export const Route = createFileRoute("/blog_/box-flex-cor-aco-inox")({
           author: { "@type": "Organization", name: "Full Vidros" },
           publisher: { "@type": "Organization", name: "Full Vidros" },
           mainEntityOfPage:
-            "https://glass-swift-site.lovable.app/blog/box-flex-cor-aco-inox",
+            "https://www.fullvidros.com.br/blog/box-flex-cor-aco-inox",
         }),
       },
       {

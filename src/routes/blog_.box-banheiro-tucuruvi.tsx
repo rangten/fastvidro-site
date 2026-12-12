@@ -9,7 +9,7 @@ const TITLE =
 const DESC =
   "Buscando box de banheiro no Tucuruvi? Vidros temperados 8mm Cebrace/Guardian com a segurança da película SECURE BOX. Parcelas a partir de 12x R$ 89,99 instalado no Tucuruvi e toda a Zona Norte.";
 const URL =
-  "https://glass-swift-site.lovable.app/blog/box-banheiro-tucuruvi";
+  "https://www.fullvidros.com.br/blog/box-banheiro-tucuruvi";
 
 export const Route = createFileRoute("/blog_/box-banheiro-tucuruvi")({
   head: () => ({

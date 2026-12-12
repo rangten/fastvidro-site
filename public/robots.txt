@@ -1,2 +1,3 @@
 User-agent: *
 Allow: /
+Sitemap: https://www.fullvidros.com.br/sitemap.xml

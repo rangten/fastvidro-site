@@ -23,7 +23,7 @@ export const Route = createFileRoute("/blog_/como-saber-qual-box-usar")({
       { name: "robots", content: "index, follow" },
     ],
     links: [
-      { rel: "canonical", href: "https://glass-swift-site.lovable.app/blog/como-saber-qual-box-usar" },
+      { rel: "canonical", href: "https://www.fullvidros.com.br/blog/como-saber-qual-box-usar" },
     ],
     scripts: [
       {
@@ -38,11 +38,11 @@ export const Route = createFileRoute("/blog_/como-saber-qual-box-usar")({
           publisher: {
             "@type": "Organization",
             name: "Full Vidros",
-            logo: { "@type": "ImageObject", url: "https://glass-swift-site.lovable.app/favicon.png" },
+            logo: { "@type": "ImageObject", url: "https://www.fullvidros.com.br/favicon.png" },
           },
           datePublished: "2026-07-06",
           dateModified: "2026-07-06",
-          mainEntityOfPage: { "@type": "WebPage", "@id": "https://glass-swift-site.lovable.app/blog/como-saber-qual-box-usar" },
+          mainEntityOfPage: { "@type": "WebPage", "@id": "https://www.fullvidros.com.br/blog/como-saber-qual-box-usar" },
         }),
       },
     ],

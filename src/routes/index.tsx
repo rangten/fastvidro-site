@@ -56,11 +56,7 @@ export const Route = createFileRoute("/")({
             addressRegion: "SP",
             addressCountry: "BR",
           },
-          sameAs: [
-            "https://www.instagram.com/full.vidros",
-            "https://tiktok.com/@fastvidro",
-            "https://g.page/fastvidro",
-          ],
+          sameAs: ["https://www.instagram.com/full.vidros"],
         }),
       },
       {

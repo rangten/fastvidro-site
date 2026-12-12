@@ -1,4 +1,4 @@
-import { Link, useLocation } from "@tanstack/react-router";
+import { Link } from "@tanstack/react-router";
 import { MapPin, Phone } from "lucide-react";
 
 function InstagramColorIcon({ className }: { className?: string }) {
@@ -20,46 +20,34 @@ function InstagramColorIcon({ className }: { className?: string }) {
     </svg>
   );
 }
-import logoAsset from "@/assets/fast-vidro-logo.webp";
 import fullVidrosLogo from "@/assets/full-vidros-logo.webp";
 import { SITE, waLink } from "@/lib/site";
-import { NEW_BRAND_INSTAGRAM, brandNameFor, showNewBrand } from "@/lib/brand";
+import { NEW_BRAND_INSTAGRAM, NEW_BRAND_NAME } from "@/lib/brand";
 
 export function Footer() {
-  const { pathname } = useLocation();
-  const newBrand = showNewBrand(pathname);
-  const brandName = brandNameFor(pathname);
-  const instagramUrl = newBrand ? NEW_BRAND_INSTAGRAM.url : SITE.instagram;
-  const instagramHandle = newBrand ? NEW_BRAND_INSTAGRAM.handle : "@fast.vidro";
   return (
     <footer className="bg-ink text-ink-foreground">
       <div className="mx-auto max-w-7xl px-4 py-16 lg:px-8 grid gap-12 md:grid-cols-4">
         <div className="md:col-span-2">
-          {newBrand ? (
-            <img
-              width={750}
-              height={250}
-              src={fullVidrosLogo}
-              alt="Full Vidros — Soluções em Vidros e Espelhos"
-              className="h-16 w-auto object-contain"
-              loading="lazy"
-              decoding="async"
-            />
-          ) : (
-          <img width={1200} height={492} src={logoAsset} alt="Fast Vidro" className="h-16 w-auto"
-loading="lazy" decoding="async"
-/>
-          )}
+          <img
+            width={750}
+            height={250}
+            src={fullVidrosLogo}
+            alt="Full Vidros"
+            className="h-16 w-auto object-contain"
+            loading="lazy"
+            decoding="async"
+          />
           <p className="mt-4 max-w-sm text-sm text-ink-foreground/70">
             Soluções em vidro com segurança e acabamento premium para sua casa ou obra.
           </p>
           <a
-            href={instagramUrl}
+            href={NEW_BRAND_INSTAGRAM.url}
             target="_blank"
             rel="noopener"
             className="mt-6 inline-flex items-center gap-3 text-base font-medium text-ink-foreground/90 hover:text-primary"
           >
-            <InstagramColorIcon className="h-8 w-8" /> {instagramHandle}
+            <InstagramColorIcon className="h-8 w-8" /> {NEW_BRAND_INSTAGRAM.handle}
           </a>
         </div>
 
@@ -164,7 +152,7 @@ loading="lazy" decoding="async"
       </div>
 
       <div className="border-t border-white/10 py-5 text-center text-xs text-ink-foreground/50">
-        © {new Date().getFullYear()} {brandName}. Todos os direitos reservados.
+        © {new Date().getFullYear()} {NEW_BRAND_NAME}. Todos os direitos reservados.
       </div>
     </footer>
   );

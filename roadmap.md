@@ -35,3 +35,4 @@
 - [x] Renomear a imagem Sobre sem mudar seu conteúdo e validar as três páginas.
 - [x] Remover a faixa do topo "Agora somos Full Vidros" de todas as páginas, mantendo o aviso na seção Sobre.
 - [x] Remover o bloco "Agora somos Full Vidros" da seção Sobre da home, mantendo o botão "Fale com um especialista".
+- [x] Finalizar limpeza da marca antiga, padronizar canonical/og:url em www.fullvidros.com.br e validar amostras sem publicar.

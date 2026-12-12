@@ -24,7 +24,7 @@ export const Route = createFileRoute("/blog_/box-banheiro-zona-norte")({
     links: [
       {
         rel: "canonical",
-        href: "https://glass-swift-site.lovable.app/blog/box-banheiro-zona-norte",
+        href: "https://www.fullvidros.com.br/blog/box-banheiro-zona-norte",
       },
     ],
     scripts: [
@@ -40,7 +40,7 @@ export const Route = createFileRoute("/blog_/box-banheiro-zona-norte")({
           author: { "@type": "Organization", name: "Full Vidros" },
           publisher: { "@type": "Organization", name: "Full Vidros" },
           mainEntityOfPage:
-            "https://glass-swift-site.lovable.app/blog/box-banheiro-zona-norte",
+            "https://www.fullvidros.com.br/blog/box-banheiro-zona-norte",
         }),
       },
     ],

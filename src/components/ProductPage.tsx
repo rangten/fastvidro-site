@@ -1,7 +1,7 @@
 
 import { PageHero } from "./PageHero";
 import { waLink } from "@/lib/site";
-import fastVidroLogo from "@/assets/full-vidros-logo.webp";
+import fullVidrosLogo from "@/assets/full-vidros-logo.webp";
 import { Check, ArrowRight, DoorOpen, ShieldCheck, Sparkles } from "lucide-react";
 
 interface ProductModel {
@@ -126,7 +126,7 @@ export function ProductPage({
                       <div className="absolute inset-0 flex flex-col justify-between bg-gradient-to-r from-black/90 via-black/60 to-transparent p-4 sm:p-5">
                         <div className="flex items-start justify-between gap-3">
                           <img
-                            src={fastVidroLogo}
+                            src={fullVidrosLogo}
                             alt="Full Vidros"
                             width={150}
                             height={60}

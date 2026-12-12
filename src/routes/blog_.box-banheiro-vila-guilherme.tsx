@@ -9,7 +9,7 @@ const TITLE =
 const DESC =
   "Procurando box de banheiro na Vila Guilherme? Vidros temperados 8mm Cebrace/Guardian com a proteção da película SECURE BOX. Parcelas a partir de 12x R$ 89,99 instalado na Zona Norte de SP.";
 const URL =
-  "https://glass-swift-site.lovable.app/blog/box-banheiro-vila-guilherme";
+  "https://www.fullvidros.com.br/blog/box-banheiro-vila-guilherme";
 
 export const Route = createFileRoute("/blog_/box-banheiro-vila-guilherme")({
   head: () => ({

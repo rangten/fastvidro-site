@@ -5,18 +5,16 @@
 // Esta é a ÚNICA constante usada em todos os botões do site.
 // ============================================================
 export const WHATSAPP_NUMBER = "5511990238648";
+export const SITE_URL = "https://www.fullvidros.com.br";
 
 export const SITE = {
-  name: "Fast Vidro",
+  name: "Full Vidros",
   tagline: "Soluções em vidros e espelhos",
   phone: "(11) 99023-8648",
   whatsapp: WHATSAPP_NUMBER,
-  email: "contato@fastvidro.com.br",
   address:
     "Atendemos toda a Capital de São Paulo, Grande SP e Regiões Metropolitanas (Santana, Tucuruvi, Pinheiros, Moema, Morumbi, Tatuapé, Alphaville e região).",
-  instagram: "https://instagram.com/fast.vidro",
-  tiktok: "https://tiktok.com/@fastvidro",
-  google: "https://g.page/fastvidro",
+  instagram: "https://www.instagram.com/full.vidros",
 };
 
 // Mensagens dinâmicas por página/produto — usadas nos botões do WhatsApp.

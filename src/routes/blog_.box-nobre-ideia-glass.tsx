@@ -26,7 +26,7 @@ export const Route = createFileRoute("/blog_/box-nobre-ideia-glass")({
     links: [
       {
         rel: "canonical",
-        href: "https://glass-swift-site.lovable.app/blog/box-nobre-ideia-glass",
+        href: "https://www.fullvidros.com.br/blog/box-nobre-ideia-glass",
       },
     ],
     scripts: [
@@ -42,7 +42,7 @@ export const Route = createFileRoute("/blog_/box-nobre-ideia-glass")({
           author: { "@type": "Organization", name: "Full Vidros" },
           publisher: { "@type": "Organization", name: "Full Vidros" },
           mainEntityOfPage:
-            "https://glass-swift-site.lovable.app/blog/box-nobre-ideia-glass",
+            "https://www.fullvidros.com.br/blog/box-nobre-ideia-glass",
         }),
       },
       {

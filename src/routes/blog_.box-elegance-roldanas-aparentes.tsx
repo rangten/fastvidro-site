@@ -8,7 +8,7 @@ const TITLE =
   "Box Elegance (Roldanas Aparentes): O Guia Definitivo do Box de Alto Padrão para Seu Banheiro | Full Vidros";
 const DESC =
   "Conheça o Box Elegance com Roldanas Aparentes da Full Vidros: design premium, deslize suave, metais nobres e vidro temperado 8mm/10mm. Veja cores, segurança com Película Secure Box e atendimento em São Paulo.";
-const URL = "https://glass-swift-site.lovable.app/blog/box-elegance-roldanas-aparentes";
+const URL = "https://www.fullvidros.com.br/blog/box-elegance-roldanas-aparentes";
 
 export const Route = createFileRoute("/blog_/box-elegance-roldanas-aparentes")({
   head: () => ({

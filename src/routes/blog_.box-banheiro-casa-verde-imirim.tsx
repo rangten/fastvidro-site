@@ -9,7 +9,7 @@ const TITLE =
 const DESC =
   "Procurando box de banheiro na Casa Verde ou Imirim? Vidros temperados 8mm Cebrace/Guardian com a segurança da película SECURE BOX. Parcelas a partir de 12x R$ 89,99 instalado na Zona Norte de SP.";
 const URL =
-  "https://glass-swift-site.lovable.app/blog/box-banheiro-casa-verde-imirim";
+  "https://www.fullvidros.com.br/blog/box-banheiro-casa-verde-imirim";
 
 export const Route = createFileRoute("/blog_/box-banheiro-casa-verde-imirim")({
   head: () => ({

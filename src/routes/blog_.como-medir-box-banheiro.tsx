@@ -9,7 +9,7 @@ const TITLE =
 const DESC =
   "Aprenda a medir corretamente o vão do seu box de banheiro antes de pedir orçamento: regra dos 3 pontos, altura ideal, tabela de modelos por largura e dicas técnicas da Full Vidros em São Paulo.";
 const URL =
-  "https://glass-swift-site.lovable.app/blog/como-medir-box-banheiro";
+  "https://www.fullvidros.com.br/blog/como-medir-box-banheiro";
 
 export const Route = createFileRoute("/blog_/como-medir-box-banheiro")({
   head: () => ({

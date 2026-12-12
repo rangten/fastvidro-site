@@ -24,7 +24,7 @@ export const Route = createFileRoute("/blog_/box-banheiro-mandaqui")({
     links: [
       {
         rel: "canonical",
-        href: "https://glass-swift-site.lovable.app/blog/box-banheiro-mandaqui",
+        href: "https://www.fullvidros.com.br/blog/box-banheiro-mandaqui",
       },
     ],
     scripts: [
@@ -40,7 +40,7 @@ export const Route = createFileRoute("/blog_/box-banheiro-mandaqui")({
           author: { "@type": "Organization", name: "Full Vidros" },
           publisher: { "@type": "Organization", name: "Full Vidros" },
           mainEntityOfPage:
-            "https://glass-swift-site.lovable.app/blog/box-banheiro-mandaqui",
+            "https://www.fullvidros.com.br/blog/box-banheiro-mandaqui",
         }),
       },
     ],

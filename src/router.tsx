@@ -2,6 +2,7 @@ import { QueryClient } from "@tanstack/react-query";
 import { createRouter, type AnyRoute, type AnyRouteMatch } from "@tanstack/react-router";
 import { routeTree } from "./routeTree.gen";
 import { DEFAULT_SOCIAL_IMAGE } from "./lib/social-image";
+import { SITE_URL } from "./lib/site";
 
 export const getRouter = () => {
   const queryClient = new QueryClient();
@@ -26,13 +27,21 @@ export const getRouter = () => {
         const image = ogImage && "content" in ogImage && typeof ogImage.content === "string"
           ? ogImage.content
           : DEFAULT_SOCIAL_IMAGE;
+        const pathname = context.match.pathname === "/"
+          ? "/"
+          : context.match.pathname.replace(/\/+$/, "");
+        const pageUrl = new URL(pathname, SITE_URL).href;
+        const links: NonNullable<AnyRouteMatch["links"]> = head?.links ?? [];
+        const linksWithoutCanonical = links.filter((link) => link?.rel !== "canonical");
         return {
           ...head,
           meta: [
-            ...meta,
+            ...meta.filter((tag) => !(tag && "property" in tag && tag.property === "og:url")),
             ...(!ogImage ? [{ property: "og:image", content: image }] : []),
             ...(!twitterImage ? [{ name: "twitter:image", content: image }] : []),
+            { property: "og:url", content: pageUrl },
           ],
+          links: [...linksWithoutCanonical, { rel: "canonical", href: pageUrl }],
         };
       },
     });

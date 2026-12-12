@@ -24,7 +24,7 @@ export const Route = createFileRoute("/blog_/box-banheiro-vidro-santana")({
     links: [
       {
         rel: "canonical",
-        href: "https://glass-swift-site.lovable.app/blog/box-banheiro-vidro-santana",
+        href: "https://www.fullvidros.com.br/blog/box-banheiro-vidro-santana",
       },
     ],
     scripts: [
@@ -43,7 +43,7 @@ export const Route = createFileRoute("/blog_/box-banheiro-vidro-santana")({
             name: "Full Vidros",
           },
           mainEntityOfPage:
-            "https://glass-swift-site.lovable.app/blog/box-banheiro-vidro-santana",
+            "https://www.fullvidros.com.br/blog/box-banheiro-vidro-santana",
         }),
       },
     ],

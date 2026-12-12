@@ -8,7 +8,7 @@ const TITLE =
   "Box de Canto (Em L / Angular): A Solução Inteligente para Otimizar Banheiros Quadrados e Quinas | Full Vidros";
 const DESC =
   "Conheça o Box de Canto (Em L / Angular) da Full Vidros: a solução ideal para banheiros quadrados e quinas. Veja vantagens, cores, segurança com Película Secure Box e atendimento em toda São Paulo.";
-const URL = "https://glass-swift-site.lovable.app/blog/box-de-canto";
+const URL = "https://www.fullvidros.com.br/blog/box-de-canto";
 
 export const Route = createFileRoute("/blog_/box-de-canto")({
   head: () => ({

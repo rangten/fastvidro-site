@@ -9,7 +9,7 @@ const TITLE =
 const DESC =
   "Box de Abrir (Porta de Giro) ou Box de Correr? Veja o comparativo completo: vão livre, espaço, trilhos, segurança e qual o melhor modelo para o seu banheiro em São Paulo.";
 const URL =
-  "https://glass-swift-site.lovable.app/blog/box-abrir-vs-correr";
+  "https://www.fullvidros.com.br/blog/box-abrir-vs-correr";
 
 export const Route = createFileRoute("/blog_/box-abrir-vs-correr")({
   head: () => ({

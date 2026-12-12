@@ -9,7 +9,7 @@ const TITLE =
 const DESC =
   "Buscando box de banheiro no Jardim São Paulo? Vidros temperados 8mm Cebrace/Guardian com película SECURE BOX. Parcelas a partir de 12x R$ 89,99 instalado em toda Zona Norte.";
 const URL =
-  "https://glass-swift-site.lovable.app/blog/box-banheiro-jardim-sao-paulo";
+  "https://www.fullvidros.com.br/blog/box-banheiro-jardim-sao-paulo";
 
 export const Route = createFileRoute("/blog_/box-banheiro-jardim-sao-paulo")({
   head: () => ({
