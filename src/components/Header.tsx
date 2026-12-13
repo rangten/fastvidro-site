@@ -1,6 +1,6 @@
 import { Link } from "@tanstack/react-router";
 import { useState } from "react";
-import { Menu, X, MessageCircle, ChevronDown, Lightbulb } from "lucide-react";
+import { Menu, X, MessageCircle } from "lucide-react";
 import fullVidrosLogo from "@/assets/full-vidros-logo.webp";
 import secureBoxLogo from "@/assets/secure-box-logo.webp";
 import { waLink } from "@/lib/site";
@@ -16,6 +16,7 @@ const nav: NavItem[] = [
   { to: "/portas-de-vidro", label: "Portas de Vidro" },
   { to: "/box-de-banheiro/secure-box", label: "Secure Box", image: { src: secureBoxLogo, alt: "Secure Box" } },
   { to: "/espelhos", label: "Espelhos" },
+  { to: "/espelhos-led", label: "Espelhos LED" },
   { to: "/projetos", label: "Projetos" },
   { to: "/blog", label: "Blog" },
 ];
@@ -23,54 +24,47 @@ const nav: NavItem[] = [
 export function Header() {
   const [open, setOpen] = useState(false);
   return (
-    <header className="sticky top-0 z-50 bg-ink text-ink-foreground border-b-2 border-primary/30">
-      <div className="mx-auto flex max-w-7xl items-center justify-between px-4 py-5 lg:px-8 lg:py-6">
-        <Link to="/" className="flex items-center gap-2 py-1 pr-2" onClick={() => setOpen(false)}>
+    <header className="sticky top-0 z-50 border-b-2 border-primary/30 bg-ink text-ink-foreground">
+      <div className="mx-auto flex max-w-7xl items-center justify-between gap-3 px-4 py-5 lg:px-5 xl:px-8">
+        <Link to="/" className="flex shrink-0 items-center gap-2 py-1 pr-2" onClick={() => setOpen(false)}>
           <img
             width={750}
             height={250}
             src={fullVidrosLogo}
             alt="Full Vidros"
-            className="h-14 w-auto object-contain sm:h-20 lg:h-24"
+            className="h-14 w-auto object-contain sm:h-20 lg:h-16 xl:h-20 2xl:h-24"
             loading="eager"
             fetchPriority="high"
             decoding="async"
           />
         </Link>
 
-
-        <nav className="hidden lg:flex items-center gap-7">
+        <nav aria-label="Menu principal" className="hidden lg:flex items-center gap-2 xl:gap-4">
           {nav.map((n) => (
-            n.to === "/espelhos" ? (
-              <div key={n.to} className="group relative">
-                <Link to="/espelhos" className="flex items-center gap-1 py-3 text-sm font-semibold uppercase tracking-wide text-ink-foreground/80 transition hover:text-primary" activeProps={{ className: "text-primary" }}>Espelhos <ChevronDown className="h-3 w-3" /></Link>
-                <div className="pointer-events-none absolute left-0 top-full z-50 w-60 rounded-lg border border-primary/30 bg-ink p-2 opacity-0 shadow-ink transition-opacity group-hover:pointer-events-auto group-hover:opacity-100 group-focus-within:pointer-events-auto group-focus-within:opacity-100">
-                  <Link to="/espelhos-led" className="flex items-center gap-3 rounded-md px-3 py-4 text-sm font-semibold text-ink-foreground hover:bg-primary/10 hover:text-primary"><Lightbulb className="h-5 w-5 text-primary" />Espelhos LED Sob Medida</Link>
-                </div>
-              </div>
-            ) : (
             <Link
               key={`${n.to}-${n.label}`}
               to={n.to}
-              className="flex items-center text-sm font-semibold uppercase tracking-wide text-ink-foreground/80 transition hover:text-primary"
+              className="flex items-center whitespace-nowrap py-3 text-[10px] font-semibold uppercase tracking-normal text-ink-foreground/80 transition hover:text-primary xl:text-xs xl:tracking-wide 2xl:text-sm"
               activeProps={{ className: "text-primary" }}
             >
               {n.image ? (
-                <img width={1200} height={492}
+                <img
+                  width={1200}
+                  height={492}
                   src={n.image.src}
                   alt={n.image.alt}
-                  className="h-16 lg:h-20 w-auto object-contain bg-black rounded-lg px-3 py-1.5 shadow-md ring-1 ring-primary/30"
-loading="lazy" decoding="async"
-/>
+                  className="h-12 w-auto rounded-lg bg-black object-contain px-2 py-1 shadow-md ring-1 ring-primary/30 xl:h-14 2xl:h-16"
+                  loading="lazy"
+                  decoding="async"
+                />
               ) : (
                 n.label
               )}
             </Link>
-            )
           ))}
         </nav>
 
-        <div className="flex items-center gap-2">
+        <div className="flex shrink-0 items-center gap-2">
           <a
             href="https://wa.me/5511990238648"
             target="_blank"
@@ -78,20 +72,21 @@ loading="lazy" decoding="async"
             className="inline-flex items-center gap-1.5 rounded-md bg-primary py-1 pl-2 pr-2.5 text-primary-foreground transition hover:shadow-yellow md:gap-2 md:px-3 md:py-2"
           >
             <MessageCircle className="h-4 w-4 shrink-0 md:h-6 md:w-6" />
-            <span className="text-[11px] font-black whitespace-nowrap md:hidden">
+            <span className="whitespace-nowrap text-[11px] font-black md:hidden">
               (11) 99023-8648
             </span>
-            <span className="hidden flex-col leading-tight text-left md:flex">
+            <span className="hidden flex-col text-left leading-tight md:flex">
               <span className="text-[10px] font-semibold uppercase tracking-wider">
                 WhatsApp e Orçamento
               </span>
-              <span className="text-sm font-black whitespace-nowrap">(11) 99023-8648</span>
+              <span className="whitespace-nowrap text-sm font-black">(11) 99023-8648</span>
             </span>
           </a>
           <button
-            className="lg:hidden p-2 text-ink-foreground"
+            className="p-2 text-ink-foreground lg:hidden"
             onClick={() => setOpen((v) => !v)}
             aria-label="Menu"
+            aria-expanded={open}
           >
             {open ? <X className="h-6 w-6" /> : <Menu className="h-6 w-6" />}
           </button>
@@ -99,8 +94,8 @@ loading="lazy" decoding="async"
       </div>
 
       {open && (
-        <div className="lg:hidden border-t border-primary/20 bg-ink">
-          <nav className="flex flex-col px-4 py-3">
+        <div className="border-t border-primary/20 bg-ink lg:hidden">
+          <nav aria-label="Menu principal para celular" className="flex flex-col px-4 py-3">
             <a
               href={waLink()}
               target="_blank"
@@ -110,25 +105,25 @@ loading="lazy" decoding="async"
               <MessageCircle className="h-4 w-4" /> (11) 99023-8648
             </a>
             {nav.map((n) => (
-              <div key={`${n.to}-${n.label}`}>
               <Link
                 key={`${n.to}-${n.label}`}
                 to={n.to}
                 onClick={() => setOpen(false)}
-                className="flex items-center gap-3 py-3 text-sm font-semibold uppercase tracking-wide text-ink-foreground/90 border-b border-white/5 last:border-0"
+                className="flex items-center gap-3 border-b border-white/5 py-3 text-sm font-semibold uppercase tracking-wide text-ink-foreground/90 last:border-0"
               >
                 {n.image && (
-                  <img width={1200} height={492}
+                  <img
+                    width={1200}
+                    height={492}
                     src={n.image.src}
                     alt={n.image.alt}
-                    className="h-14 w-auto object-contain bg-black rounded-lg px-2.5 py-1 shadow-md ring-1 ring-primary/30"
-loading="lazy" decoding="async"
-/>
+                    className="h-14 w-auto rounded-lg bg-black object-contain px-2.5 py-1 shadow-md ring-1 ring-primary/30"
+                    loading="lazy"
+                    decoding="async"
+                  />
                 )}
                 <span>{n.label}</span>
               </Link>
-              {n.to === "/espelhos" && <Link to="/espelhos-led" onClick={() => setOpen(false)} className="flex items-center gap-3 border-b border-ink-foreground/10 py-3 pl-4 text-sm font-semibold text-primary"><Lightbulb className="h-4 w-4" />Espelhos LED Sob Medida</Link>}
-              </div>
             ))}
             <a
               href={waLink()}

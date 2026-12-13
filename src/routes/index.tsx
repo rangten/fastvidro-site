@@ -14,9 +14,11 @@ const projetosImg = projetosImgAsset;
 import { SiteLayout } from "@/components/SiteLayout";
 import { HeroCarousel } from "@/components/HeroCarousel";
 import { RegioesAtendidasCard } from "@/components/RegioesAtendidasCard";
-import { waLink } from "@/lib/site";
-import heroArticuladoMobile from "@/assets/hero-box-articulado-mobile.webp";
-import heroArticuladoDesktop from "@/assets/hero-box-articulado-desktop.webp";
+import { SITE_URL, waLink } from "@/lib/site";
+import { PORTA_3_FOLHAS_OFFER } from "@/lib/priced-products";
+import porta3FolhasImage from "@/assets/porta-3-folhas-galeria-1.webp";
+import heroArticuladoMobile from "@/assets/banner-box-articulado-mobile.webp";
+import heroArticuladoDesktop from "@/assets/banner-box-articulado-desktop.webp";
 
 
 export const Route = createFileRoute("/")({
@@ -68,14 +70,8 @@ export const Route = createFileRoute("/")({
           brand: { "@type": "Brand", name: "Full Vidros" },
           description:
             "Porta de Vidro 3 Folhas Linha Versatik em vidro temperado 8mm ou 10mm, sob medida, com instalação na região metropolitana de São Paulo.",
-          offers: {
-            "@type": "Offer",
-            priceCurrency: "BRL",
-            price: "140.00",
-            availability: "https://schema.org/InStock",
-            url: "https://www.fullvidros.com.br/portas-de-vidro/versatik",
-            description: "12 parcelas de R$ 140,00 para a medida 0,80 x 2,10.",
-          },
+          image: new URL(porta3FolhasImage, SITE_URL).href,
+          offers: PORTA_3_FOLHAS_OFFER,
           areaServed: { "@type": "AdministrativeArea", name: "Região Metropolitana de São Paulo" },
         }),
       },

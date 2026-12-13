@@ -7,14 +7,14 @@ import { Link } from "@tanstack/react-router";
 import { waLink } from "@/lib/site";
 
 import heroDefault from "@/assets/hero-box.webp";
-import articuladoDesktop from "@/assets/hero-box-articulado-desktop.webp";
-import articuladoMobile from "@/assets/hero-box-articulado-mobile.webp";
-import versatikDesktop from "@/assets/hero-versatik-desktop.webp";
-import versatikMobile from "@/assets/hero-versatik-mobile.webp";
+import articuladoDesktop from "@/assets/banner-box-articulado-desktop.webp";
+import articuladoMobile from "@/assets/banner-box-articulado-mobile.webp";
+import versatikDesktop from "@/assets/banner-porta-3-folhas-desktop.webp";
+import versatikMobile from "@/assets/banner-porta-3-folhas-mobile.webp";
 import flexDesktop from "@/assets/hero-flex-desktop.webp";
 import flexMobile from "@/assets/hero-flex-mobile.webp";
-import boxDesktop from "@/assets/hero-box-desktop.webp";
-import boxMobile from "@/assets/hero-box-promo-mobile.webp";
+import boxDesktop from "@/assets/banner-box-vidro-desktop.webp";
+import boxMobile from "@/assets/banner-box-vidro-mobile.webp";
 import ledDesktop from "@/assets/hero-espelho-led-desktop.webp";
 import ledMobile from "@/assets/hero-espelho-led-mobile.webp";
 

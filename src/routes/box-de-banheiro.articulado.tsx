@@ -3,6 +3,8 @@ import { BoxModelShowcasePage } from "@/components/BoxModelShowcasePage";
 import gallery1 from "@/assets/box-articulado-galeria-1.webp";
 import gallery2 from "@/assets/box-articulado-galeria-2.webp";
 import gallery3 from "@/assets/box-articulado-galeria-3.webp";
+import { SITE_URL } from "@/lib/site";
+import { BOX_ARTICULADO_OFFER } from "@/lib/priced-products";
 
 const CANONICAL = "https://www.fullvidros.com.br/box-de-banheiro/articulado";
 const META_TITLE = "Box Articulado em SP | Mais Abertura para Banheiro Pequeno - Full Vidros";
@@ -34,9 +36,10 @@ export const Route = createFileRoute("/box-de-banheiro/articulado")({
         name: "Box Articulado",
         description: META_DESC,
         brand: { "@type": "Brand", name: "Full Vidros" },
+        image: new URL(gallery1, SITE_URL).href,
         url: CANONICAL,
         areaServed: { "@type": "City", name: "São Paulo" },
-        offers: { "@type": "Offer", availability: "https://schema.org/InStock", priceCurrency: "BRL", url: CANONICAL },
+        offers: BOX_ARTICULADO_OFFER,
       }),
     }],
   }),

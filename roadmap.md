@@ -43,3 +43,9 @@
 - [x] Reescrever as menções ao ano antigo nos artigos de bairro e Secure Box como experiência do proprietário desde 1991.
 - [x] Adicionar caixa reutilizável de autor/revisor a todos os 25 artigos existentes e aos próximos posts.
 - [x] Validar as páginas, varrer o ano antigo, "30 anos" e "três décadas" e preparar relatório sem publicar.
+
+## Banners com preço, dados estruturados e menu
+- [x] Substituir os seis arquivos desktop/mobile dos banners com preço, mantendo ordem, dimensões, links e o banner LED.
+- [x] Completar os três Products com preço total e imagem; converter os demais modelos em Services sem offers nem avaliações.
+- [x] Exibir Espelhos e Espelhos LED separadamente no menu desktop e mobile, removendo o dropdown.
+- [x] Testar preços, esquemas, banners, links e menu em desktop/mobile; validar a prévia sem publicar.

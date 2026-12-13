@@ -4,6 +4,7 @@ import gallery1 from "@/assets/box-3-folhas-galeria-1.webp";
 import gallery2 from "@/assets/box-3-folhas-galeria-2.webp";
 import gallery3 from "@/assets/box-3-folhas-galeria-3.webp";
 import gallery4 from "@/assets/box-3-folhas-galeria-4.webp";
+import { FULL_VIDROS_PROVIDER } from "@/lib/priced-products";
 
 const CANONICAL = "https://www.fullvidros.com.br/box-de-banheiro/3-folhas";
 const META_TITLE = "Box 3 Folhas em SP | Duas Folhas Móveis e Vão Ampliado - Full Vidros";
@@ -32,14 +33,13 @@ export const Route = createFileRoute("/box-de-banheiro/3-folhas")({
       type: "application/ld+json",
       children: JSON.stringify({
         "@context": "https://schema.org",
-        "@type": "Product",
+        "@type": "Service",
         name: "Box 3 Folhas",
         alternateName: "Box 3 Portas",
         description: META_DESC,
-        brand: { "@type": "Brand", name: "Full Vidros" },
+        provider: FULL_VIDROS_PROVIDER,
         url: CANONICAL,
         areaServed: { "@type": "City", name: "São Paulo" },
-        offers: { "@type": "Offer", availability: "https://schema.org/InStock", priceCurrency: "BRL", url: CANONICAL },
       }),
     }],
   }),

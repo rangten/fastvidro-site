@@ -12,6 +12,8 @@ import secureBoxLogo from "@/assets/secure-box-logo.webp";
 import boxAbrirImg from "@/assets/tradicional-abrir.webp";
 import boxArticuladoCard from "@/assets/box-articulado-card.webp";
 import box3PortasCard from "@/assets/box-3-portas-card.webp";
+import { SITE_URL } from "@/lib/site";
+import { FULL_VIDROS_PROVIDER, getPricedBoxOffer } from "@/lib/priced-products";
 
 const CANONICAL = "https://www.fullvidros.com.br/box-de-banheiro";
 const META_TITLE = "Box de Banheiro em SP: Elegance, Flex e Secure Box | Full Vidros";
@@ -116,17 +118,25 @@ export const Route = createFileRoute("/box-de-banheiro/")({
           hasOfferCatalog: {
             "@type": "OfferCatalog",
             name: "Modelos de box de banheiro sob medida em São Paulo",
-            itemListElement: MODELOS.map((modelo, index) => ({
-              "@type": "Offer",
-              position: index + 1,
-              itemOffered: {
-                "@type": "Product",
-                name: `Box ${modelo.name}`,
+            itemListElement: MODELOS.map((modelo) => {
+              const offers = getPricedBoxOffer(modelo.slug);
+              if (offers) {
+                return {
+                  "@type": "Product",
+                  name: `Box ${modelo.name}`,
+                  description: modelo.description,
+                  image: new URL(modelo.image, SITE_URL).href,
+                  brand: { "@type": "Brand", name: "Full Vidros" },
+                  offers,
+                };
+              }
+              return {
+                "@type": "Service",
+                name: modelo.slug === "de-abrir" ? "Box de Abrir" : `Box ${modelo.name}`,
                 description: modelo.description,
-                brand: { "@type": "Brand", name: "Full Vidros" },
-              },
-              areaServed: "São Paulo, SP",
-            })),
+                provider: FULL_VIDROS_PROVIDER,
+              };
+            }),
           },
         }),
       },

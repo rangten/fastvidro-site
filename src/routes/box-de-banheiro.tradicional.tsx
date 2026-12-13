@@ -1,7 +1,8 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { ArrowLeft, Check, MessageCircle } from "lucide-react";
 import { SiteLayout } from "@/components/SiteLayout";
-import { WHATSAPP_NUMBER } from "@/lib/site";
+import { SITE_URL, WHATSAPP_NUMBER } from "@/lib/site";
+import { BOX_TRADICIONAL_OFFER } from "@/lib/priced-products";
 import cover from "@/assets/tradicional-cover.webp";
 import imgCanto from "@/assets/tradicional-canto.webp";
 import imgAbrir from "@/assets/tradicional-abrir.webp";
@@ -45,6 +46,19 @@ export const Route = createFileRoute("/box-de-banheiro/tradicional")({
       { name: "twitter:image", content: cover },
     ],
     links: [{ rel: "canonical", href: "/box-de-banheiro/tradicional" }],
+    scripts: [{
+      type: "application/ld+json",
+      children: JSON.stringify({
+        "@context": "https://schema.org",
+        "@type": "Product",
+        name: "Box Tradicional",
+        description: META_DESC,
+        image: new URL(cover, SITE_URL).href,
+        brand: { "@type": "Brand", name: "Full Vidros" },
+        url: `${SITE_URL}/box-de-banheiro/tradicional`,
+        offers: BOX_TRADICIONAL_OFFER,
+      }),
+    }],
   }),
   component: BoxTradicionalPage,
 });
