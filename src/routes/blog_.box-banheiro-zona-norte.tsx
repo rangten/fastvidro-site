@@ -102,8 +102,8 @@ loading="eager" fetchPriority="high" decoding="async"
               funcional para se tornar um espaço de relaxamento e valorização do imóvel.
             </p>
             <p>
-              Na Full Vidros, com nossa sólida tradição de mercado iniciada em 1995, estruturamos
-              uma operação logística e técnica focada em atender toda a Zona Norte de SP com
+              Na Full Vidros, reunimos a experiência de quem atua no mercado de vidraçaria desde
+              1991 e estruturamos uma operação logística e técnica focada em atender toda a Zona Norte de SP com
               agilidade e precisão milimétrica. Neste guia, vamos mostrar o que você deve levar em
               conta ao escolher seu box de vidro temperado e como transformar seu ambiente com
               total tranquilidade.

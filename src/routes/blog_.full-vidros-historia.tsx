@@ -9,18 +9,22 @@ export const Route = createFileRoute("/blog_/full-vidros-historia")({
     meta: [
       {
         title:
-          "Full Vidros: 30+ Anos em Vidros e Box de Banheiro em São Paulo",
+          "Full Vidros: Mais de 30 Anos de Experiência no Ramo de Vidros, Inovação e Soluções em Box de Banheiro em São Paulo",
       },
       {
         name: "description",
         content:
-          "Conheça a história da Full Vidros: mais de 30 anos no ramo do vidro em São Paulo, com box de banheiro, espelhos, portas e projetos sob medida.",
+          "Conheça a trajetória de quem atua com vidros desde 1991 e hoje comanda a Full Vidros. Mais de 30 anos de experiência no ramo, com box de banheiro, espelhos, portas e projetos sob medida em São Paulo.",
       },
-      { property: "og:title", content: "Full Vidros: 30+ Anos de História em Vidros e Box em SP" },
+      {
+        property: "og:title",
+        content:
+          "Full Vidros: Mais de 30 Anos de Experiência no Ramo de Vidros, Inovação e Soluções em Box de Banheiro em São Paulo",
+      },
       {
         property: "og:description",
         content:
-          "Trajetória, valores e linha completa de produtos da Full Vidros: box Secure, Flex, Elegance, espelhos, portas e mais.",
+          "Experiência de quem atua com vidros desde 1991, valores e linha completa de produtos da Full Vidros: box Secure, Flex, Elegance, espelhos, portas e mais.",
       },
       { property: "og:image", content: cover },
       { property: "og:type", content: "article" },
@@ -68,8 +72,8 @@ function Post() {
           </div>
 
           <h1 className="text-3xl sm:text-4xl lg:text-5xl font-black leading-[1.05] tracking-tight">
-            Full Vidros: Mais de 30 Anos de História, Inovação e Soluções em
-            Vidros e Box de Banheiro em São Paulo
+            Full Vidros: Mais de 30 Anos de Experiência no Ramo de Vidros,
+            Inovação e Soluções em Box de Banheiro em São Paulo
           </h1>
 
           <div className="prose-content mt-8 space-y-6 text-[17px] leading-relaxed text-foreground/90">
@@ -77,7 +81,7 @@ function Post() {
               A história da Full Vidros não é apenas sobre vender vidros; é sobre
               transformar ambientes e realizar sonhos com segurança e elegância.
               Com uma trajetória sólida e de muita dedicação, o proprietário da
-              Full Vidros atua no ramo do vidro desde <strong>1995</strong>. São
+              Full Vidros atua no ramo do vidro desde <strong>1991</strong>. São
               mais de três décadas de experiência prática, acompanhando a
               evolução do mercado e trazendo o que há de mais moderno para cada
               projeto.
@@ -178,7 +182,7 @@ function Post() {
             </h2>
             <p>
               Quando você escolhe a Full Vidros, você contrata a experiência de
-              quem entende do assunto desde <strong>1995</strong>. Unimos o
+              quem entende do assunto desde <strong>1991</strong>. Unimos o
               conhecimento técnico tradicional com as soluções mais modernas do
               mercado arquitetônico atual.
             </p>

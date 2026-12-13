@@ -7,7 +7,7 @@ import cover from "@/assets/blog-box-banheiro-santana-cover.webp";
 const TITLE =
   "Box de Banheiro em Vidro em Santana: Segurança e Elegância para Seu Projeto | Vidraçaria Santana";
 const DESC =
-  "Box de banheiro em vidro em Santana com a Full Vidros: vidro temperado Cebrace/Guardian 8mm, modelos sob medida e película Secure Box. Vidraçaria Santana desde 1995.";
+  "Box de banheiro em vidro em Santana com a Full Vidros: vidro temperado Cebrace/Guardian 8mm, modelos sob medida e película Secure Box. Vidraçaria em Santana com mais de 30 anos de experiência no ramo.";
 
 export const Route = createFileRoute("/blog_/box-banheiro-vidro-santana")({
   head: () => ({
@@ -99,8 +99,8 @@ function Post() {
               durabilidade que a sua família merece.
             </p>
             <p>
-              Na Full Vidros, trazemos a tradição de quem atua no mercado de{" "}
-              <strong>vidraçaria Santana</strong> desde 1995, entregando projetos
+              Na Full Vidros, trazemos a experiência de quem atua no mercado de{" "}
+              <strong>vidraçaria em Santana</strong> desde 1991, entregando projetos
               sob medida com instalação rápida e alto padrão de acabamento.
             </p>
 

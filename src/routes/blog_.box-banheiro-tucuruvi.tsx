@@ -95,7 +95,7 @@ function Post() {
             <p>
               Como o Tucuruvi é uma das regiões mais conectadas e em plena expansão residencial da
               Zona Norte, os projetos de arquitetura locais demandam um olhar técnico apurado. A
-              Full Vidros, com uma trajetória sólida no segmento de vidraçaria iniciada em 1995,
+              Full Vidros, comandada por quem atua no segmento de vidraçaria desde 1991,
               atende toda a região do Tucuruvi com equipes próprias, oferecendo o que há de melhor
               em vidros temperados de marcas líderes como <strong>Cebrace e Guardian</strong>.
             </p>
@@ -241,8 +241,8 @@ function Post() {
               📲 Solicite Seu Orçamento no Tucuruvi via WhatsApp!
             </h2>
             <p>
-              Conte com a experiência de quem é referência em vidros e boxes na Zona Norte de São
-              Paulo desde 1995. Clique no botão abaixo para chamar no WhatsApp agora mesmo e
+              Conte com a experiência de quem atua com vidros e boxes na Zona Norte de São
+              Paulo desde 1991. Clique no botão abaixo para chamar no WhatsApp agora mesmo e
               agende sua visita técnica de medição!
             </p>
           </div>

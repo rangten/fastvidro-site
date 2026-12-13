@@ -267,7 +267,7 @@ const posts: Array<{
     title:
       "Box de Banheiro em Vidro em Santana: Segurança e Elegância para Seu Projeto | Vidraçaria Santana",
     excerpt:
-      "Box de banheiro em vidro temperado em Santana com a Full Vidros: modelos sob medida, vidros Cebrace/Guardian e película Secure Box. Vidraçaria Santana desde 1995.",
+      "Box de banheiro em vidro temperado em Santana com a Full Vidros: modelos sob medida, vidros Cebrace/Guardian e película Secure Box. Vidraçaria em Santana com mais de 30 anos de experiência no ramo.",
     to: "/blog/box-banheiro-vidro-santana",
   },
   {
@@ -294,9 +294,9 @@ const posts: Array<{
     date: "Jun 2026",
     img: quemSomosImg,
     title:
-      "Full Vidros: Mais de 30 Anos de História, Inovação e Soluções em Vidros e Box de Banheiro em São Paulo",
+      "Full Vidros: Mais de 30 Anos de Experiência no Ramo de Vidros, Inovação e Soluções em Box de Banheiro em São Paulo",
     excerpt:
-      "Conheça a trajetória da Full Vidros desde 1995, nossos valores, a linha completa de produtos (Secure Box, Flex, Elegance, espelhos, portas) e as regiões de São Paulo onde atendemos com agilidade.",
+      "Conheça a trajetória de quem atua com vidros desde 1991 e hoje comanda a Full Vidros. Conheça também nossos valores, a linha completa de produtos (Secure Box, Flex, Elegance, espelhos, portas) e as regiões de São Paulo onde atendemos com agilidade.",
     to: "/blog/full-vidros-historia",
   },
 ];

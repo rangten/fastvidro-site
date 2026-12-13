@@ -94,7 +94,7 @@ function Post() {
             <p>
               Por ser uma região que une a tradição residencial a um forte desenvolvimento
               imobiliário vertical, a busca por serviços de vidraçaria com alto padrão técnico
-              disparou. A Full Vidros, atuando com excelência desde 1995, atende toda a Vila
+              disparou. A Full Vidros, comandada por quem atua com excelência no ramo de vidros desde 1991, atende toda a Vila
               Guilherme com frota própria e equipes de instalação altamente experientes, trabalhando
               exclusivamente com vidros das marcas globais <strong>Cebrace e Guardian</strong>.
             </p>
@@ -228,8 +228,8 @@ function Post() {
               📲 Solicite Seu Orçamento na Vila Guilherme via WhatsApp!
             </h2>
             <p>
-              Conte com a tradição de quem é referência em vidros e boxes na Zona Norte de São
-              Paulo desde 1995. Clique no botão abaixo para chamar no WhatsApp agora mesmo e
+              Conte com a experiência de quem atua com vidros e boxes na Zona Norte de São
+              Paulo desde 1991. Clique no botão abaixo para chamar no WhatsApp agora mesmo e
               agende a sua visita técnica de medição!
             </p>
           </div>

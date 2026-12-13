@@ -98,8 +98,8 @@ function Post() {
             <p>
               Por ser um bairro predominantemente residencial e de alto padrão,
               o perfil dos imóveis no Jardim São Paulo exige soluções que unam
-              estética impecável com engenharia de ponta. A Full Vidros, com sua
-              sólida tradição no mercado de vidraçaria desde 1995, atende a
+              estética impecável com engenharia de ponta. A Full Vidros, comandada
+              por quem atua no mercado de vidraçaria desde 1991, atende a
               região com uma estrutura logística e técnica focada em entregar
               projetos sob medida utilizando as melhores matérias-primas do
               mercado, como os vidros <strong>Cebrace e Guardian</strong>.
@@ -254,8 +254,8 @@ function Post() {
               📲 Solicite Seu Orçamento sem Compromisso no Jardim São Paulo
             </h2>
             <p>
-              Fale com quem é referência em vidraçaria e box na Zona Norte
-              desde 1995. Clique no botão abaixo para chamar no WhatsApp agora
+              Fale com quem tem mais de 30 anos de experiência em vidraçaria
+              e box na Zona Norte. Clique no botão abaixo para chamar no WhatsApp agora
               mesmo e agende a sua visita técnica de medição!
             </p>
           </div>

@@ -97,8 +97,8 @@ function Post() {
               Com o mercado imobiliário aquecido nessas localidades, as exigências por materiais
               duráveis de alta procedência (como as marcas globais{" "}
               <strong>Cebrace e Guardian</strong>) e por mão de obra técnica qualificada cresceram
-              consideravelmente. A Full Vidros, com sua sólida bagagem no mercado de vidraçaria
-              construída desde 1995, atende toda a região da Casa Verde e Imirim com frota própria
+              consideravelmente. A Full Vidros, comandada por quem atua no mercado de vidraçaria
+              desde 1991, atende toda a região da Casa Verde e Imirim com frota própria
               e equipes de instaladores altamente treinadas.
             </p>
             <p>
@@ -249,8 +249,8 @@ function Post() {
               📲 Solicite Seu Orçamento na Casa Verde e Imirim via WhatsApp!
             </h2>
             <p>
-              Conte com a tradição de quem é referência em vidros e boxes na Zona Norte de São
-              Paulo desde 1995. Clique no botão abaixo para chamar no WhatsApp agora mesmo e
+              Conte com a experiência de quem atua com vidros e boxes na Zona Norte de São
+              Paulo desde 1991. Clique no botão abaixo para chamar no WhatsApp agora mesmo e
               agende a sua visita técnica de medição!
             </p>
           </div>

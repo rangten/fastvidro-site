@@ -96,7 +96,7 @@ loading="eager" fetchPriority="high" decoding="async"
             </p>
             <p>
               Na Full Vidros, combinamos a tradição e a precisão técnica de quem atua no mercado de
-              box e vidros desde 1995. Ao longo de mais de três décadas, aprendemos que cada bairro
+              box e vidros desde 1991. Ao longo de mais de três décadas de experiência, aprendemos que cada bairro
               possui suas características de moradia — desde os amplos apartamentos próximos à
               Avenida Engenheiro Caetano Álvares até as casas tradicionais das ruas residenciais do
               Mandaqui. Para atender a essa demanda exigente com rapidez e pontualidade, preparamos
@@ -227,8 +227,8 @@ loading="eager" fetchPriority="high" decoding="async"
               que a água do seu chuveiro fique exatamente onde deve ficar.
             </p>
             <p>
-              Unimos essa precisão técnica, conquistada desde 1995, à agilidade logística que dá
-              nome à nossa marca. Atendemos a região do Mandaqui com agilidade, cumprindo prazos à
+              Unimos essa precisão técnica de quem atua no ramo desde 1991 ao atendimento ágil
+              da nossa equipe. Atendemos a região do Mandaqui com agilidade, cumprindo prazos à
               risca e mantendo uma instalação limpa, organizada e sem dores de cabeça para a sua
               obra.
             </p>

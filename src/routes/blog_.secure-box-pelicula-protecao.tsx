@@ -85,8 +85,9 @@ function Post() {
               película de segurança definitiva para box de vidro.
             </p>
             <p>
-              Muito além da estética, a nossa preocupação principal desde 1995 é
-              criar e oferecer soluções individuais para cada cliente. É por
+              Muito além da estética, a nossa preocupação, em mais de 30 anos de
+              experiência no ramo, sempre foi criar e oferecer soluções individuais
+              para cada cliente. É por
               isso que o sistema Secure Box se tornou um item indispensável para
               quem não abre mão da segurança de seus filhos, idosos e de toda a
               família na hora do banho.

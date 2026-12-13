@@ -37,3 +37,9 @@
 - [x] Remover o bloco "Agora somos Full Vidros" da seção Sobre da home, mantendo o botão "Fale com um especialista".
 - [x] Finalizar limpeza da marca antiga, padronizar canonical/og:url em www.fullvidros.com.br e validar amostras sem publicar.
 - [x] Servir a imagem padrão de compartilhamento pela pasta pública e eliminar referências ao endereço externo anterior, preservando as capas dos artigos.
+
+## Experiência do proprietário e autoria do blog
+- [x] Corrigir título, resumo e textos do artigo da história e do índice do blog.
+- [x] Reescrever as menções ao ano antigo nos artigos de bairro e Secure Box como experiência do proprietário desde 1991.
+- [x] Adicionar caixa reutilizável de autor/revisor a todos os 25 artigos existentes e aos próximos posts.
+- [x] Validar as páginas, varrer o ano antigo, "30 anos" e "três décadas" e preparar relatório sem publicar.
