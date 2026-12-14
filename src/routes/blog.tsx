@@ -27,6 +27,7 @@ import qualBoxImg from "@/assets/blog-qual-box-usar-cover.webp";
 import faqBoxImg from "@/assets/blog-faq-box-banheiro-cover.webp";
 import boxNobreImg from "@/assets/blog-box-nobre-ideia-glass-cover.webp";
 import boxFlexInoxImg from "@/assets/blog-box-flex-inox-cover.webp";
+import quantoCustaBoxImg from "@/assets/capa-artigo-quanto-custa-box.webp";
 import { ArrowRight, Calendar } from "lucide-react";
 import { waLink } from "@/lib/site";
 
@@ -50,6 +51,15 @@ const posts: Array<{
   excerpt: string;
   to?: string;
 }> = [
+  {
+    tag: "Box de Banheiro • Preços",
+    date: "14 de Dezembro de 2026",
+    img: quantoCustaBoxImg,
+    title: "Quanto Custa um Box de Banheiro em São Paulo?",
+    excerpt:
+      "Preços reais de partida em São Paulo: box incolor instalado a partir de 12x de R$ 89,99, articulado a partir de 12x de R$ 150 e o que faz o valor subir ou descer.",
+    to: "/blog/quanto-custa-box-banheiro-sao-paulo",
+  },
   {
     tag: "Box de Banheiro • Alto Padrão",
     date: "22 de Agosto de 2026",

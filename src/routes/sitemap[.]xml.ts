@@ -77,6 +77,7 @@ const BLOG_POSTS = [
   "faq-box-banheiro",
   "full-vidros-historia",
   "manutencao-box-banheiro",
+  "quanto-custa-box-banheiro-sao-paulo",
   "secure-box-pelicula-protecao",
 ];
 
