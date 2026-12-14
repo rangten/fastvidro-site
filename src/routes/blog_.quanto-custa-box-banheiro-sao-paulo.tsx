@@ -2,7 +2,7 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { MessageCircle, ArrowLeft, Calendar } from "lucide-react";
 import { SiteLayout } from "@/components/SiteLayout";
 import { waLink } from "@/lib/site";
-import cover from "@/assets/capa-artigo-quanto-custa-box-card.webp";
+import cover from "@/assets/capa-artigo-quanto-custa-box-16x10.webp";
 import fotoBox3FolhasTeto from "@/assets/artigo01-box-3-folhas-teto.webp";
 import fotoSecureBox from "@/assets/artigo01-box-secure-box.webp";
 import fotoPorta3Folhas from "@/assets/artigo01-porta-3-folhas.webp";
