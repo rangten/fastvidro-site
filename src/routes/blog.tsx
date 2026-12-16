@@ -28,6 +28,7 @@ import faqBoxImg from "@/assets/blog-faq-box-banheiro-cover.webp";
 import boxNobreImg from "@/assets/blog-box-nobre-ideia-glass-cover.webp";
 import boxFlexInoxImg from "@/assets/blog-box-flex-inox-cover.webp";
 import quantoCustaBoxImg from "@/assets/capa-artigo-quanto-custa-box-16x10.webp";
+import sacadaImg from "@/assets/capa-artigo-envidracamento-sacada-16x10.webp";
 import { ArrowRight, Calendar } from "lucide-react";
 import { waLink } from "@/lib/site";
 
@@ -51,6 +52,15 @@ const posts: Array<{
   excerpt: string;
   to?: string;
 }> = [
+  {
+    tag: "Projetos • Sacadas",
+    date: "16 de Dezembro de 2026",
+    img: sacadaImg,
+    title: "Envidraçamento de Sacada em São Paulo: Preço, Prazo e Regras do Condomínio",
+    excerpt:
+      "Envidraçamento de sacada sob medida em São Paulo: o que forma o preço, como funciona o sistema retrátil, o que o condomínio exige e como pedir orçamento.",
+    to: "/blog/envidracamento-de-sacada-sao-paulo",
+  },
   {
     tag: "Box de Banheiro • Preços",
     date: "14 de Dezembro de 2026",

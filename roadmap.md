@@ -49,3 +49,6 @@
 - [x] Completar os três Products com preço total e imagem; converter os demais modelos em Services sem offers nem avaliações.
 - [x] Exibir Espelhos e Espelhos LED separadamente no menu desktop e mobile, removendo o dropdown.
 - [x] Testar preços, esquemas, banners, links e menu em desktop/mobile; validar a prévia sem publicar.
+
+## Blog
+- [ ] Artigo Envidraçamento de Sacada em São Paulo: pronto na prévia, publicar após aprovação do cliente.

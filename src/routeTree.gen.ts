@@ -37,6 +37,7 @@ import { Route as BlogComoLimparBoxBanheiroRouteImport } from './routes/blog_.co
 import { Route as BlogComoMedirBoxBanheiroRouteImport } from './routes/blog_.como-medir-box-banheiro'
 import { Route as BlogComoSaberQualBoxUsarRouteImport } from './routes/blog_.como-saber-qual-box-usar'
 import { Route as BlogCorBoxIncolorFumeVerdeBronzeRouteImport } from './routes/blog_.cor-box-incolor-fume-verde-bronze'
+import { Route as BlogEnvidracamentoDeSacadaSaoPauloRouteImport } from './routes/blog_.envidracamento-de-sacada-sao-paulo'
 import { Route as BlogEspelhosLedSobMedidaRouteImport } from './routes/blog_.espelhos-led-sob-medida'
 import { Route as BlogFaqBoxBanheiroRouteImport } from './routes/blog_.faq-box-banheiro'
 import { Route as BlogFullVidrosHistoriaRouteImport } from './routes/blog_.full-vidros-historia'
@@ -238,6 +239,12 @@ const BlogCorBoxIncolorFumeVerdeBronzeRoute =
   BlogCorBoxIncolorFumeVerdeBronzeRouteImport.update({
     id: '/blog_/cor-box-incolor-fume-verde-bronze',
     path: '/blog/cor-box-incolor-fume-verde-bronze',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const BlogEnvidracamentoDeSacadaSaoPauloRoute =
+  BlogEnvidracamentoDeSacadaSaoPauloRouteImport.update({
+    id: '/blog_/envidracamento-de-sacada-sao-paulo',
+    path: '/blog/envidracamento-de-sacada-sao-paulo',
     getParentRoute: () => rootRouteImport,
   } as any)
 const BlogEspelhosLedSobMedidaRoute =
@@ -516,6 +523,7 @@ export interface FileRoutesByFullPath {
   '/blog/como-medir-box-banheiro': typeof BlogComoMedirBoxBanheiroRoute
   '/blog/como-saber-qual-box-usar': typeof BlogComoSaberQualBoxUsarRoute
   '/blog/cor-box-incolor-fume-verde-bronze': typeof BlogCorBoxIncolorFumeVerdeBronzeRoute
+  '/blog/envidracamento-de-sacada-sao-paulo': typeof BlogEnvidracamentoDeSacadaSaoPauloRoute
   '/blog/espelhos-led-sob-medida': typeof BlogEspelhosLedSobMedidaRoute
   '/blog/faq-box-banheiro': typeof BlogFaqBoxBanheiroRoute
   '/blog/full-vidros-historia': typeof BlogFullVidrosHistoriaRoute
@@ -594,6 +602,7 @@ export interface FileRoutesByTo {
   '/blog/como-medir-box-banheiro': typeof BlogComoMedirBoxBanheiroRoute
   '/blog/como-saber-qual-box-usar': typeof BlogComoSaberQualBoxUsarRoute
   '/blog/cor-box-incolor-fume-verde-bronze': typeof BlogCorBoxIncolorFumeVerdeBronzeRoute
+  '/blog/envidracamento-de-sacada-sao-paulo': typeof BlogEnvidracamentoDeSacadaSaoPauloRoute
   '/blog/espelhos-led-sob-medida': typeof BlogEspelhosLedSobMedidaRoute
   '/blog/faq-box-banheiro': typeof BlogFaqBoxBanheiroRoute
   '/blog/full-vidros-historia': typeof BlogFullVidrosHistoriaRoute
@@ -673,6 +682,7 @@ export interface FileRoutesById {
   '/blog_/como-medir-box-banheiro': typeof BlogComoMedirBoxBanheiroRoute
   '/blog_/como-saber-qual-box-usar': typeof BlogComoSaberQualBoxUsarRoute
   '/blog_/cor-box-incolor-fume-verde-bronze': typeof BlogCorBoxIncolorFumeVerdeBronzeRoute
+  '/blog_/envidracamento-de-sacada-sao-paulo': typeof BlogEnvidracamentoDeSacadaSaoPauloRoute
   '/blog_/espelhos-led-sob-medida': typeof BlogEspelhosLedSobMedidaRoute
   '/blog_/faq-box-banheiro': typeof BlogFaqBoxBanheiroRoute
   '/blog_/full-vidros-historia': typeof BlogFullVidrosHistoriaRoute
@@ -753,6 +763,7 @@ export interface FileRouteTypes {
     | '/blog/como-medir-box-banheiro'
     | '/blog/como-saber-qual-box-usar'
     | '/blog/cor-box-incolor-fume-verde-bronze'
+    | '/blog/envidracamento-de-sacada-sao-paulo'
     | '/blog/espelhos-led-sob-medida'
     | '/blog/faq-box-banheiro'
     | '/blog/full-vidros-historia'
@@ -831,6 +842,7 @@ export interface FileRouteTypes {
     | '/blog/como-medir-box-banheiro'
     | '/blog/como-saber-qual-box-usar'
     | '/blog/cor-box-incolor-fume-verde-bronze'
+    | '/blog/envidracamento-de-sacada-sao-paulo'
     | '/blog/espelhos-led-sob-medida'
     | '/blog/faq-box-banheiro'
     | '/blog/full-vidros-historia'
@@ -909,6 +921,7 @@ export interface FileRouteTypes {
     | '/blog_/como-medir-box-banheiro'
     | '/blog_/como-saber-qual-box-usar'
     | '/blog_/cor-box-incolor-fume-verde-bronze'
+    | '/blog_/envidracamento-de-sacada-sao-paulo'
     | '/blog_/espelhos-led-sob-medida'
     | '/blog_/faq-box-banheiro'
     | '/blog_/full-vidros-historia'
@@ -988,6 +1001,7 @@ export interface RootRouteChildren {
   BlogComoMedirBoxBanheiroRoute: typeof BlogComoMedirBoxBanheiroRoute
   BlogComoSaberQualBoxUsarRoute: typeof BlogComoSaberQualBoxUsarRoute
   BlogCorBoxIncolorFumeVerdeBronzeRoute: typeof BlogCorBoxIncolorFumeVerdeBronzeRoute
+  BlogEnvidracamentoDeSacadaSaoPauloRoute: typeof BlogEnvidracamentoDeSacadaSaoPauloRoute
   BlogEspelhosLedSobMedidaRoute: typeof BlogEspelhosLedSobMedidaRoute
   BlogFaqBoxBanheiroRoute: typeof BlogFaqBoxBanheiroRoute
   BlogFullVidrosHistoriaRoute: typeof BlogFullVidrosHistoriaRoute
@@ -1234,6 +1248,13 @@ declare module '@tanstack/react-router' {
       path: '/blog/cor-box-incolor-fume-verde-bronze'
       fullPath: '/blog/cor-box-incolor-fume-verde-bronze'
       preLoaderRoute: typeof BlogCorBoxIncolorFumeVerdeBronzeRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/blog_/envidracamento-de-sacada-sao-paulo': {
+      id: '/blog_/envidracamento-de-sacada-sao-paulo'
+      path: '/blog/envidracamento-de-sacada-sao-paulo'
+      fullPath: '/blog/envidracamento-de-sacada-sao-paulo'
+      preLoaderRoute: typeof BlogEnvidracamentoDeSacadaSaoPauloRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/blog_/espelhos-led-sob-medida': {
@@ -1604,6 +1625,8 @@ const rootRouteChildren: RootRouteChildren = {
   BlogComoMedirBoxBanheiroRoute: BlogComoMedirBoxBanheiroRoute,
   BlogComoSaberQualBoxUsarRoute: BlogComoSaberQualBoxUsarRoute,
   BlogCorBoxIncolorFumeVerdeBronzeRoute: BlogCorBoxIncolorFumeVerdeBronzeRoute,
+  BlogEnvidracamentoDeSacadaSaoPauloRoute:
+    BlogEnvidracamentoDeSacadaSaoPauloRoute,
   BlogEspelhosLedSobMedidaRoute: BlogEspelhosLedSobMedidaRoute,
   BlogFaqBoxBanheiroRoute: BlogFaqBoxBanheiroRoute,
   BlogFullVidrosHistoriaRoute: BlogFullVidrosHistoriaRoute,
