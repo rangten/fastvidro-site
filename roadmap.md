@@ -52,3 +52,6 @@
 
 ## Blog
 - [ ] Artigo Envidraçamento de Sacada em São Paulo: pronto na prévia, publicar após aprovação do cliente.
+
+- [x] Artigo Espelho com LED para Banheiro Pequeno: texto, capa, fotos, autoria, links e prévia verificados.
+- [ ] Publicar o artigo Espelho com LED somente após autorização do cliente.

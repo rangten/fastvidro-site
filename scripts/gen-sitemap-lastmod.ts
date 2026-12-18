@@ -8,12 +8,10 @@ const files = [
   "src/lib/bairros.ts",
   "src/lib/catalog.ts",
 ];
-const today = new Date().toISOString().slice(0, 10);
 const out: Record<string, string> = {};
 for (const f of files) {
-  const dirty = execSync(`git status --porcelain -- "${f}"`).toString().trim();
-  const date = dirty ? today : execSync(`git log -1 --format=%cs -- "${f}"`).toString().trim();
-  out[f.replace(/^src\//, "")] = date || today;
+  const date = execSync(`git log -1 --format=%cs -- "${f}"`).toString().trim();
+  if (date) out[f.replace(/^src\//, "")] = date;
 }
 writeFileSync("src/lib/sitemap-lastmod.json", JSON.stringify(out, null, 2) + "\n");
 console.log(`lastmod: ${Object.keys(out).length} arquivos`);

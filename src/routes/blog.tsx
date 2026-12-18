@@ -28,6 +28,7 @@ import faqBoxImg from "@/assets/blog-faq-box-banheiro-cover.webp";
 import boxNobreImg from "@/assets/blog-box-nobre-ideia-glass-cover.webp";
 import boxFlexInoxImg from "@/assets/blog-box-flex-inox-cover.webp";
 import quantoCustaBoxImg from "@/assets/capa-artigo-quanto-custa-box-16x10.webp";
+import espelhoBanheiroImg from "@/assets/capa-artigo-espelho-led-banheiro-pequeno-16x10.webp";
 import sacadaImg from "@/assets/capa-artigo-envidracamento-sacada-16x10.webp";
 import { ArrowRight, Calendar } from "lucide-react";
 import { waLink } from "@/lib/site";
@@ -52,6 +53,14 @@ const posts: Array<{
   excerpt: string;
   to?: string;
 }> = [
+  {
+    tag: "Espelhos LED",
+    date: "18 de Dezembro de 2026",
+    img: espelhoBanheiroImg,
+    title: "Espelho com LED para Banheiro Pequeno: Tamanhos e Onde Instalar",
+    excerpt: "Espelho com LED sob medida para banheiro pequeno em São Paulo: tamanho certo para a bancada, altura de instalação, ponto de energia e como pedir orçamento.",
+    to: "/blog/espelho-com-led-banheiro-pequeno",
+  },
   {
     tag: "Projetos • Sacadas",
     date: "16 de Dezembro de 2026",

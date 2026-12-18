@@ -74,6 +74,7 @@ const BLOG_POSTS = [
   "como-saber-qual-box-usar",
   "cor-box-incolor-fume-verde-bronze",
   "envidracamento-de-sacada-sao-paulo",
+  "espelho-com-led-banheiro-pequeno",
   "espelhos-led-sob-medida",
   "faq-box-banheiro",
   "full-vidros-historia",
