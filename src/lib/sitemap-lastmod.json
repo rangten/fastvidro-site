@@ -1,7 +1,7 @@
 {
   "routes/README.md": "2025-01-01",
   "routes/__root.tsx": "2026-12-09",
-  "routes/blog.tsx": "2026-12-18",
+  "routes/blog.tsx": "2026-12-21",
   "routes/blog_.alerta-seguranca-box-travando.tsx": "2026-12-12",
   "routes/blog_.box-3-folhas-sistema-versatik.tsx": "2026-12-07",
   "routes/blog_.box-abrir-vs-correr.tsx": "2026-12-12",
@@ -23,6 +23,7 @@
   "routes/blog_.como-saber-qual-box-usar.tsx": "2026-12-12",
   "routes/blog_.cor-box-incolor-fume-verde-bronze.tsx": "2026-12-07",
   "routes/blog_.envidracamento-de-sacada-sao-paulo.tsx": "2026-12-16",
+  "routes/blog_.espelho-com-led-banheiro-pequeno.tsx": "2026-12-18",
   "routes/blog_.espelhos-led-sob-medida.tsx": "2026-12-07",
   "routes/blog_.faq-box-banheiro.tsx": "2026-12-12",
   "routes/blog_.full-vidros-historia.tsx": "2026-12-13",
@@ -77,8 +78,8 @@
   "routes/projetos.residencial.tsx": "2026-12-07",
   "routes/secure-box.$bairro.tsx": "2026-12-07",
   "routes/servicos.$bairro.tsx": "2026-12-07",
-  "routes/sitemap[.]xml.ts": "2026-12-18",
-  "routes/blog_.espelho-com-led-banheiro-pequeno.tsx": "2026-12-18",
+  "routes/sitemap[.]xml.ts": "2026-12-21",
+  "routes/blog_.box-ate-o-teto-quando-vale-a-pena.tsx": "2026-12-21",
   "lib/bairros.ts": "2026-12-07",
   "lib/catalog.ts": "2026-12-07"
 }
