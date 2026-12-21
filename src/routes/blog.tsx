@@ -29,6 +29,7 @@ import boxNobreImg from "@/assets/blog-box-nobre-ideia-glass-cover.webp";
 import boxFlexInoxImg from "@/assets/blog-box-flex-inox-cover.webp";
 import quantoCustaBoxImg from "@/assets/capa-artigo-quanto-custa-box-16x10.webp";
 import espelhoBanheiroImg from "@/assets/capa-artigo-espelho-led-banheiro-pequeno-16x10.webp";
+import boxAteTetoImg from "@/assets/capa-artigo-box-ate-o-teto-16x10.webp";
 import sacadaImg from "@/assets/capa-artigo-envidracamento-sacada-16x10.webp";
 import { ArrowRight, Calendar } from "lucide-react";
 import { waLink } from "@/lib/site";
@@ -53,6 +54,14 @@ const posts: Array<{
   excerpt: string;
   to?: string;
 }> = [
+  {
+    tag: "Box de Banheiro",
+    date: "21 de Dezembro de 2026",
+    img: boxAteTetoImg,
+    title: "Box Até o Teto: Quando Vale a Pena (e Quando Não)",
+    excerpt: "Box de banheiro até o teto em São Paulo: só vale com janela dentro do box, para o vapor não dissipar. Veja quando usar, cuidados e acabamentos.",
+    to: "/blog/box-ate-o-teto-quando-vale-a-pena",
+  },
   {
     tag: "Espelhos LED",
     date: "18 de Dezembro de 2026",

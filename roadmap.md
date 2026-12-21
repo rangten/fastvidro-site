@@ -55,3 +55,6 @@
 
 - [x] Artigo Espelho com LED para Banheiro Pequeno: texto, capa, fotos, autoria, links e prévia verificados.
 - [ ] Publicar o artigo Espelho com LED somente após autorização do cliente.
+
+- [x] Artigo Box Até o Teto: texto, fotos originais, card inteiro, autoria, links e prévia conferidos.
+- [ ] Publicar o artigo Box Até o Teto somente após confirmação do cliente.

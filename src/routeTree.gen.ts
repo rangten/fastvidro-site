@@ -20,6 +20,7 @@ import { Route as SitemapDotxmlRouteImport } from './routes/sitemap[.]xml'
 import { Route as BlogAlertaSegurancaBoxTravandoRouteImport } from './routes/blog_.alerta-seguranca-box-travando'
 import { Route as BlogBox3FolhasSistemaVersatikRouteImport } from './routes/blog_.box-3-folhas-sistema-versatik'
 import { Route as BlogBoxAbrirVsCorrerRouteImport } from './routes/blog_.box-abrir-vs-correr'
+import { Route as BlogBoxAteOTetoQuandoValeAPenaRouteImport } from './routes/blog_.box-ate-o-teto-quando-vale-a-pena'
 import { Route as BlogBoxBanheiroCasaVerdeImirimRouteImport } from './routes/blog_.box-banheiro-casa-verde-imirim'
 import { Route as BlogBoxBanheiroJardimSaoPauloRouteImport } from './routes/blog_.box-banheiro-jardim-sao-paulo'
 import { Route as BlogBoxBanheiroMandaquiRouteImport } from './routes/blog_.box-banheiro-mandaqui'
@@ -145,6 +146,12 @@ const BlogBoxAbrirVsCorrerRoute = BlogBoxAbrirVsCorrerRouteImport.update({
   path: '/blog/box-abrir-vs-correr',
   getParentRoute: () => rootRouteImport,
 } as any)
+const BlogBoxAteOTetoQuandoValeAPenaRoute =
+  BlogBoxAteOTetoQuandoValeAPenaRouteImport.update({
+    id: '/blog_/box-ate-o-teto-quando-vale-a-pena',
+    path: '/blog/box-ate-o-teto-quando-vale-a-pena',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const BlogBoxBanheiroCasaVerdeImirimRoute =
   BlogBoxBanheiroCasaVerdeImirimRouteImport.update({
     id: '/blog_/box-banheiro-casa-verde-imirim',
@@ -513,6 +520,7 @@ export interface FileRoutesByFullPath {
   '/blog/alerta-seguranca-box-travando': typeof BlogAlertaSegurancaBoxTravandoRoute
   '/blog/box-3-folhas-sistema-versatik': typeof BlogBox3FolhasSistemaVersatikRoute
   '/blog/box-abrir-vs-correr': typeof BlogBoxAbrirVsCorrerRoute
+  '/blog/box-ate-o-teto-quando-vale-a-pena': typeof BlogBoxAteOTetoQuandoValeAPenaRoute
   '/blog/box-banheiro-casa-verde-imirim': typeof BlogBoxBanheiroCasaVerdeImirimRoute
   '/blog/box-banheiro-jardim-sao-paulo': typeof BlogBoxBanheiroJardimSaoPauloRoute
   '/blog/box-banheiro-mandaqui': typeof BlogBoxBanheiroMandaquiRoute
@@ -593,6 +601,7 @@ export interface FileRoutesByTo {
   '/blog/alerta-seguranca-box-travando': typeof BlogAlertaSegurancaBoxTravandoRoute
   '/blog/box-3-folhas-sistema-versatik': typeof BlogBox3FolhasSistemaVersatikRoute
   '/blog/box-abrir-vs-correr': typeof BlogBoxAbrirVsCorrerRoute
+  '/blog/box-ate-o-teto-quando-vale-a-pena': typeof BlogBoxAteOTetoQuandoValeAPenaRoute
   '/blog/box-banheiro-casa-verde-imirim': typeof BlogBoxBanheiroCasaVerdeImirimRoute
   '/blog/box-banheiro-jardim-sao-paulo': typeof BlogBoxBanheiroJardimSaoPauloRoute
   '/blog/box-banheiro-mandaqui': typeof BlogBoxBanheiroMandaquiRoute
@@ -674,6 +683,7 @@ export interface FileRoutesById {
   '/blog_/alerta-seguranca-box-travando': typeof BlogAlertaSegurancaBoxTravandoRoute
   '/blog_/box-3-folhas-sistema-versatik': typeof BlogBox3FolhasSistemaVersatikRoute
   '/blog_/box-abrir-vs-correr': typeof BlogBoxAbrirVsCorrerRoute
+  '/blog_/box-ate-o-teto-quando-vale-a-pena': typeof BlogBoxAteOTetoQuandoValeAPenaRoute
   '/blog_/box-banheiro-casa-verde-imirim': typeof BlogBoxBanheiroCasaVerdeImirimRoute
   '/blog_/box-banheiro-jardim-sao-paulo': typeof BlogBoxBanheiroJardimSaoPauloRoute
   '/blog_/box-banheiro-mandaqui': typeof BlogBoxBanheiroMandaquiRoute
@@ -756,6 +766,7 @@ export interface FileRouteTypes {
     | '/blog/alerta-seguranca-box-travando'
     | '/blog/box-3-folhas-sistema-versatik'
     | '/blog/box-abrir-vs-correr'
+    | '/blog/box-ate-o-teto-quando-vale-a-pena'
     | '/blog/box-banheiro-casa-verde-imirim'
     | '/blog/box-banheiro-jardim-sao-paulo'
     | '/blog/box-banheiro-mandaqui'
@@ -836,6 +847,7 @@ export interface FileRouteTypes {
     | '/blog/alerta-seguranca-box-travando'
     | '/blog/box-3-folhas-sistema-versatik'
     | '/blog/box-abrir-vs-correr'
+    | '/blog/box-ate-o-teto-quando-vale-a-pena'
     | '/blog/box-banheiro-casa-verde-imirim'
     | '/blog/box-banheiro-jardim-sao-paulo'
     | '/blog/box-banheiro-mandaqui'
@@ -916,6 +928,7 @@ export interface FileRouteTypes {
     | '/blog_/alerta-seguranca-box-travando'
     | '/blog_/box-3-folhas-sistema-versatik'
     | '/blog_/box-abrir-vs-correr'
+    | '/blog_/box-ate-o-teto-quando-vale-a-pena'
     | '/blog_/box-banheiro-casa-verde-imirim'
     | '/blog_/box-banheiro-jardim-sao-paulo'
     | '/blog_/box-banheiro-mandaqui'
@@ -997,6 +1010,7 @@ export interface RootRouteChildren {
   BlogAlertaSegurancaBoxTravandoRoute: typeof BlogAlertaSegurancaBoxTravandoRoute
   BlogBox3FolhasSistemaVersatikRoute: typeof BlogBox3FolhasSistemaVersatikRoute
   BlogBoxAbrirVsCorrerRoute: typeof BlogBoxAbrirVsCorrerRoute
+  BlogBoxAteOTetoQuandoValeAPenaRoute: typeof BlogBoxAteOTetoQuandoValeAPenaRoute
   BlogBoxBanheiroCasaVerdeImirimRoute: typeof BlogBoxBanheiroCasaVerdeImirimRoute
   BlogBoxBanheiroJardimSaoPauloRoute: typeof BlogBoxBanheiroJardimSaoPauloRoute
   BlogBoxBanheiroMandaquiRoute: typeof BlogBoxBanheiroMandaquiRoute
@@ -1143,6 +1157,13 @@ declare module '@tanstack/react-router' {
       path: '/blog/box-abrir-vs-correr'
       fullPath: '/blog/box-abrir-vs-correr'
       preLoaderRoute: typeof BlogBoxAbrirVsCorrerRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/blog_/box-ate-o-teto-quando-vale-a-pena': {
+      id: '/blog_/box-ate-o-teto-quando-vale-a-pena'
+      path: '/blog/box-ate-o-teto-quando-vale-a-pena'
+      fullPath: '/blog/box-ate-o-teto-quando-vale-a-pena'
+      preLoaderRoute: typeof BlogBoxAteOTetoQuandoValeAPenaRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/blog_/box-banheiro-casa-verde-imirim': {
@@ -1629,6 +1650,7 @@ const rootRouteChildren: RootRouteChildren = {
   BlogAlertaSegurancaBoxTravandoRoute: BlogAlertaSegurancaBoxTravandoRoute,
   BlogBox3FolhasSistemaVersatikRoute: BlogBox3FolhasSistemaVersatikRoute,
   BlogBoxAbrirVsCorrerRoute: BlogBoxAbrirVsCorrerRoute,
+  BlogBoxAteOTetoQuandoValeAPenaRoute: BlogBoxAteOTetoQuandoValeAPenaRoute,
   BlogBoxBanheiroCasaVerdeImirimRoute: BlogBoxBanheiroCasaVerdeImirimRoute,
   BlogBoxBanheiroJardimSaoPauloRoute: BlogBoxBanheiroJardimSaoPauloRoute,
   BlogBoxBanheiroMandaquiRoute: BlogBoxBanheiroMandaquiRoute,
