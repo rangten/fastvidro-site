@@ -1,10 +1,11 @@
 {
   "routes/README.md": "2025-01-01",
   "routes/__root.tsx": "2026-12-09",
-  "routes/blog.tsx": "2026-12-21",
+  "routes/blog.tsx": "2026-12-24",
   "routes/blog_.alerta-seguranca-box-travando.tsx": "2026-12-12",
   "routes/blog_.box-3-folhas-sistema-versatik.tsx": "2026-12-07",
   "routes/blog_.box-abrir-vs-correr.tsx": "2026-12-12",
+  "routes/blog_.box-ate-o-teto-quando-vale-a-pena.tsx": "2026-12-21",
   "routes/blog_.box-banheiro-casa-verde-imirim.tsx": "2026-12-13",
   "routes/blog_.box-banheiro-jardim-sao-paulo.tsx": "2026-12-13",
   "routes/blog_.box-banheiro-mandaqui.tsx": "2026-12-13",
@@ -78,8 +79,8 @@
   "routes/projetos.residencial.tsx": "2026-12-07",
   "routes/secure-box.$bairro.tsx": "2026-12-07",
   "routes/servicos.$bairro.tsx": "2026-12-07",
-  "routes/sitemap[.]xml.ts": "2026-12-21",
-  "routes/blog_.box-ate-o-teto-quando-vale-a-pena.tsx": "2026-12-21",
+  "routes/sitemap[.]xml.ts": "2026-12-24",
+  "routes/blog_.porta-de-vidro-para-cozinha.tsx": "2026-12-24",
   "lib/bairros.ts": "2026-12-07",
   "lib/catalog.ts": "2026-12-07"
 }
