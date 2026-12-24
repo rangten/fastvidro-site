@@ -44,6 +44,7 @@ import { Route as BlogEspelhosLedSobMedidaRouteImport } from './routes/blog_.esp
 import { Route as BlogFaqBoxBanheiroRouteImport } from './routes/blog_.faq-box-banheiro'
 import { Route as BlogFullVidrosHistoriaRouteImport } from './routes/blog_.full-vidros-historia'
 import { Route as BlogManutencaoBoxBanheiroRouteImport } from './routes/blog_.manutencao-box-banheiro'
+import { Route as BlogPortaDeVidroParaCozinhaRouteImport } from './routes/blog_.porta-de-vidro-para-cozinha'
 import { Route as BlogQuantoCustaBoxBanheiroSaoPauloRouteImport } from './routes/blog_.quanto-custa-box-banheiro-sao-paulo'
 import { Route as BlogSecureBoxPeliculaProtecaoRouteImport } from './routes/blog_.secure-box-pelicula-protecao'
 import { Route as BoxDeBanheiroIndexRouteImport } from './routes/box-de-banheiro.index'
@@ -281,6 +282,12 @@ const BlogManutencaoBoxBanheiroRoute =
   BlogManutencaoBoxBanheiroRouteImport.update({
     id: '/blog_/manutencao-box-banheiro',
     path: '/blog/manutencao-box-banheiro',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const BlogPortaDeVidroParaCozinhaRoute =
+  BlogPortaDeVidroParaCozinhaRouteImport.update({
+    id: '/blog_/porta-de-vidro-para-cozinha',
+    path: '/blog/porta-de-vidro-para-cozinha',
     getParentRoute: () => rootRouteImport,
   } as any)
 const BlogQuantoCustaBoxBanheiroSaoPauloRoute =
@@ -544,6 +551,7 @@ export interface FileRoutesByFullPath {
   '/blog/faq-box-banheiro': typeof BlogFaqBoxBanheiroRoute
   '/blog/full-vidros-historia': typeof BlogFullVidrosHistoriaRoute
   '/blog/manutencao-box-banheiro': typeof BlogManutencaoBoxBanheiroRoute
+  '/blog/porta-de-vidro-para-cozinha': typeof BlogPortaDeVidroParaCozinhaRoute
   '/blog/quanto-custa-box-banheiro-sao-paulo': typeof BlogQuantoCustaBoxBanheiroSaoPauloRoute
   '/blog/secure-box-pelicula-protecao': typeof BlogSecureBoxPeliculaProtecaoRoute
   '/box-de-banheiro/$modelo': typeof BoxDeBanheiroModeloRoute
@@ -625,6 +633,7 @@ export interface FileRoutesByTo {
   '/blog/faq-box-banheiro': typeof BlogFaqBoxBanheiroRoute
   '/blog/full-vidros-historia': typeof BlogFullVidrosHistoriaRoute
   '/blog/manutencao-box-banheiro': typeof BlogManutencaoBoxBanheiroRoute
+  '/blog/porta-de-vidro-para-cozinha': typeof BlogPortaDeVidroParaCozinhaRoute
   '/blog/quanto-custa-box-banheiro-sao-paulo': typeof BlogQuantoCustaBoxBanheiroSaoPauloRoute
   '/blog/secure-box-pelicula-protecao': typeof BlogSecureBoxPeliculaProtecaoRoute
   '/box-de-banheiro/$modelo': typeof BoxDeBanheiroModeloRoute
@@ -707,6 +716,7 @@ export interface FileRoutesById {
   '/blog_/faq-box-banheiro': typeof BlogFaqBoxBanheiroRoute
   '/blog_/full-vidros-historia': typeof BlogFullVidrosHistoriaRoute
   '/blog_/manutencao-box-banheiro': typeof BlogManutencaoBoxBanheiroRoute
+  '/blog_/porta-de-vidro-para-cozinha': typeof BlogPortaDeVidroParaCozinhaRoute
   '/blog_/quanto-custa-box-banheiro-sao-paulo': typeof BlogQuantoCustaBoxBanheiroSaoPauloRoute
   '/blog_/secure-box-pelicula-protecao': typeof BlogSecureBoxPeliculaProtecaoRoute
   '/box-de-banheiro/$modelo': typeof BoxDeBanheiroModeloRoute
@@ -790,6 +800,7 @@ export interface FileRouteTypes {
     | '/blog/faq-box-banheiro'
     | '/blog/full-vidros-historia'
     | '/blog/manutencao-box-banheiro'
+    | '/blog/porta-de-vidro-para-cozinha'
     | '/blog/quanto-custa-box-banheiro-sao-paulo'
     | '/blog/secure-box-pelicula-protecao'
     | '/box-de-banheiro/$modelo'
@@ -871,6 +882,7 @@ export interface FileRouteTypes {
     | '/blog/faq-box-banheiro'
     | '/blog/full-vidros-historia'
     | '/blog/manutencao-box-banheiro'
+    | '/blog/porta-de-vidro-para-cozinha'
     | '/blog/quanto-custa-box-banheiro-sao-paulo'
     | '/blog/secure-box-pelicula-protecao'
     | '/box-de-banheiro/$modelo'
@@ -952,6 +964,7 @@ export interface FileRouteTypes {
     | '/blog_/faq-box-banheiro'
     | '/blog_/full-vidros-historia'
     | '/blog_/manutencao-box-banheiro'
+    | '/blog_/porta-de-vidro-para-cozinha'
     | '/blog_/quanto-custa-box-banheiro-sao-paulo'
     | '/blog_/secure-box-pelicula-protecao'
     | '/box-de-banheiro/$modelo'
@@ -1034,6 +1047,7 @@ export interface RootRouteChildren {
   BlogFaqBoxBanheiroRoute: typeof BlogFaqBoxBanheiroRoute
   BlogFullVidrosHistoriaRoute: typeof BlogFullVidrosHistoriaRoute
   BlogManutencaoBoxBanheiroRoute: typeof BlogManutencaoBoxBanheiroRoute
+  BlogPortaDeVidroParaCozinhaRoute: typeof BlogPortaDeVidroParaCozinhaRoute
   BlogQuantoCustaBoxBanheiroSaoPauloRoute: typeof BlogQuantoCustaBoxBanheiroSaoPauloRoute
   BlogSecureBoxPeliculaProtecaoRoute: typeof BlogSecureBoxPeliculaProtecaoRoute
   BoxDeBanheiroModeloRoute: typeof BoxDeBanheiroModeloRoute
@@ -1325,6 +1339,13 @@ declare module '@tanstack/react-router' {
       path: '/blog/manutencao-box-banheiro'
       fullPath: '/blog/manutencao-box-banheiro'
       preLoaderRoute: typeof BlogManutencaoBoxBanheiroRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/blog_/porta-de-vidro-para-cozinha': {
+      id: '/blog_/porta-de-vidro-para-cozinha'
+      path: '/blog/porta-de-vidro-para-cozinha'
+      fullPath: '/blog/porta-de-vidro-para-cozinha'
+      preLoaderRoute: typeof BlogPortaDeVidroParaCozinhaRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/blog_/quanto-custa-box-banheiro-sao-paulo': {
@@ -1675,6 +1696,7 @@ const rootRouteChildren: RootRouteChildren = {
   BlogFaqBoxBanheiroRoute: BlogFaqBoxBanheiroRoute,
   BlogFullVidrosHistoriaRoute: BlogFullVidrosHistoriaRoute,
   BlogManutencaoBoxBanheiroRoute: BlogManutencaoBoxBanheiroRoute,
+  BlogPortaDeVidroParaCozinhaRoute: BlogPortaDeVidroParaCozinhaRoute,
   BlogQuantoCustaBoxBanheiroSaoPauloRoute:
     BlogQuantoCustaBoxBanheiroSaoPauloRoute,
   BlogSecureBoxPeliculaProtecaoRoute: BlogSecureBoxPeliculaProtecaoRoute,

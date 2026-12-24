@@ -58,3 +58,6 @@
 
 - [x] Artigo Box Até o Teto: texto, fotos originais, card inteiro, autoria, links e prévia conferidos.
 - [ ] Publicar o artigo Box Até o Teto somente após confirmação do cliente.
+
+- [x] Artigo Porta de Vidro para Cozinha: texto exato, fotos originais, card inteiro, autoria e links conferidos em computador e celular.
+- [ ] Publicar o artigo Porta de Vidro para Cozinha somente após confirmação do cliente.

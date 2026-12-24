@@ -29,6 +29,7 @@ import boxNobreImg from "@/assets/blog-box-nobre-ideia-glass-cover.webp";
 import boxFlexInoxImg from "@/assets/blog-box-flex-inox-cover.webp";
 import quantoCustaBoxImg from "@/assets/capa-artigo-quanto-custa-box-16x10.webp";
 import espelhoBanheiroImg from "@/assets/capa-artigo-espelho-led-banheiro-pequeno-16x10.webp";
+import portaCozinhaImg from "@/assets/capa-artigo-porta-cozinha-16x10.webp";
 import boxAteTetoImg from "@/assets/capa-artigo-box-ate-o-teto-16x10.webp";
 import sacadaImg from "@/assets/capa-artigo-envidracamento-sacada-16x10.webp";
 import { ArrowRight, Calendar } from "lucide-react";
@@ -54,6 +55,14 @@ const posts: Array<{
   excerpt: string;
   to?: string;
 }> = [
+  {
+    tag: "Portas de Vidro",
+    date: "23 de Dezembro de 2026",
+    img: portaCozinhaImg,
+    title: "Porta de Vidro para Cozinha: 4 Modelos que Não Roubam Espaço",
+    excerpt: "Porta de vidro para cozinha e lavanderia em São Paulo: 3 folhas, 2 folhas, pivotante e articulada Flex. Veja qual modelo serve para o seu vão.",
+    to: "/blog/porta-de-vidro-para-cozinha",
+  },
   {
     tag: "Box de Banheiro",
     date: "21 de Dezembro de 2026",

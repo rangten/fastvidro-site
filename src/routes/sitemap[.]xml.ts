@@ -53,6 +53,7 @@ const MODEL_SLUGS: Record<string, string[]> = {
 // POSTS DO BLOG — slugs reais (URL final: /blog/<slug>)
 // ============================================================
 const BLOG_POSTS = [
+  "porta-de-vidro-para-cozinha",
   "box-ate-o-teto-quando-vale-a-pena",
   "alerta-seguranca-box-travando",
   "box-3-folhas-sistema-versatik",
