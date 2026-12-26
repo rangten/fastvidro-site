@@ -57,6 +57,7 @@ export function Footer() {
             <li><Link to="/box-de-vidro-zona-norte" className="text-ink-foreground/80 hover:text-primary">Box de Vidro Zona Norte</Link></li>
             <li><Link to="/box-de-vidro-zona-sul" className="text-ink-foreground/80 hover:text-primary">Box de Vidro Zona Sul</Link></li>
             <li><Link to="/box-de-vidro-zona-oeste" className="text-ink-foreground/80 hover:text-primary">Box de Vidro Zona Oeste</Link></li>
+            <li><Link to="/vidracaria-zona-oeste" className="text-ink-foreground/80 hover:text-primary">Vidraçaria Zona Oeste</Link></li>
             <li><Link to="/box-de-vidro-zona-leste" className="text-ink-foreground/80 hover:text-primary">Box de Vidro Zona Leste</Link></li>
           </ul>
         </div>

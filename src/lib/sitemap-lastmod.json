@@ -29,6 +29,7 @@
   "routes/blog_.faq-box-banheiro.tsx": "2026-12-12",
   "routes/blog_.full-vidros-historia.tsx": "2026-12-13",
   "routes/blog_.manutencao-box-banheiro.tsx": "2026-12-07",
+  "routes/blog_.porta-de-vidro-para-cozinha.tsx": "2026-12-24",
   "routes/blog_.quanto-custa-box-banheiro-sao-paulo.tsx": "2026-12-14",
   "routes/blog_.secure-box-pelicula-protecao.tsx": "2026-12-13",
   "routes/box-de-banheiro.$modelo.tsx": "2026-12-07",
@@ -80,7 +81,6 @@
   "routes/secure-box.$bairro.tsx": "2026-12-07",
   "routes/servicos.$bairro.tsx": "2026-12-07",
   "routes/sitemap[.]xml.ts": "2026-12-24",
-  "routes/blog_.porta-de-vidro-para-cozinha.tsx": "2026-12-24",
   "lib/bairros.ts": "2026-12-07",
   "lib/catalog.ts": "2026-12-07"
 }

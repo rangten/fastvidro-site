@@ -105,6 +105,7 @@ export const Route = createFileRoute("/sitemap.xml")({
           { path: "/box-de-vidro-zona-norte", changefreq: "monthly", priority: "0.9" },
           { path: "/box-de-vidro-zona-sul", changefreq: "monthly", priority: "0.9" },
           { path: "/box-de-vidro-zona-oeste", changefreq: "monthly", priority: "0.9" },
+          { path: "/vidracaria-zona-oeste", changefreq: "monthly", priority: "0.8" },
           { path: "/box-de-vidro-zona-leste", changefreq: "monthly", priority: "0.9" },
           { path: "/portas-de-vidro", changefreq: "monthly", priority: "0.9" },
           { path: "/espelhos", changefreq: "monthly", priority: "0.9" },
