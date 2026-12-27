@@ -437,6 +437,11 @@ function Post() {
               alinhado e sem vazamentos.
             </p>
 
+            <p>
+              Para entender melhor as indicações e os cuidados desse modelo, leia{" "}
+              <Link to="/blog/box-ate-o-teto-quando-vale-a-pena" className="text-primary hover:underline font-bold">box até o teto: quando vale a pena (e quando não)</Link>.
+            </p>
+
             <h2 className="text-2xl sm:text-3xl font-black pt-6">
               Conclusão: Qual o veredito para o seu projeto?
             </h2>
