@@ -103,6 +103,7 @@ export const Route = createFileRoute("/sitemap.xml")({
           { path: "/", changefreq: "weekly", priority: "1.0" },
           { path: "/box-de-banheiro", changefreq: "monthly", priority: "0.9" },
           { path: "/box-de-vidro-zona-norte", changefreq: "monthly", priority: "0.9" },
+          { path: "/vidracaria-zona-norte", changefreq: "monthly", priority: "0.8" },
           { path: "/box-de-vidro-zona-sul", changefreq: "monthly", priority: "0.9" },
           { path: "/box-de-vidro-zona-oeste", changefreq: "monthly", priority: "0.9" },
           { path: "/vidracaria-zona-oeste", changefreq: "monthly", priority: "0.8" },
