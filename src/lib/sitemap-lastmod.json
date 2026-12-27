@@ -80,8 +80,9 @@
   "routes/projetos.residencial.tsx": "2026-12-07",
   "routes/secure-box.$bairro.tsx": "2026-12-07",
   "routes/servicos.$bairro.tsx": "2026-12-07",
-  "routes/sitemap[.]xml.ts": "2026-12-26",
+  "routes/sitemap[.]xml.ts": "2026-12-27",
   "routes/vidracaria-zona-oeste.tsx": "2026-12-26",
+  "routes/vidracaria-zona-norte.tsx": "2026-12-27",
   "lib/bairros.ts": "2026-12-07",
   "lib/catalog.ts": "2026-12-07"
 }
