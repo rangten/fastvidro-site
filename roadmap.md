@@ -61,3 +61,8 @@
 
 - [x] Artigo Porta de Vidro para Cozinha: texto exato, fotos originais, card inteiro, autoria e links conferidos em computador e celular.
 - [ ] Publicar o artigo Porta de Vidro para Cozinha somente após confirmação do cliente.
+
+## Artigo 06 — Vidro 8 mm ou 10 mm
+- [x] Criar artigo com texto do briefing, imagens originais, autoria, card e sitemap.
+- [x] Conferir artigo e card em desktop e mobile.
+- [ ] Publicar todas as alterações da prévia, conforme autorização expressa recebida.

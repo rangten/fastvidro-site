@@ -29,6 +29,7 @@ import boxNobreImg from "@/assets/blog-box-nobre-ideia-glass-cover.webp";
 import boxFlexInoxImg from "@/assets/blog-box-flex-inox-cover.webp";
 import quantoCustaBoxImg from "@/assets/capa-artigo-quanto-custa-box-16x10.webp";
 import espelhoBanheiroImg from "@/assets/capa-artigo-espelho-led-banheiro-pequeno-16x10.webp";
+import vidroEspessuraAsset from "@/assets/capa-artigo-vidro-8-10mm-16x10.png.asset.json";
 import portaCozinhaImg from "@/assets/capa-artigo-porta-cozinha-16x10.webp";
 import boxAteTetoImg from "@/assets/capa-artigo-box-ate-o-teto-16x10.webp";
 import sacadaImg from "@/assets/capa-artigo-envidracamento-sacada-16x10.webp";
@@ -55,6 +56,14 @@ const posts: Array<{
   excerpt: string;
   to?: string;
 }> = [
+  {
+    tag: "Vidros Temperados",
+    date: "28 de Dezembro de 2026",
+    img: vidroEspessuraAsset.url,
+    title: "Vidro 8 mm ou 10 mm: Qual Espessura Usar em Cada Caso",
+    excerpt: "Vidro 8 mm ou 10 mm para box de banheiro, porta, janela, vitrine e sacada em São Paulo: quando cada espessura é indicada e por que a visita define.",
+    to: "/blog/vidro-8mm-ou-10mm",
+  },
   {
     tag: "Portas de Vidro",
     date: "23 de Dezembro de 2026",

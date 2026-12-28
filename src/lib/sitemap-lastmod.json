@@ -13,7 +13,7 @@
   "routes/blog_.box-banheiro-vidro-santana.tsx": "2026-12-13",
   "routes/blog_.box-banheiro-vila-guilherme.tsx": "2026-12-13",
   "routes/blog_.box-banheiro-zona-norte.tsx": "2026-12-13",
-  "routes/blog_.box-convencional-vs-ate-o-teto.tsx": "2026-12-07",
+  "routes/blog_.box-convencional-vs-ate-o-teto.tsx": "2026-12-27",
   "routes/blog_.box-de-canto.tsx": "2026-12-12",
   "routes/blog_.box-elegance-roldanas-aparentes.tsx": "2026-12-12",
   "routes/blog_.box-flex-cor-aco-inox.tsx": "2026-12-12",
@@ -81,8 +81,8 @@
   "routes/secure-box.$bairro.tsx": "2026-12-07",
   "routes/servicos.$bairro.tsx": "2026-12-07",
   "routes/sitemap[.]xml.ts": "2026-12-27",
-  "routes/vidracaria-zona-oeste.tsx": "2026-12-26",
   "routes/vidracaria-zona-norte.tsx": "2026-12-27",
+  "routes/vidracaria-zona-oeste.tsx": "2026-12-26",
   "lib/bairros.ts": "2026-12-07",
   "lib/catalog.ts": "2026-12-07"
 }

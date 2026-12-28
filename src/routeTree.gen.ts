@@ -49,6 +49,7 @@ import { Route as BlogManutencaoBoxBanheiroRouteImport } from './routes/blog_.ma
 import { Route as BlogPortaDeVidroParaCozinhaRouteImport } from './routes/blog_.porta-de-vidro-para-cozinha'
 import { Route as BlogQuantoCustaBoxBanheiroSaoPauloRouteImport } from './routes/blog_.quanto-custa-box-banheiro-sao-paulo'
 import { Route as BlogSecureBoxPeliculaProtecaoRouteImport } from './routes/blog_.secure-box-pelicula-protecao'
+import { Route as BlogVidro8mmOu10mmRouteImport } from './routes/blog_.vidro-8mm-ou-10mm'
 import { Route as BoxDeBanheiroIndexRouteImport } from './routes/box-de-banheiro.index'
 import { Route as BoxDeBanheiroModeloRouteImport } from './routes/box-de-banheiro.$modelo'
 import { Route as BoxDeBanheiro3FolhasRouteImport } from './routes/box-de-banheiro.3-folhas'
@@ -314,6 +315,11 @@ const BlogSecureBoxPeliculaProtecaoRoute =
     path: '/blog/secure-box-pelicula-protecao',
     getParentRoute: () => rootRouteImport,
   } as any)
+const BlogVidro8mmOu10mmRoute = BlogVidro8mmOu10mmRouteImport.update({
+  id: '/blog_/vidro-8mm-ou-10mm',
+  path: '/blog/vidro-8mm-ou-10mm',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const BoxDeBanheiroIndexRoute = BoxDeBanheiroIndexRouteImport.update({
   id: '/box-de-banheiro/',
   path: '/box-de-banheiro/',
@@ -568,6 +574,7 @@ export interface FileRoutesByFullPath {
   '/blog/porta-de-vidro-para-cozinha': typeof BlogPortaDeVidroParaCozinhaRoute
   '/blog/quanto-custa-box-banheiro-sao-paulo': typeof BlogQuantoCustaBoxBanheiroSaoPauloRoute
   '/blog/secure-box-pelicula-protecao': typeof BlogSecureBoxPeliculaProtecaoRoute
+  '/blog/vidro-8mm-ou-10mm': typeof BlogVidro8mmOu10mmRoute
   '/box-de-banheiro/$modelo': typeof BoxDeBanheiroModeloRoute
   '/box-de-banheiro/3-folhas': typeof BoxDeBanheiro3FolhasRoute
   '/box-de-banheiro/articulado': typeof BoxDeBanheiroArticuladoRoute
@@ -652,6 +659,7 @@ export interface FileRoutesByTo {
   '/blog/porta-de-vidro-para-cozinha': typeof BlogPortaDeVidroParaCozinhaRoute
   '/blog/quanto-custa-box-banheiro-sao-paulo': typeof BlogQuantoCustaBoxBanheiroSaoPauloRoute
   '/blog/secure-box-pelicula-protecao': typeof BlogSecureBoxPeliculaProtecaoRoute
+  '/blog/vidro-8mm-ou-10mm': typeof BlogVidro8mmOu10mmRoute
   '/box-de-banheiro/$modelo': typeof BoxDeBanheiroModeloRoute
   '/box-de-banheiro/3-folhas': typeof BoxDeBanheiro3FolhasRoute
   '/box-de-banheiro/articulado': typeof BoxDeBanheiroArticuladoRoute
@@ -737,6 +745,7 @@ export interface FileRoutesById {
   '/blog_/porta-de-vidro-para-cozinha': typeof BlogPortaDeVidroParaCozinhaRoute
   '/blog_/quanto-custa-box-banheiro-sao-paulo': typeof BlogQuantoCustaBoxBanheiroSaoPauloRoute
   '/blog_/secure-box-pelicula-protecao': typeof BlogSecureBoxPeliculaProtecaoRoute
+  '/blog_/vidro-8mm-ou-10mm': typeof BlogVidro8mmOu10mmRoute
   '/box-de-banheiro/$modelo': typeof BoxDeBanheiroModeloRoute
   '/box-de-banheiro/3-folhas': typeof BoxDeBanheiro3FolhasRoute
   '/box-de-banheiro/articulado': typeof BoxDeBanheiroArticuladoRoute
@@ -823,6 +832,7 @@ export interface FileRouteTypes {
     | '/blog/porta-de-vidro-para-cozinha'
     | '/blog/quanto-custa-box-banheiro-sao-paulo'
     | '/blog/secure-box-pelicula-protecao'
+    | '/blog/vidro-8mm-ou-10mm'
     | '/box-de-banheiro/$modelo'
     | '/box-de-banheiro/3-folhas'
     | '/box-de-banheiro/articulado'
@@ -907,6 +917,7 @@ export interface FileRouteTypes {
     | '/blog/porta-de-vidro-para-cozinha'
     | '/blog/quanto-custa-box-banheiro-sao-paulo'
     | '/blog/secure-box-pelicula-protecao'
+    | '/blog/vidro-8mm-ou-10mm'
     | '/box-de-banheiro/$modelo'
     | '/box-de-banheiro/3-folhas'
     | '/box-de-banheiro/articulado'
@@ -991,6 +1002,7 @@ export interface FileRouteTypes {
     | '/blog_/porta-de-vidro-para-cozinha'
     | '/blog_/quanto-custa-box-banheiro-sao-paulo'
     | '/blog_/secure-box-pelicula-protecao'
+    | '/blog_/vidro-8mm-ou-10mm'
     | '/box-de-banheiro/$modelo'
     | '/box-de-banheiro/3-folhas'
     | '/box-de-banheiro/articulado'
@@ -1076,6 +1088,7 @@ export interface RootRouteChildren {
   BlogPortaDeVidroParaCozinhaRoute: typeof BlogPortaDeVidroParaCozinhaRoute
   BlogQuantoCustaBoxBanheiroSaoPauloRoute: typeof BlogQuantoCustaBoxBanheiroSaoPauloRoute
   BlogSecureBoxPeliculaProtecaoRoute: typeof BlogSecureBoxPeliculaProtecaoRoute
+  BlogVidro8mmOu10mmRoute: typeof BlogVidro8mmOu10mmRoute
   BoxDeBanheiroModeloRoute: typeof BoxDeBanheiroModeloRoute
   BoxDeBanheiro3FolhasRoute: typeof BoxDeBanheiro3FolhasRoute
   BoxDeBanheiroArticuladoRoute: typeof BoxDeBanheiroArticuladoRoute
@@ -1400,6 +1413,13 @@ declare module '@tanstack/react-router' {
       path: '/blog/secure-box-pelicula-protecao'
       fullPath: '/blog/secure-box-pelicula-protecao'
       preLoaderRoute: typeof BlogSecureBoxPeliculaProtecaoRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/blog_/vidro-8mm-ou-10mm': {
+      id: '/blog_/vidro-8mm-ou-10mm'
+      path: '/blog/vidro-8mm-ou-10mm'
+      fullPath: '/blog/vidro-8mm-ou-10mm'
+      preLoaderRoute: typeof BlogVidro8mmOu10mmRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/box-de-banheiro/': {
@@ -1742,6 +1762,7 @@ const rootRouteChildren: RootRouteChildren = {
   BlogQuantoCustaBoxBanheiroSaoPauloRoute:
     BlogQuantoCustaBoxBanheiroSaoPauloRoute,
   BlogSecureBoxPeliculaProtecaoRoute: BlogSecureBoxPeliculaProtecaoRoute,
+  BlogVidro8mmOu10mmRoute: BlogVidro8mmOu10mmRoute,
   BoxDeBanheiroModeloRoute: BoxDeBanheiroModeloRoute,
   BoxDeBanheiro3FolhasRoute: BoxDeBanheiro3FolhasRoute,
   BoxDeBanheiroArticuladoRoute: BoxDeBanheiroArticuladoRoute,
