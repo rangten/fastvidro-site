@@ -65,9 +65,9 @@
 ## Artigo 06 — Vidro 8 mm ou 10 mm
 - [x] Criar artigo com texto do briefing, imagens originais, autoria, card e sitemap.
 - [x] Conferir artigo e card em desktop e mobile.
-- [ ] Publicar todas as alterações da prévia, conforme autorização expressa recebida.
+- [x] Publicar todas as alterações da prévia, conforme autorização expressa recebida.
 
 ## Correção das imagens do artigo 06
 - [x] Substituir somente as quatro imagens por arquivos locais originais, preservando textos e proporções.
-- [ ] Conferir na prévia e publicar a correção autorizada.
-- [ ] Confirmar as quatro imagens no domínio oficial publicado.
+- [x] Conferir na prévia e publicar a correção autorizada.
+- [x] Confirmar as quatro imagens no domínio oficial publicado.
