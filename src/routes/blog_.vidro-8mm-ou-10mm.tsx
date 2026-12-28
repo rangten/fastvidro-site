@@ -2,14 +2,10 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { MessageCircle, ArrowLeft, Calendar } from "lucide-react";
 import { SiteLayout } from "@/components/SiteLayout";
 import { waLink } from "@/lib/site";
-import coverAsset from "@/assets/capa-artigo-vidro-8-10mm-16x10.png.asset.json";
-import foto1Asset from "@/assets/artigo06-box-teto-ipiranga.png.asset.json";
-import foto2Asset from "@/assets/artigo06-sacada-city-america.png.asset.json";
-import foto3Asset from "@/assets/artigo06-porta-3-folhas.png.asset.json";
-const cover = coverAsset.url;
-const foto1 = foto1Asset.url;
-const foto2 = foto2Asset.url;
-const foto3 = foto3Asset.url;
+const cover = "/images/capa-artigo-vidro-8-10mm-16x10.png";
+const foto1 = "/images/01-box-teto-ipiranga.png";
+const foto2 = "/images/02-sacada-city-america.png";
+const foto3 = "/images/03-porta-3-folhas.png";
 
 const TITLE = "Vidro 8 mm ou 10 mm? Box, Porta e Sacada | Full Vidros";
 const DESC =
