@@ -1,7 +1,7 @@
 {
   "routes/README.md": "2025-01-01",
   "routes/__root.tsx": "2026-12-09",
-  "routes/blog.tsx": "2026-12-24",
+  "routes/blog.tsx": "2026-12-28",
   "routes/blog_.alerta-seguranca-box-travando.tsx": "2026-12-12",
   "routes/blog_.box-3-folhas-sistema-versatik.tsx": "2026-12-07",
   "routes/blog_.box-abrir-vs-correr.tsx": "2026-12-12",
@@ -80,9 +80,10 @@
   "routes/projetos.residencial.tsx": "2026-12-07",
   "routes/secure-box.$bairro.tsx": "2026-12-07",
   "routes/servicos.$bairro.tsx": "2026-12-07",
-  "routes/sitemap[.]xml.ts": "2026-12-27",
+  "routes/sitemap[.]xml.ts": "2026-12-28",
   "routes/vidracaria-zona-norte.tsx": "2026-12-27",
   "routes/vidracaria-zona-oeste.tsx": "2026-12-26",
+  "routes/blog_.vidro-8mm-ou-10mm.tsx": "2026-12-28",
   "lib/bairros.ts": "2026-12-07",
   "lib/catalog.ts": "2026-12-07"
 }
