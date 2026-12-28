@@ -2,7 +2,7 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { MessageCircle, ArrowLeft, Calendar } from "lucide-react";
 import { SiteLayout } from "@/components/SiteLayout";
 import { waLink } from "@/lib/site";
-import cover from "@/assets/capa-artigo-espelho-led-banheiro-pequeno-16x10.webp";
+import cover from "@/assets/capa-nova-espelho-led.png";
 import fotoEspelho1 from "@/assets/artigo03-espelho-led-1.jpg";
 import fotoEspelho2 from "@/assets/artigo03-espelho-led-2.jpg";
 import fotoEspelho3 from "@/assets/artigo03-espelho-led-3-limpa.webp";
@@ -86,7 +86,7 @@ function Post() {
             </Link>
             <div className="mt-6 overflow-hidden rounded-xl">
               <img
-                width={1280}
+                width={1200}
                 height={800}
                 src={cover}
                 alt="Espelho com LED sob medida - Full Vidros"

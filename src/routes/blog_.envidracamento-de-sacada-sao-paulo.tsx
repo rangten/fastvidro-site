@@ -2,7 +2,7 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { MessageCircle, ArrowLeft, Calendar } from "lucide-react";
 import { SiteLayout } from "@/components/SiteLayout";
 import { waLink } from "@/lib/site";
-import cover from "@/assets/capa-artigo-envidracamento-sacada-16x10.webp";
+import cover from "@/assets/capa-nova-sacada.png";
 import fotoSacada1 from "@/assets/artigo02-sacada-city-america-1.webp";
 import fotoSacada2 from "@/assets/artigo02-sacada-city-america-2.webp";
 import fotoSacada3 from "@/assets/artigo02-sacada-city-america-3.webp";
@@ -86,7 +86,7 @@ function Post() {
             </Link>
             <div className="mt-6 overflow-hidden rounded-xl">
               <img
-                width={1280}
+                width={1200}
                 height={800}
                 src={cover}
                 alt="Envidraçamento de sacada em São Paulo - Full Vidros"

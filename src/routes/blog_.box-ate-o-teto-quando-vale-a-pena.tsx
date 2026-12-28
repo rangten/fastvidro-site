@@ -2,7 +2,7 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { MessageCircle, ArrowLeft, Calendar } from "lucide-react";
 import { SiteLayout } from "@/components/SiteLayout";
 import { waLink } from "@/lib/site";
-import cover from "@/assets/capa-artigo-box-ate-o-teto-16x10.webp";
+import cover from "@/assets/capa-nova-box-ate-teto.png";
 import fotoRose from "@/assets/artigo04-box-rose-city-america-limpa.jpg";
 import fotoPreto from "@/assets/artigo04-box-preto-city-america-limpa.jpg";
 
@@ -84,7 +84,7 @@ function Post() {
             </Link>
             <div className="mt-6 overflow-hidden rounded-xl">
               <img
-                width={1280}
+                width={1200}
                 height={800}
                 src={cover}
                 alt="Box até o teto: quando vale a pena — Full Vidros"

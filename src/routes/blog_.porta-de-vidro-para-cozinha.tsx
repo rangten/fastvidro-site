@@ -2,7 +2,7 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { MessageCircle, ArrowLeft, Calendar } from "lucide-react";
 import { SiteLayout } from "@/components/SiteLayout";
 import { waLink } from "@/lib/site";
-import cover from "@/assets/capa-artigo-porta-cozinha-16x10.webp";
+import cover from "@/assets/capa-nova-porta-cozinha.png";
 import foto1 from "@/assets/01-3-folhas-original.jpg";
 import foto2 from "@/assets/artigo05-2-folhas-limpa.jpg";
 import foto3 from "@/assets/artigo05-pivotante-limpa.jpg";
@@ -86,7 +86,7 @@ function Post() {
             </Link>
             <div className="mt-6 overflow-hidden rounded-xl">
               <img
-                width={1280}
+                width={1200}
                 height={800}
                 src={cover}
                 alt="Porta de vidro para cozinha e lavanderia — Full Vidros"

@@ -2,7 +2,7 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { MessageCircle, ArrowLeft, Calendar } from "lucide-react";
 import { SiteLayout } from "@/components/SiteLayout";
 import { waLink } from "@/lib/site";
-const cover = "/images/capa-artigo-vidro-8-10mm-16x10.png";
+import cover from "@/assets/capa-nova-vidro-8-10mm.png";
 const foto1 = "/images/01-box-teto-ipiranga.png";
 const foto2 = "/images/02-sacada-city-america.png";
 const foto3 = "/images/03-porta-3-folhas.png";
@@ -85,7 +85,7 @@ function Post() {
             </Link>
             <div className="mt-6 overflow-hidden rounded-xl">
               <img
-                width={1280}
+                width={1200}
                 height={800}
                 src={cover}
                 alt="Vidro 8 mm ou 10 mm: qual espessura usar em cada caso — Full Vidros"
