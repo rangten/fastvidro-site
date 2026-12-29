@@ -27,12 +27,12 @@ import qualBoxImg from "@/assets/blog-qual-box-usar-cover.webp";
 import faqBoxImg from "@/assets/blog-faq-box-banheiro-cover.webp";
 import boxNobreImg from "@/assets/blog-box-nobre-ideia-glass-cover.webp";
 import boxFlexInoxImg from "@/assets/blog-box-flex-inox-cover.webp";
-import quantoCustaBoxImg from "@/assets/capa-artigo-quanto-custa-box-16x10.webp";
-import espelhoBanheiroImg from "@/assets/capa-artigo-espelho-led-banheiro-pequeno-16x10.webp";
-const vidroEspessuraImg = "/images/capa-artigo-vidro-8-10mm-16x10.png";
-import portaCozinhaImg from "@/assets/capa-artigo-porta-cozinha-16x10.webp";
-import boxAteTetoImg from "@/assets/capa-artigo-box-ate-o-teto-16x10.webp";
-import sacadaImg from "@/assets/capa-artigo-envidracamento-sacada-16x10.webp";
+import quantoCustaBoxImg from "@/assets/capa-nova-quanto-custa-box.png";
+import espelhoBanheiroImg from "@/assets/capa-nova-espelho-led.png";
+import vidroEspessuraImg from "@/assets/capa-nova-vidro-8-10mm.png";
+import portaCozinhaImg from "@/assets/capa-nova-porta-cozinha.png";
+import boxAteTetoImg from "@/assets/capa-nova-box-ate-teto.png";
+import sacadaImg from "@/assets/capa-nova-sacada.png";
 import { ArrowRight, Calendar } from "lucide-react";
 import { waLink } from "@/lib/site";
 
@@ -52,6 +52,7 @@ const posts: Array<{
   tag: string;
   date: string;
   img: string;
+  coverContain?: boolean;
   title: string;
   excerpt: string;
   to?: string;
@@ -60,6 +61,7 @@ const posts: Array<{
     tag: "Vidros Temperados",
     date: "28 de Dezembro de 2026",
     img: vidroEspessuraImg,
+    coverContain: true,
     title: "Vidro 8 mm ou 10 mm: Qual Espessura Usar em Cada Caso",
     excerpt: "Vidro 8 mm ou 10 mm para box de banheiro, porta, janela, vitrine e sacada em São Paulo: quando cada espessura é indicada e por que a visita define.",
     to: "/blog/vidro-8mm-ou-10mm",
@@ -68,6 +70,7 @@ const posts: Array<{
     tag: "Portas de Vidro",
     date: "23 de Dezembro de 2026",
     img: portaCozinhaImg,
+    coverContain: true,
     title: "Porta de Vidro para Cozinha: 4 Modelos que Não Roubam Espaço",
     excerpt: "Porta de vidro para cozinha e lavanderia em São Paulo: 3 folhas, 2 folhas, pivotante e articulada Flex. Veja qual modelo serve para o seu vão.",
     to: "/blog/porta-de-vidro-para-cozinha",
@@ -76,6 +79,7 @@ const posts: Array<{
     tag: "Box de Banheiro",
     date: "21 de Dezembro de 2026",
     img: boxAteTetoImg,
+    coverContain: true,
     title: "Box Até o Teto: Quando Vale a Pena (e Quando Não)",
     excerpt: "Box de banheiro até o teto em São Paulo: só vale com janela dentro do box, para o vapor não dissipar. Veja quando usar, cuidados e acabamentos.",
     to: "/blog/box-ate-o-teto-quando-vale-a-pena",
@@ -84,6 +88,7 @@ const posts: Array<{
     tag: "Espelhos LED",
     date: "18 de Dezembro de 2026",
     img: espelhoBanheiroImg,
+    coverContain: true,
     title: "Espelho com LED para Banheiro Pequeno: Tamanhos e Onde Instalar",
     excerpt: "Espelho com LED sob medida para banheiro pequeno em São Paulo: tamanho certo para a bancada, altura de instalação, ponto de energia e como pedir orçamento.",
     to: "/blog/espelho-com-led-banheiro-pequeno",
@@ -92,6 +97,7 @@ const posts: Array<{
     tag: "Projetos • Sacadas",
     date: "16 de Dezembro de 2026",
     img: sacadaImg,
+    coverContain: true,
     title: "Envidraçamento de Sacada em São Paulo: Preço, Prazo e Regras do Condomínio",
     excerpt:
       "Envidraçamento de sacada sob medida em São Paulo: o que forma o preço, como funciona o sistema retrátil, o que o condomínio exige e como pedir orçamento.",
@@ -101,6 +107,7 @@ const posts: Array<{
     tag: "Box de Banheiro • Preços",
     date: "14 de Dezembro de 2026",
     img: quantoCustaBoxImg,
+    coverContain: true,
     title: "Quanto Custa um Box de Banheiro em São Paulo?",
     excerpt:
       "Preços reais de partida em São Paulo: box incolor instalado a partir de 12x de R$ 89,99, articulado a partir de 12x de R$ 150 e o que faz o valor subir ou descer.",
@@ -384,12 +391,12 @@ function Blog() {
           {posts.map((p) => (
             <article key={p.title} className="group rounded-xl overflow-hidden border border-border bg-card hover:border-primary transition flex flex-col">
               {p.to ? (
-                <Link to={p.to} className="block aspect-[16/10] overflow-hidden bg-muted" aria-label={p.title}>
-                  <img width={1200} height={800} src={p.img} alt={p.title} loading="lazy" className="h-full w-full object-cover transition duration-500 group-hover:scale-105" />
+                <Link to={p.to} className={p.coverContain ? "block aspect-[3/2] overflow-hidden bg-muted" : "block aspect-[16/10] overflow-hidden bg-muted"} aria-label={p.title}>
+                  <img width={1200} height={800} src={p.img} alt={p.title} loading="lazy" className={p.coverContain ? "h-full w-full object-contain" : "h-full w-full object-cover transition duration-500 group-hover:scale-105"} />
                 </Link>
               ) : (
-                <div className="aspect-[16/10] overflow-hidden bg-muted">
-                  <img width={1200} height={800} src={p.img} alt={p.title} loading="lazy" className="h-full w-full object-cover transition duration-500 group-hover:scale-105" />
+                <div className={p.coverContain ? "aspect-[3/2] overflow-hidden bg-muted" : "aspect-[16/10] overflow-hidden bg-muted"}>
+                  <img width={1200} height={800} src={p.img} alt={p.title} loading="lazy" className={p.coverContain ? "h-full w-full object-contain" : "h-full w-full object-cover transition duration-500 group-hover:scale-105"} />
                 </div>
               )}
               <div className="p-6 flex flex-col flex-1">
