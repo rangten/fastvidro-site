@@ -2,7 +2,6 @@ import { Link } from "@tanstack/react-router";
 import { useState } from "react";
 import { Menu, X, MessageCircle } from "lucide-react";
 import fullVidrosLogo from "@/assets/full-vidros-logo.webp";
-import secureBoxLogo from "@/assets/secure-box-logo.webp";
 import { waLink } from "@/lib/site";
 
 type NavItem = {
@@ -14,7 +13,7 @@ type NavItem = {
 const nav: NavItem[] = [
   { to: "/box-de-banheiro", label: "Box de Banheiro" },
   { to: "/portas-de-vidro", label: "Portas de Vidro" },
-  { to: "/box-de-banheiro/secure-box", label: "Secure Box", image: { src: secureBoxLogo, alt: "Secure Box" } },
+  { to: "/box-de-banheiro/secure-box", label: "Secure Box" },
   { to: "/espelhos", label: "Espelhos" },
   { to: "/espelhos-led", label: "Espelhos LED" },
   { to: "/projetos", label: "Projetos" },
