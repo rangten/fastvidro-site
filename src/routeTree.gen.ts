@@ -17,6 +17,7 @@ import { Route as BoxDeVidroZonaOesteRouteImport } from './routes/box-de-vidro-z
 import { Route as BoxDeVidroZonaSulRouteImport } from './routes/box-de-vidro-zona-sul'
 import { Route as EspelhosLedRouteImport } from './routes/espelhos-led'
 import { Route as SitemapDotxmlRouteImport } from './routes/sitemap[.]xml'
+import { Route as VidracariaZonaLesteRouteImport } from './routes/vidracaria-zona-leste'
 import { Route as VidracariaZonaNorteRouteImport } from './routes/vidracaria-zona-norte'
 import { Route as VidracariaZonaOesteRouteImport } from './routes/vidracaria-zona-oeste'
 import { Route as BlogAlertaSegurancaBoxTravandoRouteImport } from './routes/blog_.alerta-seguranca-box-travando'
@@ -131,6 +132,11 @@ const EspelhosLedRoute = EspelhosLedRouteImport.update({
 const SitemapDotxmlRoute = SitemapDotxmlRouteImport.update({
   id: '/sitemap.xml',
   path: '/sitemap.xml',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const VidracariaZonaLesteRoute = VidracariaZonaLesteRouteImport.update({
+  id: '/vidracaria-zona-leste',
+  path: '/vidracaria-zona-leste',
   getParentRoute: () => rootRouteImport,
 } as any)
 const VidracariaZonaNorteRoute = VidracariaZonaNorteRouteImport.update({
@@ -542,6 +548,7 @@ export interface FileRoutesByFullPath {
   '/box-de-vidro-zona-sul': typeof BoxDeVidroZonaSulRoute
   '/espelhos-led': typeof EspelhosLedRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
+  '/vidracaria-zona-leste': typeof VidracariaZonaLesteRoute
   '/vidracaria-zona-norte': typeof VidracariaZonaNorteRoute
   '/vidracaria-zona-oeste': typeof VidracariaZonaOesteRoute
   '/blog/alerta-seguranca-box-travando': typeof BlogAlertaSegurancaBoxTravandoRoute
@@ -627,6 +634,7 @@ export interface FileRoutesByTo {
   '/box-de-vidro-zona-sul': typeof BoxDeVidroZonaSulRoute
   '/espelhos-led': typeof EspelhosLedRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
+  '/vidracaria-zona-leste': typeof VidracariaZonaLesteRoute
   '/vidracaria-zona-norte': typeof VidracariaZonaNorteRoute
   '/vidracaria-zona-oeste': typeof VidracariaZonaOesteRoute
   '/blog/alerta-seguranca-box-travando': typeof BlogAlertaSegurancaBoxTravandoRoute
@@ -713,6 +721,7 @@ export interface FileRoutesById {
   '/box-de-vidro-zona-sul': typeof BoxDeVidroZonaSulRoute
   '/espelhos-led': typeof EspelhosLedRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
+  '/vidracaria-zona-leste': typeof VidracariaZonaLesteRoute
   '/vidracaria-zona-norte': typeof VidracariaZonaNorteRoute
   '/vidracaria-zona-oeste': typeof VidracariaZonaOesteRoute
   '/blog_/alerta-seguranca-box-travando': typeof BlogAlertaSegurancaBoxTravandoRoute
@@ -800,6 +809,7 @@ export interface FileRouteTypes {
     | '/box-de-vidro-zona-sul'
     | '/espelhos-led'
     | '/sitemap.xml'
+    | '/vidracaria-zona-leste'
     | '/vidracaria-zona-norte'
     | '/vidracaria-zona-oeste'
     | '/blog/alerta-seguranca-box-travando'
@@ -885,6 +895,7 @@ export interface FileRouteTypes {
     | '/box-de-vidro-zona-sul'
     | '/espelhos-led'
     | '/sitemap.xml'
+    | '/vidracaria-zona-leste'
     | '/vidracaria-zona-norte'
     | '/vidracaria-zona-oeste'
     | '/blog/alerta-seguranca-box-travando'
@@ -970,6 +981,7 @@ export interface FileRouteTypes {
     | '/box-de-vidro-zona-sul'
     | '/espelhos-led'
     | '/sitemap.xml'
+    | '/vidracaria-zona-leste'
     | '/vidracaria-zona-norte'
     | '/vidracaria-zona-oeste'
     | '/blog_/alerta-seguranca-box-travando'
@@ -1056,6 +1068,7 @@ export interface RootRouteChildren {
   BoxDeVidroZonaSulRoute: typeof BoxDeVidroZonaSulRoute
   EspelhosLedRoute: typeof EspelhosLedRoute
   SitemapDotxmlRoute: typeof SitemapDotxmlRoute
+  VidracariaZonaLesteRoute: typeof VidracariaZonaLesteRoute
   VidracariaZonaNorteRoute: typeof VidracariaZonaNorteRoute
   VidracariaZonaOesteRoute: typeof VidracariaZonaOesteRoute
   BlogAlertaSegurancaBoxTravandoRoute: typeof BlogAlertaSegurancaBoxTravandoRoute
@@ -1189,6 +1202,13 @@ declare module '@tanstack/react-router' {
       path: '/sitemap.xml'
       fullPath: '/sitemap.xml'
       preLoaderRoute: typeof SitemapDotxmlRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/vidracaria-zona-leste': {
+      id: '/vidracaria-zona-leste'
+      path: '/vidracaria-zona-leste'
+      fullPath: '/vidracaria-zona-leste'
+      preLoaderRoute: typeof VidracariaZonaLesteRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/vidracaria-zona-norte': {
@@ -1728,6 +1748,7 @@ const rootRouteChildren: RootRouteChildren = {
   BoxDeVidroZonaSulRoute: BoxDeVidroZonaSulRoute,
   EspelhosLedRoute: EspelhosLedRoute,
   SitemapDotxmlRoute: SitemapDotxmlRoute,
+  VidracariaZonaLesteRoute: VidracariaZonaLesteRoute,
   VidracariaZonaNorteRoute: VidracariaZonaNorteRoute,
   VidracariaZonaOesteRoute: VidracariaZonaOesteRoute,
   BlogAlertaSegurancaBoxTravandoRoute: BlogAlertaSegurancaBoxTravandoRoute,

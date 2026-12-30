@@ -60,6 +60,7 @@ export function Footer() {
             <li><Link to="/box-de-vidro-zona-oeste" className="text-ink-foreground/80 hover:text-primary">Box de Vidro Zona Oeste</Link></li>
             <li><Link to="/vidracaria-zona-oeste" className="text-ink-foreground/80 hover:text-primary">Vidraçaria Zona Oeste</Link></li>
             <li><Link to="/box-de-vidro-zona-leste" className="text-ink-foreground/80 hover:text-primary">Box de Vidro Zona Leste</Link></li>
+            <li><Link to="/vidracaria-zona-leste" className="text-ink-foreground/80 hover:text-primary">Vidraçaria Zona Leste</Link></li>
           </ul>
         </div>
 
