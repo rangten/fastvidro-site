@@ -84,6 +84,7 @@
   "routes/vidracaria-zona-norte.tsx": "2026-12-27",
   "routes/vidracaria-zona-oeste.tsx": "2026-12-26",
   "routes/vidracaria-zona-leste.tsx": "2026-12-30",
+  "routes/vidracaria-zona-sul.tsx": "2026-12-31",
   "routes/blog_.vidro-8mm-ou-10mm.tsx": "2026-12-28",
   "lib/bairros.ts": "2026-12-07",
   "lib/catalog.ts": "2026-12-07"
