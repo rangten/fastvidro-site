@@ -20,6 +20,7 @@ import { Route as SitemapDotxmlRouteImport } from './routes/sitemap[.]xml'
 import { Route as VidracariaZonaLesteRouteImport } from './routes/vidracaria-zona-leste'
 import { Route as VidracariaZonaNorteRouteImport } from './routes/vidracaria-zona-norte'
 import { Route as VidracariaZonaOesteRouteImport } from './routes/vidracaria-zona-oeste'
+import { Route as VidracariaZonaSulRouteImport } from './routes/vidracaria-zona-sul'
 import { Route as BlogAlertaSegurancaBoxTravandoRouteImport } from './routes/blog_.alerta-seguranca-box-travando'
 import { Route as BlogBox3FolhasSistemaVersatikRouteImport } from './routes/blog_.box-3-folhas-sistema-versatik'
 import { Route as BlogBoxAbrirVsCorrerRouteImport } from './routes/blog_.box-abrir-vs-correr'
@@ -147,6 +148,11 @@ const VidracariaZonaNorteRoute = VidracariaZonaNorteRouteImport.update({
 const VidracariaZonaOesteRoute = VidracariaZonaOesteRouteImport.update({
   id: '/vidracaria-zona-oeste',
   path: '/vidracaria-zona-oeste',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const VidracariaZonaSulRoute = VidracariaZonaSulRouteImport.update({
+  id: '/vidracaria-zona-sul',
+  path: '/vidracaria-zona-sul',
   getParentRoute: () => rootRouteImport,
 } as any)
 const BlogAlertaSegurancaBoxTravandoRoute =
@@ -551,6 +557,7 @@ export interface FileRoutesByFullPath {
   '/vidracaria-zona-leste': typeof VidracariaZonaLesteRoute
   '/vidracaria-zona-norte': typeof VidracariaZonaNorteRoute
   '/vidracaria-zona-oeste': typeof VidracariaZonaOesteRoute
+  '/vidracaria-zona-sul': typeof VidracariaZonaSulRoute
   '/blog/alerta-seguranca-box-travando': typeof BlogAlertaSegurancaBoxTravandoRoute
   '/blog/box-3-folhas-sistema-versatik': typeof BlogBox3FolhasSistemaVersatikRoute
   '/blog/box-abrir-vs-correr': typeof BlogBoxAbrirVsCorrerRoute
@@ -637,6 +644,7 @@ export interface FileRoutesByTo {
   '/vidracaria-zona-leste': typeof VidracariaZonaLesteRoute
   '/vidracaria-zona-norte': typeof VidracariaZonaNorteRoute
   '/vidracaria-zona-oeste': typeof VidracariaZonaOesteRoute
+  '/vidracaria-zona-sul': typeof VidracariaZonaSulRoute
   '/blog/alerta-seguranca-box-travando': typeof BlogAlertaSegurancaBoxTravandoRoute
   '/blog/box-3-folhas-sistema-versatik': typeof BlogBox3FolhasSistemaVersatikRoute
   '/blog/box-abrir-vs-correr': typeof BlogBoxAbrirVsCorrerRoute
@@ -724,6 +732,7 @@ export interface FileRoutesById {
   '/vidracaria-zona-leste': typeof VidracariaZonaLesteRoute
   '/vidracaria-zona-norte': typeof VidracariaZonaNorteRoute
   '/vidracaria-zona-oeste': typeof VidracariaZonaOesteRoute
+  '/vidracaria-zona-sul': typeof VidracariaZonaSulRoute
   '/blog_/alerta-seguranca-box-travando': typeof BlogAlertaSegurancaBoxTravandoRoute
   '/blog_/box-3-folhas-sistema-versatik': typeof BlogBox3FolhasSistemaVersatikRoute
   '/blog_/box-abrir-vs-correr': typeof BlogBoxAbrirVsCorrerRoute
@@ -812,6 +821,7 @@ export interface FileRouteTypes {
     | '/vidracaria-zona-leste'
     | '/vidracaria-zona-norte'
     | '/vidracaria-zona-oeste'
+    | '/vidracaria-zona-sul'
     | '/blog/alerta-seguranca-box-travando'
     | '/blog/box-3-folhas-sistema-versatik'
     | '/blog/box-abrir-vs-correr'
@@ -898,6 +908,7 @@ export interface FileRouteTypes {
     | '/vidracaria-zona-leste'
     | '/vidracaria-zona-norte'
     | '/vidracaria-zona-oeste'
+    | '/vidracaria-zona-sul'
     | '/blog/alerta-seguranca-box-travando'
     | '/blog/box-3-folhas-sistema-versatik'
     | '/blog/box-abrir-vs-correr'
@@ -984,6 +995,7 @@ export interface FileRouteTypes {
     | '/vidracaria-zona-leste'
     | '/vidracaria-zona-norte'
     | '/vidracaria-zona-oeste'
+    | '/vidracaria-zona-sul'
     | '/blog_/alerta-seguranca-box-travando'
     | '/blog_/box-3-folhas-sistema-versatik'
     | '/blog_/box-abrir-vs-correr'
@@ -1071,6 +1083,7 @@ export interface RootRouteChildren {
   VidracariaZonaLesteRoute: typeof VidracariaZonaLesteRoute
   VidracariaZonaNorteRoute: typeof VidracariaZonaNorteRoute
   VidracariaZonaOesteRoute: typeof VidracariaZonaOesteRoute
+  VidracariaZonaSulRoute: typeof VidracariaZonaSulRoute
   BlogAlertaSegurancaBoxTravandoRoute: typeof BlogAlertaSegurancaBoxTravandoRoute
   BlogBox3FolhasSistemaVersatikRoute: typeof BlogBox3FolhasSistemaVersatikRoute
   BlogBoxAbrirVsCorrerRoute: typeof BlogBoxAbrirVsCorrerRoute
@@ -1223,6 +1236,13 @@ declare module '@tanstack/react-router' {
       path: '/vidracaria-zona-oeste'
       fullPath: '/vidracaria-zona-oeste'
       preLoaderRoute: typeof VidracariaZonaOesteRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/vidracaria-zona-sul': {
+      id: '/vidracaria-zona-sul'
+      path: '/vidracaria-zona-sul'
+      fullPath: '/vidracaria-zona-sul'
+      preLoaderRoute: typeof VidracariaZonaSulRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/blog_/alerta-seguranca-box-travando': {
@@ -1751,6 +1771,7 @@ const rootRouteChildren: RootRouteChildren = {
   VidracariaZonaLesteRoute: VidracariaZonaLesteRoute,
   VidracariaZonaNorteRoute: VidracariaZonaNorteRoute,
   VidracariaZonaOesteRoute: VidracariaZonaOesteRoute,
+  VidracariaZonaSulRoute: VidracariaZonaSulRoute,
   BlogAlertaSegurancaBoxTravandoRoute: BlogAlertaSegurancaBoxTravandoRoute,
   BlogBox3FolhasSistemaVersatikRoute: BlogBox3FolhasSistemaVersatikRoute,
   BlogBoxAbrirVsCorrerRoute: BlogBoxAbrirVsCorrerRoute,
