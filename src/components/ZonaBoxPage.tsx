@@ -1,4 +1,5 @@
 import { Link } from "@tanstack/react-router";
+import type { ReactNode } from "react";
 import { MapPin, MessageCircle, ShieldCheck, Ruler, Truck } from "lucide-react";
 import { waLink } from "@/lib/site";
 import { toSlug, bairroFromSlug } from "@/lib/bairros";
@@ -15,12 +16,18 @@ export interface ZonaBoxPageProps {
   subtitle: string;
   heroImage: string;
   bairros: string[];
-  intro: string;
-  differentials: { title: string; text: string }[];
+  intro: ReactNode;
+  differentials: { title: string; text: ReactNode }[];
   gallery: { src: string; alt: string }[];
   ctaLabel: string;
   waMessage: string;
   faq: { q: string; a: string }[];
+  heroContain?: boolean;
+  heroImageWidth?: number;
+  heroImageHeight?: number;
+  galleryContain?: boolean;
+  faqTitle?: string;
+  finalCtaTitle?: string;
   // Nome da empresa exibido nos títulos desta página. Cada página regional
   // decide o seu; o padrão mantém a marca antiga nas páginas fora da Fase 1.
   brandName?: string;
@@ -40,6 +47,12 @@ export function ZonaBoxPage(props: ZonaBoxPageProps) {
     waMessage,
     faq,
     brandName = "Full Vidros",
+    heroContain = false,
+    heroImageWidth = 1200,
+    heroImageHeight = 800,
+    galleryContain = false,
+    faqTitle = "Perguntas frequentes",
+    finalCtaTitle = "Medição gratuita e orçamento na hora",
   } = props;
 
   const icons = [ShieldCheck, Ruler, Truck];
@@ -48,10 +61,21 @@ export function ZonaBoxPage(props: ZonaBoxPageProps) {
     <>
       {/* HERO */}
       <section className="relative overflow-hidden bg-ink text-ink-foreground">
-        <div
-          className="absolute inset-0 opacity-25 bg-cover bg-center"
-          style={{ backgroundImage: `url(${heroImage})` }}
-        />
+        {heroContain ? (
+          <img
+            src={heroImage}
+            alt=""
+            width={heroImageWidth}
+            height={heroImageHeight}
+            fetchPriority="high"
+            className="absolute inset-0 h-full w-full object-contain opacity-25"
+          />
+        ) : (
+          <div
+            className="absolute inset-0 opacity-25 bg-cover bg-center"
+            style={{ backgroundImage: `url(${heroImage})` }}
+          />
+        )}
         <div className="absolute inset-0 bg-gradient-to-r from-ink via-ink/85 to-transparent" />
         <div className="relative mx-auto max-w-7xl px-4 py-20 lg:px-8 lg:py-28">
           <span className="speed-line text-xs font-bold uppercase tracking-[0.3em] text-primary">
@@ -131,7 +155,7 @@ export function ZonaBoxPage(props: ZonaBoxPageProps) {
                 src={g.src}
                 alt={g.alt}
                 loading="lazy"
-                className="h-56 w-full rounded-xl object-cover shadow-sm ring-1 ring-border"
+                className={`h-56 w-full rounded-xl ${galleryContain ? "object-contain" : "object-cover"} shadow-sm ring-1 ring-border`}
               />
             ))}
           </div>
@@ -158,7 +182,7 @@ export function ZonaBoxPage(props: ZonaBoxPageProps) {
       {/* FAQ */}
       <section className="border-t border-border bg-muted/30">
         <div className="mx-auto max-w-4xl px-4 lg:px-8 py-14">
-          <h2 className="text-2xl lg:text-3xl font-black">Perguntas frequentes</h2>
+          <h2 className="text-2xl lg:text-3xl font-black">{faqTitle}</h2>
           <Accordion type="single" collapsible className="mt-6">
             {faq.map((f, i) => (
               <AccordionItem key={f.q} value={`item-${i}`}>
@@ -176,7 +200,7 @@ export function ZonaBoxPage(props: ZonaBoxPageProps) {
       <section className="bg-ink text-ink-foreground">
         <div className="mx-auto flex max-w-7xl flex-col items-start gap-5 px-4 lg:px-8 py-14 lg:flex-row lg:items-center lg:justify-between">
           <div>
-            <h2 className="text-2xl lg:text-3xl font-black">Medição gratuita e orçamento na hora</h2>
+            <h2 className="text-2xl lg:text-3xl font-black">{finalCtaTitle}</h2>
             <p className="mt-2 text-sm text-ink-foreground/75">
               Fale agora com um consultor {brandName} pelo WhatsApp.
             </p>
